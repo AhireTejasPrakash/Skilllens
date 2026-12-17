@@ -1,0 +1,1144 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Digital Marketing Fundamentals",
+      "question": "What is digital marketing?",
+      "options": [
+        "Marketing using digital channels",
+        "Selling only physical products",
+        "Creating software",
+        "Managing databases"
+      ],
+      "answer": "Marketing using digital channels",
+      "explanation": "Digital marketing uses online channels to promote products and services.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Marketing Channels",
+      "question": "Which is a digital marketing channel?",
+      "options": [
+        "Social Media",
+        "Newspaper Only",
+        "Billboard Only",
+        "Flyers Only"
+      ],
+      "answer": "Social Media",
+      "explanation": "Social media is one of the most popular digital marketing channels.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "SEO Basics",
+      "question": "SEO stands for:",
+      "options": [
+        "Search Engine Optimization",
+        "System Engine Operation",
+        "Search Engine Operation",
+        "Software Engine Optimization"
+      ],
+      "answer": "Search Engine Optimization",
+      "explanation": "SEO improves website visibility in search engines.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "Keywords",
+      "question": "Keywords are:",
+      "options": [
+        "Terms users search for",
+        "Website images",
+        "Programming commands",
+        "Database tables"
+      ],
+      "answer": "Terms users search for",
+      "explanation": "Keywords help search engines understand content relevance.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "Search Engines",
+      "question": "Which is a search engine?",
+      "options": [
+        "Google",
+        "Excel",
+        "Photoshop",
+        "Word"
+      ],
+      "answer": "Google",
+      "explanation": "Google is the world's most popular search engine.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "On-Page SEO",
+      "question": "On-page SEO focuses on:",
+      "options": [
+        "Optimizing website content",
+        "Buying ads",
+        "Building servers",
+        "Email campaigns only"
+      ],
+      "answer": "Optimizing website content",
+      "explanation": "On-page SEO improves content, titles, and page structure.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "Off-Page SEO",
+      "question": "Off-page SEO primarily involves:",
+      "options": [
+        "Building backlinks",
+        "Writing code",
+        "Creating databases",
+        "Installing software"
+      ],
+      "answer": "Building backlinks",
+      "explanation": "Backlinks improve website authority and rankings.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "Content Marketing",
+      "question": "Content marketing aims to:",
+      "options": [
+        "Provide valuable content",
+        "Manage hardware",
+        "Build operating systems",
+        "Replace SEO"
+      ],
+      "answer": "Provide valuable content",
+      "explanation": "Content marketing attracts and engages audiences.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Blogging",
+      "question": "A blog is primarily used to:",
+      "options": [
+        "Publish content regularly",
+        "Store databases",
+        "Run advertisements only",
+        "Host applications"
+      ],
+      "answer": "Publish content regularly",
+      "explanation": "Blogs help businesses share information and attract visitors.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Social Media Basics",
+      "question": "Social media marketing helps brands:",
+      "options": [
+        "Engage with audiences",
+        "Build processors",
+        "Manage networks",
+        "Create databases"
+      ],
+      "answer": "Engage with audiences",
+      "explanation": "Social platforms help businesses connect with customers.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Facebook Marketing",
+      "question": "Facebook marketing can be used for:",
+      "options": [
+        "Advertising and engagement",
+        "Database administration",
+        "Operating systems",
+        "Hardware design"
+      ],
+      "answer": "Advertising and engagement",
+      "explanation": "Facebook supports ads, pages, and audience engagement.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Instagram Marketing",
+      "question": "Instagram is most effective for:",
+      "options": [
+        "Visual content marketing",
+        "Database optimization",
+        "Software testing",
+        "Network security"
+      ],
+      "answer": "Visual content marketing",
+      "explanation": "Instagram focuses on images, videos, and stories.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "LinkedIn Marketing",
+      "question": "LinkedIn is primarily used for:",
+      "options": [
+        "Professional networking",
+        "Gaming",
+        "Photo editing",
+        "Music streaming"
+      ],
+      "answer": "Professional networking",
+      "explanation": "LinkedIn is a business-focused social platform.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "YouTube Marketing",
+      "question": "YouTube marketing focuses on:",
+      "options": [
+        "Video content",
+        "Text-only content",
+        "Database storage",
+        "Software deployment"
+      ],
+      "answer": "Video content",
+      "explanation": "YouTube is the world's largest video-sharing platform.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "Email Marketing",
+      "question": "Email marketing is mainly used to:",
+      "options": [
+        "Communicate with subscribers",
+        "Build databases",
+        "Create websites",
+        "Manage servers"
+      ],
+      "answer": "Communicate with subscribers",
+      "explanation": "Email marketing helps nurture customer relationships.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "Landing Pages",
+      "question": "A landing page is designed to:",
+      "options": [
+        "Convert visitors into leads",
+        "Store files",
+        "Manage hardware",
+        "Create reports"
+      ],
+      "answer": "Convert visitors into leads",
+      "explanation": "Landing pages focus on specific marketing objectives.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Lead Generation",
+      "question": "Lead generation aims to:",
+      "options": [
+        "Collect potential customer information",
+        "Create databases",
+        "Develop software",
+        "Design logos"
+      ],
+      "answer": "Collect potential customer information",
+      "explanation": "Leads are potential customers interested in a product or service.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Conversion Basics",
+      "question": "A conversion occurs when a user:",
+      "options": [
+        "Completes a desired action",
+        "Visits a website",
+        "Closes a browser",
+        "Reads a blog"
+      ],
+      "answer": "Completes a desired action",
+      "explanation": "Examples include purchases, signups, or downloads.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Marketing Funnels",
+      "question": "A marketing funnel represents:",
+      "options": [
+        "Stages of the customer journey",
+        "Database architecture",
+        "Network topology",
+        "Website structure"
+      ],
+      "answer": "Stages of the customer journey",
+      "explanation": "Funnels show how prospects become customers.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "Customer Journey",
+      "question": "Customer journey refers to:",
+      "options": [
+        "A customer's interactions with a brand",
+        "Shipping logistics",
+        "Database migration",
+        "Software development"
+      ],
+      "answer": "A customer's interactions with a brand",
+      "explanation": "The journey includes awareness, consideration, and purchase.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "Google Analytics Basics",
+      "question": "Google Analytics is used to:",
+      "options": [
+        "Track website performance",
+        "Edit videos",
+        "Create databases",
+        "Manage servers"
+      ],
+      "answer": "Track website performance",
+      "explanation": "Analytics provides insights into website visitors and behavior.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "Website Traffic",
+      "question": "Website traffic refers to:",
+      "options": [
+        "Visitors to a website",
+        "Internet speed",
+        "Server storage",
+        "Database records"
+      ],
+      "answer": "Visitors to a website",
+      "explanation": "Traffic measures the number of users visiting a site.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Marketing Metrics",
+      "question": "Marketing metrics are used to:",
+      "options": [
+        "Measure campaign performance",
+        "Write code",
+        "Manage networks",
+        "Build databases"
+      ],
+      "answer": "Measure campaign performance",
+      "explanation": "Metrics help marketers evaluate success.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "Branding Basics",
+      "question": "Branding helps businesses:",
+      "options": [
+        "Create a unique identity",
+        "Develop software",
+        "Manage servers",
+        "Store data"
+      ],
+      "answer": "Create a unique identity",
+      "explanation": "Branding differentiates businesses from competitors.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Online Reputation Management",
+      "question": "Online reputation management focuses on:",
+      "options": [
+        "Managing public perception",
+        "Database optimization",
+        "Network monitoring",
+        "Programming automation"
+      ],
+      "answer": "Managing public perception",
+      "explanation": "Businesses monitor reviews and online mentions to maintain reputation.",
+      "points": 1
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "Technical SEO",
+      "question": "Technical SEO primarily focuses on:",
+      "options": ["Website infrastructure", "Social media posts", "Email campaigns", "Graphic design"],
+      "answer": "Website infrastructure",
+      "explanation": "Technical SEO improves crawling, indexing, and site performance.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "Local SEO",
+      "question": "Local SEO helps businesses rank for:",
+      "options": ["Location-based searches", "International shipping", "Software downloads", "Database queries"],
+      "answer": "Location-based searches",
+      "explanation": "Local SEO improves visibility in nearby searches.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "SEO Tools",
+      "question": "Which tool is commonly used for SEO analysis?",
+      "options": ["Ahrefs", "PowerPoint", "Slack", "Photoshop"],
+      "answer": "Ahrefs",
+      "explanation": "SEO tools help analyze rankings, backlinks, and keywords.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "Google Search Console",
+      "question": "Google Search Console helps monitor:",
+      "options": ["Website search performance", "Email campaigns", "Video editing", "Accounting records"],
+      "answer": "Website search performance",
+      "explanation": "It provides insights into indexing and search traffic.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Google Analytics",
+      "question": "Google Analytics tracks:",
+      "options": ["Website user behavior", "Source code", "Database backups", "Printer settings"],
+      "answer": "Website user behavior",
+      "explanation": "Analytics helps understand visitor interactions.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "PPC Advertising",
+      "question": "PPC stands for:",
+      "options": ["Pay Per Click", "Pay Per Customer", "Programmatic Paid Campaign", "Public Promotion Channel"],
+      "answer": "Pay Per Click",
+      "explanation": "Advertisers pay when users click their ads.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Google Ads",
+      "question": "Google Ads is mainly used for:",
+      "options": ["Online advertising", "Website hosting", "Graphic design", "Database management"],
+      "answer": "Online advertising",
+      "explanation": "Google Ads helps businesses reach users through paid campaigns.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "Meta Ads",
+      "question": "Meta Ads can run on:",
+      "options": ["Facebook and Instagram", "LinkedIn and GitHub", "YouTube and Netflix", "Excel and Word"],
+      "answer": "Facebook and Instagram",
+      "explanation": "Meta's advertising platform covers Facebook and Instagram.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "Campaign Management",
+      "question": "Campaign management involves:",
+      "options": ["Planning and optimizing campaigns", "Writing operating systems", "Building hardware", "Managing databases"],
+      "answer": "Planning and optimizing campaigns",
+      "explanation": "Campaign managers oversee marketing performance.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Audience Targeting",
+      "question": "Audience targeting helps marketers:",
+      "options": ["Reach specific users", "Increase server speed", "Write code", "Manage networks"],
+      "answer": "Reach specific users",
+      "explanation": "Targeting improves campaign relevance.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Retargeting",
+      "question": "Retargeting focuses on:",
+      "options": ["Previous website visitors", "New employees", "Database records", "Offline customers only"],
+      "answer": "Previous website visitors",
+      "explanation": "Retargeting re-engages interested users.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Conversion Rate Optimization",
+      "question": "CRO stands for:",
+      "options": ["Conversion Rate Optimization", "Customer Retention Operation", "Campaign Reach Optimization", "Conversion Reporting Output"],
+      "answer": "Conversion Rate Optimization",
+      "explanation": "CRO improves the percentage of visitors who convert.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "A/B Testing",
+      "question": "A/B testing compares:",
+      "options": ["Two versions of a marketing asset", "Two databases", "Two servers", "Two employees"],
+      "answer": "Two versions of a marketing asset",
+      "explanation": "A/B testing identifies the better-performing option.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Content Strategy",
+      "question": "Content strategy focuses on:",
+      "options": ["Planning content creation and distribution", "Network design", "Software deployment", "Accounting"],
+      "answer": "Planning content creation and distribution",
+      "explanation": "A strategy aligns content with business goals.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Copywriting",
+      "question": "Copywriting is the art of:",
+      "options": ["Writing persuasive marketing content", "Programming applications", "Designing databases", "Managing servers"],
+      "answer": "Writing persuasive marketing content",
+      "explanation": "Copywriting encourages users to take action.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "Influencer Marketing",
+      "question": "Influencer marketing uses:",
+      "options": ["Content creators to promote products", "Database administrators", "Software engineers", "Network analysts"],
+      "answer": "Content creators to promote products",
+      "explanation": "Influencers help brands reach engaged audiences.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "Affiliate Marketing",
+      "question": "Affiliate marketing rewards:",
+      "options": ["Partners for generating sales", "Employees for attendance", "Customers for reviews", "Designers for creativity"],
+      "answer": "Partners for generating sales",
+      "explanation": "Affiliates earn commissions for referrals.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "CRM Marketing",
+      "question": "CRM stands for:",
+      "options": ["Customer Relationship Management", "Customer Reporting Model", "Campaign Resource Management", "Customer Revenue Metrics"],
+      "answer": "Customer Relationship Management",
+      "explanation": "CRM systems help manage customer interactions.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Marketing Automation",
+      "question": "Marketing automation helps:",
+      "options": ["Automate repetitive marketing tasks", "Build websites", "Design logos", "Create databases"],
+      "answer": "Automate repetitive marketing tasks",
+      "explanation": "Automation improves efficiency and consistency.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "Lead Nurturing",
+      "question": "Lead nurturing aims to:",
+      "options": ["Build relationships with prospects", "Delete inactive users", "Increase storage space", "Manage servers"],
+      "answer": "Build relationships with prospects",
+      "explanation": "Nurturing guides leads toward conversion.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Marketing Dashboards",
+      "question": "Marketing dashboards display:",
+      "options": ["Campaign performance metrics", "Source code", "Database tables", "Printer settings"],
+      "answer": "Campaign performance metrics",
+      "explanation": "Dashboards provide quick access to key KPIs.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Customer Segmentation",
+      "question": "Customer segmentation divides customers based on:",
+      "options": ["Shared characteristics", "Internet speed", "Operating systems", "Programming languages"],
+      "answer": "Shared characteristics",
+      "explanation": "Segmentation enables personalized marketing.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Email Automation",
+      "question": "Email automation can automatically send:",
+      "options": ["Triggered email sequences", "Database backups", "Video files", "Operating systems"],
+      "answer": "Triggered email sequences",
+      "explanation": "Automated emails respond to user actions.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Marketing Reporting",
+      "question": "Marketing reports are used to:",
+      "options": ["Evaluate campaign effectiveness", "Create software", "Manage hardware", "Configure networks"],
+      "answer": "Evaluate campaign effectiveness",
+      "explanation": "Reports help marketers make informed decisions.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Competitive Analysis",
+      "question": "Competitive analysis involves:",
+      "options": ["Studying competitors' strategies", "Creating databases", "Installing software", "Building servers"],
+      "answer": "Studying competitors' strategies",
+      "explanation": "Understanding competitors helps improve marketing performance.",
+      "points": 2
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Advanced SEO",
+      "question": "Advanced SEO primarily focuses on:",
+      "options": ["Improving long-term organic growth", "Creating logos", "Managing payroll", "Building hardware"],
+      "answer": "Improving long-term organic growth",
+      "explanation": "Advanced SEO combines technical, content, and authority strategies.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "Technical Audits",
+      "question": "An SEO audit is performed to:",
+      "options": ["Identify website issues", "Create advertisements", "Manage databases", "Train employees"],
+      "answer": "Identify website issues",
+      "explanation": "Audits reveal technical and content problems affecting rankings.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "Data-Driven Marketing",
+      "question": "Data-driven marketing relies on:",
+      "options": ["Analytics and customer data", "Guesswork", "Manual processes only", "Printed reports"],
+      "answer": "Analytics and customer data",
+      "explanation": "Data helps marketers make informed decisions.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Attribution Models",
+      "question": "Attribution models determine:",
+      "options": ["Which channels contribute to conversions", "Website hosting costs", "Employee salaries", "Server performance"],
+      "answer": "Which channels contribute to conversions",
+      "explanation": "Attribution assigns value to marketing touchpoints.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "Omnichannel Marketing",
+      "question": "Omnichannel marketing provides:",
+      "options": ["A consistent customer experience", "Multiple databases", "Separate campaigns only", "Offline-only marketing"],
+      "answer": "A consistent customer experience",
+      "explanation": "Customers receive a seamless experience across channels.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Marketing Analytics",
+      "question": "Marketing analytics is used to:",
+      "options": ["Measure marketing performance", "Build websites", "Design products", "Manage printers"],
+      "answer": "Measure marketing performance",
+      "explanation": "Analytics turns data into actionable insights.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Customer Lifetime Value",
+      "question": "CLV measures:",
+      "options": ["Total customer value over time", "Website traffic", "Ad impressions", "Email open rates"],
+      "answer": "Total customer value over time",
+      "explanation": "CLV estimates long-term customer revenue.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "Predictive Marketing",
+      "question": "Predictive marketing uses:",
+      "options": ["Historical data and AI", "Manual calculations only", "Paper records", "Offline surveys only"],
+      "answer": "Historical data and AI",
+      "explanation": "Predictive models forecast customer behavior.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "Personalization",
+      "question": "Marketing personalization aims to:",
+      "options": ["Deliver tailored experiences", "Reduce engagement", "Eliminate segmentation", "Replace branding"],
+      "answer": "Deliver tailored experiences",
+      "explanation": "Personalized content improves relevance and conversions.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "Growth Marketing",
+      "question": "Growth marketing focuses on:",
+      "options": ["Continuous business growth", "Server maintenance", "Graphic design", "Accounting"],
+      "answer": "Continuous business growth",
+      "explanation": "Growth marketers optimize the entire customer lifecycle.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "Performance Marketing",
+      "question": "Performance marketing is based on:",
+      "options": ["Measurable results", "Brand awareness only", "Offline events", "Manual reporting"],
+      "answer": "Measurable results",
+      "explanation": "Advertisers pay based on outcomes like clicks or sales.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Programmatic Advertising",
+      "question": "Programmatic advertising uses:",
+      "options": ["Automated ad buying", "Manual newspaper ads", "Direct mail only", "Telemarketing"],
+      "answer": "Automated ad buying",
+      "explanation": "Algorithms purchase and place ads in real time.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Advanced PPC",
+      "question": "A primary goal of PPC optimization is:",
+      "options": ["Improve ROI", "Increase website size", "Reduce tracking", "Eliminate targeting"],
+      "answer": "Improve ROI",
+      "explanation": "PPC campaigns should maximize returns from ad spend.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "Marketing Operations",
+      "question": "Marketing operations focuses on:",
+      "options": ["Processes, technology, and efficiency", "Product manufacturing", "Software coding", "Database hosting"],
+      "answer": "Processes, technology, and efficiency",
+      "explanation": "Marketing Ops improves campaign execution.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "Advanced CRM",
+      "question": "Advanced CRM systems help:",
+      "options": ["Manage customer relationships at scale", "Design graphics", "Host websites", "Create operating systems"],
+      "answer": "Manage customer relationships at scale",
+      "explanation": "CRM systems centralize customer information.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Funnel Optimization",
+      "question": "Funnel optimization seeks to:",
+      "options": ["Increase conversions", "Reduce leads", "Limit traffic", "Remove analytics"],
+      "answer": "Increase conversions",
+      "explanation": "Optimizing each stage improves customer progression.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Marketing AI",
+      "question": "AI in marketing is commonly used for:",
+      "options": ["Automation and insights", "Hardware repairs", "Database backups", "Network cabling"],
+      "answer": "Automation and insights",
+      "explanation": "AI improves targeting, personalization, and efficiency.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Chatbots",
+      "question": "Marketing chatbots are primarily used for:",
+      "options": ["Customer interaction automation", "Programming software", "Building servers", "Creating spreadsheets"],
+      "answer": "Customer interaction automation",
+      "explanation": "Chatbots provide support and lead generation.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Social Listening",
+      "question": "Social listening monitors:",
+      "options": ["Online conversations about brands", "Database logs", "Website code", "Printer usage"],
+      "answer": "Online conversations about brands",
+      "explanation": "It helps brands understand customer sentiment.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Brand Analytics",
+      "question": "Brand analytics measures:",
+      "options": ["Brand performance and perception", "Software quality", "Network performance", "Hardware efficiency"],
+      "answer": "Brand performance and perception",
+      "explanation": "Brand metrics evaluate awareness and sentiment.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Marketing Governance",
+      "question": "Marketing governance ensures:",
+      "options": ["Consistency and compliance", "Website hosting", "Database design", "Programming standards"],
+      "answer": "Consistency and compliance",
+      "explanation": "Governance establishes marketing controls and policies.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Data Privacy",
+      "question": "Data privacy regulations are designed to:",
+      "options": ["Protect user information", "Increase ad costs", "Reduce analytics", "Eliminate tracking"],
+      "answer": "Protect user information",
+      "explanation": "Privacy laws govern the collection and use of personal data.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "Marketing Strategy",
+      "question": "A marketing strategy defines:",
+      "options": ["How business goals will be achieved", "Website coding standards", "Database architecture", "Server configuration"],
+      "answer": "How business goals will be achieved",
+      "explanation": "Strategy guides marketing decisions and investments.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "Revenue Operations",
+      "question": "Revenue Operations (RevOps) aligns:",
+      "options": ["Marketing, Sales, and Customer Success", "Design and Engineering", "IT and Finance", "HR and Operations"],
+      "answer": "Marketing, Sales, and Customer Success",
+      "explanation": "RevOps improves revenue generation across teams.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Digital Transformation",
+      "question": "Digital transformation involves:",
+      "options": ["Using technology to improve business processes", "Replacing all employees", "Removing digital tools", "Eliminating automation"],
+      "answer": "Using technology to improve business processes",
+      "explanation": "Organizations adopt digital technologies to increase efficiency and innovation.",
+      "points": 3
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "Enterprise Marketing",
+      "question": "Enterprise marketing primarily focuses on:",
+      "options": ["Large-scale business marketing", "Personal blogging", "Desktop publishing", "Hardware manufacturing"],
+      "answer": "Large-scale business marketing",
+      "explanation": "Enterprise marketing supports complex organizations and multiple markets.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "Marketing Leadership",
+      "question": "Marketing leadership involves:",
+      "options": ["Guiding marketing strategy and teams", "Managing servers", "Writing software", "Building databases"],
+      "answer": "Guiding marketing strategy and teams",
+      "explanation": "Leaders align marketing initiatives with business goals.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "Global Marketing",
+      "question": "Global marketing requires adapting campaigns for:",
+      "options": ["Different regions and cultures", "Only one country", "Only local audiences", "Internal employees"],
+      "answer": "Different regions and cultures",
+      "explanation": "Global campaigns must consider cultural and market differences.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "Martech Architecture",
+      "question": "Martech refers to:",
+      "options": ["Marketing Technology", "Market Testing", "Marketing Team", "Management Technology"],
+      "answer": "Marketing Technology",
+      "explanation": "Martech includes tools used to manage and optimize marketing activities.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "Marketing Innovation",
+      "question": "Marketing innovation focuses on:",
+      "options": ["New approaches and technologies", "Reducing creativity", "Eliminating automation", "Removing analytics"],
+      "answer": "New approaches and technologies",
+      "explanation": "Innovation helps businesses stay competitive.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "AI Marketing Systems",
+      "question": "AI marketing systems are used for:",
+      "options": ["Automation and predictive insights", "Hardware repair", "Database migration", "Network installation"],
+      "answer": "Automation and predictive insights",
+      "explanation": "AI improves targeting, forecasting, and personalization.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "Customer Data Platforms",
+      "question": "A Customer Data Platform (CDP) is used to:",
+      "options": ["Unify customer data", "Create websites", "Build mobile apps", "Manage printers"],
+      "answer": "Unify customer data",
+      "explanation": "CDPs consolidate customer information from multiple sources.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "Enterprise Analytics",
+      "question": "Enterprise analytics helps organizations:",
+      "options": ["Make strategic decisions", "Design hardware", "Manage payroll", "Write software"],
+      "answer": "Make strategic decisions",
+      "explanation": "Analytics transforms data into business insights.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "Marketing Forecasting",
+      "question": "Marketing forecasting predicts:",
+      "options": ["Future performance and trends", "Server failures", "Network traffic only", "Database structure"],
+      "answer": "Future performance and trends",
+      "explanation": "Forecasting supports planning and budgeting.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "Market Intelligence",
+      "question": "Market intelligence provides information about:",
+      "options": ["Customers, competitors, and markets", "Programming languages", "Operating systems", "Hardware components"],
+      "answer": "Customers, competitors, and markets",
+      "explanation": "Intelligence helps organizations make informed decisions.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "Behavioral Analytics",
+      "question": "Behavioral analytics studies:",
+      "options": ["User actions and behavior", "Server hardware", "Database schemas", "Network protocols"],
+      "answer": "User actions and behavior",
+      "explanation": "Behavioral data helps improve customer experiences.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "Demand Generation",
+      "question": "Demand generation aims to:",
+      "options": ["Create interest in products and services", "Reduce awareness", "Eliminate leads", "Increase operational costs"],
+      "answer": "Create interest in products and services",
+      "explanation": "Demand generation drives awareness and pipeline growth.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "Strategic Branding",
+      "question": "Strategic branding focuses on:",
+      "options": ["Long-term brand value", "Short-term discounts only", "Database optimization", "Network design"],
+      "answer": "Long-term brand value",
+      "explanation": "Strong brands create sustainable competitive advantages.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "Product Marketing",
+      "question": "Product marketing connects:",
+      "options": ["Products with customer needs", "Servers with databases", "Networks with hardware", "Employees with payroll"],
+      "answer": "Products with customer needs",
+      "explanation": "Product marketers position and promote products effectively.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "Marketing Governance",
+      "question": "Marketing governance establishes:",
+      "options": ["Policies and standards", "Programming frameworks", "Hardware specifications", "Database indexes"],
+      "answer": "Policies and standards",
+      "explanation": "Governance ensures compliance and consistency.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "Advanced Attribution",
+      "question": "Advanced attribution models analyze:",
+      "options": ["Multiple customer touchpoints", "Server performance", "Database queries", "Printer usage"],
+      "answer": "Multiple customer touchpoints",
+      "explanation": "Advanced attribution measures channel contributions accurately.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "Marketing ROI",
+      "question": "ROI stands for:",
+      "options": ["Return on Investment", "Rate of Interaction", "Reach Optimization Index", "Revenue Output Indicator"],
+      "answer": "Return on Investment",
+      "explanation": "ROI measures profitability relative to investment.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Growth Strategy",
+      "question": "A growth strategy is designed to:",
+      "options": ["Expand business performance", "Reduce customers", "Limit innovation", "Decrease revenue"],
+      "answer": "Expand business performance",
+      "explanation": "Growth strategies focus on sustainable expansion.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Enterprise CRM",
+      "question": "Enterprise CRM platforms help manage:",
+      "options": ["Large-scale customer relationships", "Operating systems", "Programming projects", "Network hardware"],
+      "answer": "Large-scale customer relationships",
+      "explanation": "Enterprise CRM systems support customer engagement at scale.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "Customer Experience Management",
+      "question": "Customer Experience Management focuses on:",
+      "options": ["Improving customer interactions", "Database maintenance", "Website hosting", "Software testing"],
+      "answer": "Improving customer interactions",
+      "explanation": "Positive experiences increase loyalty and retention.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "Digital Business Strategy",
+      "question": "Digital business strategy aligns:",
+      "options": ["Technology with business goals", "Networks with printers", "Hardware with software only", "Databases with spreadsheets"],
+      "answer": "Technology with business goals",
+      "explanation": "Strategy ensures digital investments support growth.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "Marketing Excellence",
+      "question": "Marketing excellence is achieved through:",
+      "options": ["Consistent high performance", "Minimal planning", "No analytics", "Limited customer focus"],
+      "answer": "Consistent high performance",
+      "explanation": "Excellence requires optimization, innovation, and execution.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "Future of Marketing",
+      "question": "The future of marketing is heavily influenced by:",
+      "options": ["AI and automation", "Typewriters", "Paper catalogs only", "Manual reporting"],
+      "answer": "AI and automation",
+      "explanation": "Emerging technologies are transforming marketing practices.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "Integrated Marketing",
+      "question": "Integrated marketing ensures:",
+      "options": ["Consistent messaging across channels", "Separate campaigns only", "Offline advertising only", "Database integration only"],
+      "answer": "Consistent messaging across channels",
+      "explanation": "Integration improves brand recognition and effectiveness.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Strategic Digital Marketing",
+      "question": "Strategic digital marketing focuses on:",
+      "options": ["Long-term digital growth and competitive advantage", "Short-term website traffic only", "Database performance", "Network maintenance"],
+      "answer": "Long-term digital growth and competitive advantage",
+      "explanation": "Strategic marketing aligns digital efforts with business objectives.",
+      "points": 4
+    }
+  ]
+}

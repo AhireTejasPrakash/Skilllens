@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillLens | Skill Analysis Report</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-100">
+  <nav class="bg-white border-b">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h2 class="font-bold text-xl">SkillLens <span class="text-orange-500">Enterprise</span></h2>
+      <a href="/skill-analysis" class="text-sm hover:text-orange-500">New Assessment</a>
+    </div>
+  </nav>
+
+  <section class="primary-bg py-12 text-white text-center">
+    <h1 class="text-4xl font-bold">Skill Assessment & Career Intelligence Report</h1>
+    <p class="mt-3 text-gray-300">Professional insights generated from your MCQ performance and behavior signals.</p>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-6 py-10 space-y-8">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-8 text-center rounded-xl shadow border">
+        <h3 class="text-lg font-semibold">Overall Score</h3>
+        <p id="overall-score" class="text-5xl font-bold text-orange-500 mt-4">--</p>
+        <p id="skill-level" class="text-sm text-slate-600 mt-2">--</p>
+      </div>
+
+      <div class="bg-white p-8 text-center rounded-xl shadow border">
+        <h3 class="text-lg font-semibold">Human Authenticity Score</h3>
+        <p id="human-score" class="text-5xl font-bold text-green-600 mt-4">--</p>
+        <p id="human-status" class="text-sm text-slate-600 mt-2">--</p>
+      </div>
+    </div>
+
+    <div class="bg-white p-8 rounded-xl shadow border">
+      <h3 class="text-xl font-semibold mb-6">Domain Mastery (Radar)</h3>
+      <div class="h-[450px]">
+        <canvas id="skillRadar"></canvas>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-8 rounded-xl shadow border">
+        <h3 class="text-xl font-semibold text-green-600 mb-4">Strengths</h3>
+        <div id="strengths-container" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div class="bg-white p-8 rounded-xl shadow border">
+        <h3 class="text-xl font-semibold text-red-600 mb-4">Skill Gaps</h3>
+        <div id="gaps-container" class="flex flex-wrap gap-2"></div>
+      </div>
+    </div>
+
+    <div class="bg-white p-8 rounded-xl shadow border">
+      <h3 class="text-xl font-semibold mb-6">Learning Roadmap</h3>
+      <div id="roadmap-container" class="grid md:grid-cols-2 gap-4"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-8 rounded-xl shadow border">
+        <h3 class="text-xl font-semibold mb-4">Career Level Detection</h3>
+        <p id="career-level" class="text-3xl font-bold text-orange-500">--</p>
+        <div class="mt-4">
+          <h4 class="font-semibold text-slate-700 mb-2">Recommendations</h4>
+          <ul id="career-rec-list" class="list-disc pl-5 text-slate-700 space-y-1"></ul>
+        </div>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow border">
+        <h3 class="text-xl font-semibold mb-4">Recommended Jobs</h3>
+        <div id="job-matching-container" class="space-y-4"></div>
+      </div>
+
+    </div>
+
+    <div class="bg-white p-8 rounded-xl shadow border">
+      <h3 class="text-xl font-semibold mb-6">Readiness Score</h3>
+      <p id="readiness-score" class="text-5xl font-bold text-green-600 text-center">--</p>
+      <p id="readiness-status" class="text-center text-slate-700 mt-2">--</p>
+    </div>
+
+    <div class="bg-white p-8 rounded-xl shadow border">
+      <h3 class="text-xl font-semibold mb-6">Human Verification</h3>
+      <div class="grid md:grid-cols-4 gap-4">
+        <div class="bg-slate-50 p-5 rounded-xl text-center">
+          <h4>Paste Attempts</h4>
+          <p id="paste-attempts" class="text-3xl font-bold mt-2">0</p>
+        </div>
+        <div class="bg-slate-50 p-5 rounded-xl text-center">
+          <h4>Tab Switches</h4>
+          <p id="tab-switches" class="text-3xl font-bold mt-2">0</p>
+        </div>
+        <div class="bg-slate-50 p-5 rounded-xl text-center">
+          <h4>Avg Response Time</h4>
+          <p id="avg-time" class="text-3xl font-bold mt-2">0s</p>
+        </div>
+        <div class="bg-slate-50 p-5 rounded-xl text-center">
+          <h4>AI Probability</h4>
+          <p id="ai-probability" class="text-3xl font-bold mt-2">Low</p>
+        </div>
+      </div>
+
+      <div class="mt-6 text-slate-700">
+        <h4 class="font-semibold mb-2">Stored Anti-Cheat Violations</h4>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-sm">focusViolations: <span id="focus-violations" class="font-semibold">0</span></span>
+          <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-sm">fullscreenViolations: <span id="fullscreen-violations" class="font-semibold">0</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .primary-bg{ background:#0f172a; }
+  </style>
+
+  <script>
+    const report = JSON.parse(sessionStorage.getItem('skillAnalysisReport'));
+
+    function setText(id,val){
+      const el = document.getElementById(id);
+      if(el) el.innerText = (val ?? '--');
+    }
+
+    if(report){
+      // overall
+      const percentage = report.percentage ?? 0;
+      setText('overall-score', percentage + '%');
+      const level = report.careerLevelDetection || 'Intermediate';
+      setText('skill-level', 'Skill Level: ' + level);
+
+      // human
+      const human = report.humanVerification || {};
+      setText('human-score', (human.humanScore ?? 0) + '%');
+      setText('human-status', human.humanVerificationStatus || '--');
+
+      // radar chart
+      const canvas = document.getElementById('skillRadar');
+      const labels = [
+        'Easy','Intermediate','Intermediate Advanced','Advanced','Domain Fit'
+      ];
+      const easyV = report.easy ?? 0;
+      const intV = report.intermediate ?? 0;
+      const iaV = report.intermediateAdvanced ?? 0;
+      const advV = report.advanced ?? 0;
+      const radarValues = [
+        Math.min(100, easyV * 20),
+        Math.min(100, intV * 20),
+        Math.min(100, iaV * 20),
+        Math.min(100, advV * 20),
+        Math.min(100, percentage)
+      ];
+
+      new Chart(canvas, {
+        type:'radar',
+        data:{
+          labels: labels,
+          datasets:[{
+            label:'Skill Alignment',
+            data: radarValues,
+            backgroundColor:'rgba(249,115,22,.2)',
+            borderColor:'#f97316',
+            borderWidth:2
+          }]
+        },
+        options:{
+          responsive:true,
+          maintainAspectRatio:false,
+          scales:{
+            r:{
+              min:0,
+              max:100,
+              ticks:{ stepSize:20 }
+            }
+          }
+        }
+      });
+
+      // strengths/gaps
+      const strengths = document.getElementById('strengths-container');
+      (report.strengths || []).forEach(skill => {
+        strengths.innerHTML += `<span class="px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm">${skill}</span>`;
+      });
+      const gaps = document.getElementById('gaps-container');
+      (report.skillGaps || []).forEach(skill => {
+        gaps.innerHTML += `<span class="px-3 py-1 rounded-full bg-red-100 text-red-700 text-sm">${skill}</span>`;
+      });
+
+      // roadmap
+      const roadmap = document.getElementById('roadmap-container');
+      (report.roadmap || []).forEach((skill, idx) => {
+        roadmap.innerHTML += `
+          <div class="border rounded-xl p-5">
+            <h4 class="font-semibold text-orange-500">Week ${idx+1}</h4>
+            <p class="mt-2 text-slate-700">${skill.skill || skill}</p>
+            <p class="text-sm text-slate-500 mt-1">${skill.phase || ''} • ${skill.difficulty || ''}</p>
+          </div>
+        `;
+      });
+
+      // career
+      setText('career-level', report.careerLevelDetection || 'Intermediate');
+      const list = document.getElementById('career-rec-list');
+      (report.careerRecommendations || []).forEach(item => {
+        const li = document.createElement('li');
+        li.innerText = item;
+        list.appendChild(li);
+      });
+
+      // jobs
+      const jobsBox = document.getElementById('job-matching-container');
+      (report.jobMatchingEngine || []).forEach(job => {
+        // Salary range derived from readiness/percentage (placeholder until real market model is merged)
+        const pct = report.percentage ?? 0;
+        const baseLow = 250000;
+        const low = Math.max(80000, Math.round(baseLow + (pct * 2500)));
+        const high = low + Math.round((pct * 1800) + 80000);
+        const salaryRange = `₹${low.toLocaleString()} - ₹${high.toLocaleString()}`;
+
+        jobsBox.innerHTML += `
+          <div class="border rounded-xl p-5">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-semibold">${job.jobTitle || 'Role'}</h4>
+                <p class="text-orange-500 mt-1">Match: ${job.match ?? 0}%</p>
+                <p class="text-sm text-slate-600 mt-2">Market Demand: ${job.demand ?? 0}%</p>
+              </div>
+              <div class="text-right">
+                <p class="text-sm font-semibold text-slate-700">Salary Range</p>
+                <p class="text-orange-600 font-bold">${salaryRange}</p>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm text-slate-700">
+              <div><span class="font-semibold">Required:</span> ${(job.requiredSkills || []).slice(0,3).join(', ') || '—'}</div>
+              <div class="mt-1"><span class="font-semibold">Missing:</span> ${(job.missingSkills || []).slice(0,3).join(', ') || '—'}</div>
+            </div>
+          </div>
+        `;
+      });
+
+
+      // readiness
+      const readiness = report.readinessScore ?? percentage;
+      setText('readiness-score', readiness + '%');
+      const status = readiness < 60 ? 'Needs Improvement' : 'Job Ready';
+      setText('readiness-status', status + ': ' + readiness + '%');
+
+      // human verification signals
+      setText('paste-attempts', report.pasteAttempts ?? 0);
+      setText('tab-switches', report.tabSwitches ?? 0);
+      setText('avg-time', (report.avgResponseTime ?? 0) + 's');
+      setText('ai-probability', report.aiProbability?.label || report.aiProbability || 'Low');
+
+      setText('focus-violations', report.focusViolations ?? 0);
+      setText('fullscreen-violations', report.fullscreenViolations ?? 0);
+    }
+  </script>
+</body>
+</html>
+

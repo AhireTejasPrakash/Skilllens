@@ -1,0 +1,1144 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Technical Writing Fundamentals",
+      "question": "What is the primary goal of technical writing?",
+      "options": [
+        "Communicate information clearly",
+        "Entertain readers",
+        "Sell products directly",
+        "Create advertisements"
+      ],
+      "answer": "Communicate information clearly",
+      "explanation": "Technical writing focuses on delivering accurate and understandable information.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Documentation Basics",
+      "question": "Documentation is used to:",
+      "options": [
+        "Record and share information",
+        "Design logos",
+        "Manage servers",
+        "Create databases"
+      ],
+      "answer": "Record and share information",
+      "explanation": "Documentation helps users understand processes, systems, and products.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "Audience Analysis",
+      "question": "Audience analysis helps writers:",
+      "options": [
+        "Understand readers' needs",
+        "Increase storage space",
+        "Build software",
+        "Manage networks"
+      ],
+      "answer": "Understand readers' needs",
+      "explanation": "Knowing the audience improves communication effectiveness.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "Writing Clarity",
+      "question": "Clear writing should be:",
+      "options": [
+        "Simple and understandable",
+        "Complex and lengthy",
+        "Technical only",
+        "Ambiguous"
+      ],
+      "answer": "Simple and understandable",
+      "explanation": "Clarity improves reader comprehension.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "Grammar Basics",
+      "question": "Grammar helps ensure:",
+      "options": [
+        "Correct language usage",
+        "Faster internet",
+        "Better graphics",
+        "More storage"
+      ],
+      "answer": "Correct language usage",
+      "explanation": "Good grammar improves professionalism and readability.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "Sentence Structure",
+      "question": "A complete sentence must contain:",
+      "options": [
+        "Subject and verb",
+        "Only a noun",
+        "Only a verb",
+        "Only punctuation"
+      ],
+      "answer": "Subject and verb",
+      "explanation": "A sentence requires both a subject and a predicate.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "Active Voice",
+      "question": "Which sentence uses active voice?",
+      "options": [
+        "The writer created the document.",
+        "The document was created by the writer.",
+        "The document is being created.",
+        "The document has been created."
+      ],
+      "answer": "The writer created the document.",
+      "explanation": "Active voice clearly identifies who performs the action.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "Passive Voice",
+      "question": "Which sentence uses passive voice?",
+      "options": [
+        "The document was reviewed by the team.",
+        "The team reviewed the document.",
+        "The manager approved the report.",
+        "The user opened the file."
+      ],
+      "answer": "The document was reviewed by the team.",
+      "explanation": "Passive voice emphasizes the action rather than the actor.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Technical Vocabulary",
+      "question": "Technical vocabulary should be:",
+      "options": [
+        "Accurate and appropriate",
+        "Confusing",
+        "Unrelated",
+        "Excessively complex"
+      ],
+      "answer": "Accurate and appropriate",
+      "explanation": "Correct terminology improves understanding.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Formatting Basics",
+      "question": "Formatting helps improve:",
+      "options": [
+        "Readability",
+        "Internet speed",
+        "Database performance",
+        "Hardware efficiency"
+      ],
+      "answer": "Readability",
+      "explanation": "Good formatting makes content easier to scan and understand.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Headings and Subheadings",
+      "question": "Headings are used to:",
+      "options": [
+        "Organize content",
+        "Increase file size",
+        "Replace paragraphs",
+        "Store data"
+      ],
+      "answer": "Organize content",
+      "explanation": "Headings improve navigation and structure.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Lists and Tables",
+      "question": "Lists are useful for:",
+      "options": [
+        "Presenting information clearly",
+        "Creating software",
+        "Managing servers",
+        "Building websites"
+      ],
+      "answer": "Presenting information clearly",
+      "explanation": "Lists improve readability and organization.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "User Guides",
+      "question": "A user guide helps users:",
+      "options": [
+        "Understand how to use a product",
+        "Manage databases",
+        "Develop software",
+        "Design logos"
+      ],
+      "answer": "Understand how to use a product",
+      "explanation": "User guides provide instructions and support.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "Instruction Writing",
+      "question": "Instructions should be:",
+      "options": [
+        "Clear and sequential",
+        "Random",
+        "Overly technical",
+        "Unstructured"
+      ],
+      "answer": "Clear and sequential",
+      "explanation": "Step-by-step instructions improve usability.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "SOP Basics",
+      "question": "SOP stands for:",
+      "options": [
+        "Standard Operating Procedure",
+        "System Operation Plan",
+        "Software Optimization Process",
+        "Strategic Operations Policy"
+      ],
+      "answer": "Standard Operating Procedure",
+      "explanation": "SOPs document standard methods for completing tasks.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "Business Writing",
+      "question": "Business writing should be:",
+      "options": [
+        "Professional and concise",
+        "Informal only",
+        "Highly emotional",
+        "Unstructured"
+      ],
+      "answer": "Professional and concise",
+      "explanation": "Business communication values clarity and professionalism.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Email Writing",
+      "question": "A professional email should include:",
+      "options": [
+        "A clear subject line",
+        "No subject line",
+        "Only attachments",
+        "Informal language only"
+      ],
+      "answer": "A clear subject line",
+      "explanation": "Subject lines help recipients understand the purpose.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Report Writing",
+      "question": "Reports are used to:",
+      "options": [
+        "Present information and findings",
+        "Create software",
+        "Manage hardware",
+        "Configure networks"
+      ],
+      "answer": "Present information and findings",
+      "explanation": "Reports communicate analysis and recommendations.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Editing Basics",
+      "question": "Editing focuses on:",
+      "options": [
+        "Improving content quality",
+        "Deleting all content",
+        "Changing file formats only",
+        "Increasing page count"
+      ],
+      "answer": "Improving content quality",
+      "explanation": "Editing improves clarity, structure, and accuracy.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "Proofreading",
+      "question": "Proofreading is primarily used to find:",
+      "options": [
+        "Grammar and spelling errors",
+        "Marketing opportunities",
+        "Database issues",
+        "Network problems"
+      ],
+      "answer": "Grammar and spelling errors",
+      "explanation": "Proofreading is the final quality check before publication.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "Documentation Tools",
+      "question": "Which tool is commonly used for documentation?",
+      "options": [
+        "Microsoft Word",
+        "Router",
+        "Firewall",
+        "Database Server"
+      ],
+      "answer": "Microsoft Word",
+      "explanation": "Word is widely used for creating documentation.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "Markdown Basics",
+      "question": "Markdown is used for:",
+      "options": [
+        "Formatting text using simple syntax",
+        "Managing databases",
+        "Creating spreadsheets",
+        "Editing videos"
+      ],
+      "answer": "Formatting text using simple syntax",
+      "explanation": "Markdown is popular for documentation and technical content.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Version Control Basics",
+      "question": "Version control helps track:",
+      "options": [
+        "Document changes",
+        "Internet speed",
+        "Hardware usage",
+        "Printer settings"
+      ],
+      "answer": "Document changes",
+      "explanation": "Version control maintains a history of revisions.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "Content Organization",
+      "question": "Well-organized content helps readers:",
+      "options": [
+        "Find information quickly",
+        "Increase storage",
+        "Build software",
+        "Manage networks"
+      ],
+      "answer": "Find information quickly",
+      "explanation": "Logical organization improves usability.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Writing Ethics",
+      "question": "Writing ethics requires:",
+      "options": [
+        "Accuracy and honesty",
+        "Plagiarism",
+        "Misleading information",
+        "Ignoring sources"
+      ],
+      "answer": "Accuracy and honesty",
+      "explanation": "Ethical writing builds trust and credibility.",
+      "points": 1
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "Information Architecture",
+      "question": "Information architecture focuses on:",
+      "options": ["Organizing content effectively", "Creating advertisements", "Building hardware", "Managing payroll"],
+      "answer": "Organizing content effectively",
+      "explanation": "Information architecture helps users find information easily.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "Style Guides",
+      "question": "A style guide ensures:",
+      "options": ["Consistency in writing", "Faster internet", "More storage", "Better graphics"],
+      "answer": "Consistency in writing",
+      "explanation": "Style guides define standards for language and formatting.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "API Documentation",
+      "question": "API documentation explains:",
+      "options": ["How developers use an API", "How to install hardware", "How to design logos", "How to manage payroll"],
+      "answer": "How developers use an API",
+      "explanation": "API documentation provides endpoints, parameters, and examples.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "Software Documentation",
+      "question": "Software documentation helps users:",
+      "options": ["Understand software functionality", "Build networks", "Create advertisements", "Manage databases"],
+      "answer": "Understand software functionality",
+      "explanation": "Documentation explains features, installation, and usage.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Knowledge Bases",
+      "question": "A knowledge base is used to:",
+      "options": ["Store and share information", "Create software", "Manage hardware", "Run marketing campaigns"],
+      "answer": "Store and share information",
+      "explanation": "Knowledge bases provide self-service support resources.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Release Notes",
+      "question": "Release notes describe:",
+      "options": ["Changes in a software release", "Financial reports", "Employee records", "Marketing plans"],
+      "answer": "Changes in a software release",
+      "explanation": "Release notes inform users about updates and fixes.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Requirements Documentation",
+      "question": "Requirements documentation defines:",
+      "options": ["Project needs and expectations", "Sales targets", "Database backups", "Network topology"],
+      "answer": "Project needs and expectations",
+      "explanation": "Requirements guide development and project execution.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "Technical Specifications",
+      "question": "Technical specifications provide:",
+      "options": ["Detailed technical requirements", "Marketing content", "Financial forecasts", "HR policies"],
+      "answer": "Detailed technical requirements",
+      "explanation": "Specifications define system characteristics and constraints.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "Process Documentation",
+      "question": "Process documentation describes:",
+      "options": ["How tasks are performed", "How products are sold", "How servers are built", "How databases are indexed"],
+      "answer": "How tasks are performed",
+      "explanation": "Process documents standardize workflows.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Flowcharts",
+      "question": "Flowcharts are used to:",
+      "options": ["Visualize processes", "Store files", "Write code", "Manage hardware"],
+      "answer": "Visualize processes",
+      "explanation": "Flowcharts show steps and decision points.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Diagrams",
+      "question": "Diagrams help by:",
+      "options": ["Representing information visually", "Increasing storage", "Running applications", "Creating databases"],
+      "answer": "Representing information visually",
+      "explanation": "Visual representations improve understanding.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Content Strategy",
+      "question": "Content strategy focuses on:",
+      "options": ["Planning and managing content", "Building servers", "Designing hardware", "Managing payroll"],
+      "answer": "Planning and managing content",
+      "explanation": "A content strategy aligns content with business goals.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "Documentation Planning",
+      "question": "Documentation planning helps:",
+      "options": ["Define documentation scope and goals", "Optimize databases", "Create advertisements", "Manage networks"],
+      "answer": "Define documentation scope and goals",
+      "explanation": "Planning improves documentation quality and efficiency.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Document Templates",
+      "question": "Templates are useful because they:",
+      "options": ["Ensure consistency", "Increase file size", "Replace proofreading", "Reduce readability"],
+      "answer": "Ensure consistency",
+      "explanation": "Templates standardize document structure and formatting.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Accessibility Writing",
+      "question": "Accessible writing aims to:",
+      "options": ["Be usable by all readers", "Increase complexity", "Use technical jargon only", "Reduce readability"],
+      "answer": "Be usable by all readers",
+      "explanation": "Accessibility improves content usability for diverse audiences.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "UX Writing",
+      "question": "UX writing focuses on:",
+      "options": ["User interface content", "Database design", "Network configuration", "Server maintenance"],
+      "answer": "User interface content",
+      "explanation": "UX writing improves user experience through clear messaging.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "Content Reviews",
+      "question": "Content reviews help ensure:",
+      "options": ["Quality and accuracy", "Faster downloads", "More storage", "Lower bandwidth usage"],
+      "answer": "Quality and accuracy",
+      "explanation": "Reviews identify errors and improvement opportunities.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "Collaborative Writing",
+      "question": "Collaborative writing involves:",
+      "options": ["Multiple contributors", "One author only", "Automated systems only", "Database administrators only"],
+      "answer": "Multiple contributors",
+      "explanation": "Teams often work together on documentation projects.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Documentation Metrics",
+      "question": "Documentation metrics are used to:",
+      "options": ["Measure documentation effectiveness", "Design software", "Build hardware", "Create advertisements"],
+      "answer": "Measure documentation effectiveness",
+      "explanation": "Metrics help evaluate content performance.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "Localization Basics",
+      "question": "Localization adapts content for:",
+      "options": ["Specific regions and languages", "Database systems", "Network devices", "Hardware platforms"],
+      "answer": "Specific regions and languages",
+      "explanation": "Localization makes content culturally appropriate.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Content Management Systems",
+      "question": "A CMS is used to:",
+      "options": ["Manage digital content", "Build processors", "Create databases only", "Configure routers"],
+      "answer": "Manage digital content",
+      "explanation": "CMS platforms help create, organize, and publish content.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Structured Authoring",
+      "question": "Structured authoring organizes content using:",
+      "options": ["Defined structures and rules", "Random formatting", "Handwritten notes", "Manual filing systems"],
+      "answer": "Defined structures and rules",
+      "explanation": "Structured content is easier to reuse and manage.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Content Governance",
+      "question": "Content governance establishes:",
+      "options": ["Content standards and policies", "Network security rules", "Database indexes", "Programming frameworks"],
+      "answer": "Content standards and policies",
+      "explanation": "Governance ensures quality and consistency.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Stakeholder Communication",
+      "question": "Stakeholder communication aims to:",
+      "options": ["Keep stakeholders informed", "Manage hardware", "Write software", "Design logos"],
+      "answer": "Keep stakeholders informed",
+      "explanation": "Effective communication supports project success.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Documentation Lifecycle",
+      "question": "The documentation lifecycle includes:",
+      "options": ["Creation, maintenance, and retirement", "Marketing only", "Development only", "Testing only"],
+      "answer": "Creation, maintenance, and retirement",
+      "explanation": "Documentation requires ongoing management throughout its lifecycle.",
+      "points": 2
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Advanced API Documentation",
+      "question": "Good API documentation should include:",
+      "options": ["Endpoints, parameters, and examples", "Only API names", "Only diagrams", "Only source code"],
+      "answer": "Endpoints, parameters, and examples",
+      "explanation": "Developers need complete usage information to integrate APIs.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "Developer Documentation",
+      "question": "Developer documentation is primarily written for:",
+      "options": ["Software developers", "Customers only", "Sales teams", "Accountants"],
+      "answer": "Software developers",
+      "explanation": "Developer docs help programmers understand systems and APIs.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "SDK Documentation",
+      "question": "SDK documentation explains how to:",
+      "options": ["Use software development kits", "Manage databases", "Create advertisements", "Configure printers"],
+      "answer": "Use software development kits",
+      "explanation": "SDK documentation provides setup instructions and code examples.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Technical Content Design",
+      "question": "Technical content design focuses on:",
+      "options": ["User-centered information delivery", "Hardware manufacturing", "Financial reporting", "Network monitoring"],
+      "answer": "User-centered information delivery",
+      "explanation": "Content should be structured around user needs.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "Information Mapping",
+      "question": "Information mapping helps:",
+      "options": ["Organize complex information", "Create databases", "Build servers", "Manage payroll"],
+      "answer": "Organize complex information",
+      "explanation": "Information mapping improves readability and navigation.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Knowledge Management",
+      "question": "Knowledge management focuses on:",
+      "options": ["Capturing and sharing knowledge", "Writing code", "Designing networks", "Building hardware"],
+      "answer": "Capturing and sharing knowledge",
+      "explanation": "Organizations use knowledge management to preserve expertise.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Single-Sourcing",
+      "question": "Single-sourcing means:",
+      "options": ["Reusing content from one source", "Using one author only", "Publishing one document", "Using one language only"],
+      "answer": "Reusing content from one source",
+      "explanation": "Single-sourcing improves consistency and efficiency.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "DITA Basics",
+      "question": "DITA stands for:",
+      "options": ["Darwin Information Typing Architecture", "Digital Information Transfer Architecture", "Data Integration Technology Architecture", "Document Information Tracking Architecture"],
+      "answer": "Darwin Information Typing Architecture",
+      "explanation": "DITA is a structured authoring standard for technical documentation.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "Content Modeling",
+      "question": "Content modeling defines:",
+      "options": ["Content structure and relationships", "Database backups", "Marketing plans", "Network topology"],
+      "answer": "Content structure and relationships",
+      "explanation": "Models help organize and manage content systematically.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "Documentation Automation",
+      "question": "Documentation automation helps:",
+      "options": ["Reduce manual documentation tasks", "Increase writing effort", "Replace documentation", "Eliminate reviews"],
+      "answer": "Reduce manual documentation tasks",
+      "explanation": "Automation improves efficiency and consistency.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "Docs-as-Code",
+      "question": "Docs-as-Code treats documentation like:",
+      "options": ["Software projects", "Marketing campaigns", "Financial reports", "Network devices"],
+      "answer": "Software projects",
+      "explanation": "Documentation uses version control and development workflows.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Technical Editing",
+      "question": "Technical editing focuses on:",
+      "options": ["Accuracy and clarity", "Programming", "Network design", "Hardware maintenance"],
+      "answer": "Accuracy and clarity",
+      "explanation": "Editors improve readability and correctness.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Enterprise Documentation",
+      "question": "Enterprise documentation supports:",
+      "options": ["Large organizations and systems", "Small personal blogs", "Gaming communities", "Social media posts only"],
+      "answer": "Large organizations and systems",
+      "explanation": "Enterprise documentation manages complex information needs.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "Content Analytics",
+      "question": "Content analytics measures:",
+      "options": ["Content performance", "Server temperatures", "Database sizes", "Network speed"],
+      "answer": "Content performance",
+      "explanation": "Analytics helps improve content effectiveness.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "Search Optimization for Docs",
+      "question": "Documentation search optimization improves:",
+      "options": ["Content discoverability", "Printer performance", "Storage capacity", "Processor speed"],
+      "answer": "Content discoverability",
+      "explanation": "Users can find information more efficiently.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Documentation QA",
+      "question": "Documentation QA ensures:",
+      "options": ["Documentation quality", "Marketing success", "Database performance", "Website uptime"],
+      "answer": "Documentation quality",
+      "explanation": "QA reviews accuracy, consistency, and completeness.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Regulatory Documentation",
+      "question": "Regulatory documentation helps organizations:",
+      "options": ["Meet legal requirements", "Increase website traffic", "Build software", "Manage hardware"],
+      "answer": "Meet legal requirements",
+      "explanation": "Regulated industries require specific documentation.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Compliance Documentation",
+      "question": "Compliance documentation demonstrates:",
+      "options": ["Adherence to standards", "Advertising performance", "Database growth", "Server utilization"],
+      "answer": "Adherence to standards",
+      "explanation": "Compliance records show that requirements are met.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Documentation Strategy",
+      "question": "Documentation strategy aligns documentation with:",
+      "options": ["Business goals", "Network devices", "Hardware upgrades", "Payroll systems"],
+      "answer": "Business goals",
+      "explanation": "A strategy ensures documentation supports organizational objectives.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Content Operations",
+      "question": "Content operations manage:",
+      "options": ["Content creation workflows", "Database servers", "Office equipment", "Financial systems"],
+      "answer": "Content creation workflows",
+      "explanation": "Content Ops improves efficiency and governance.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Documentation Leadership",
+      "question": "Documentation leaders are responsible for:",
+      "options": ["Guiding documentation teams", "Building hardware", "Programming applications", "Managing networks"],
+      "answer": "Guiding documentation teams",
+      "explanation": "Leadership ensures documentation quality and direction.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Documentation Architecture",
+      "question": "Documentation architecture defines:",
+      "options": ["How documentation is structured", "Website hosting plans", "Database schemas", "Network protocols"],
+      "answer": "How documentation is structured",
+      "explanation": "Architecture improves scalability and usability.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "Change Management Documentation",
+      "question": "Change management documentation records:",
+      "options": ["System and process changes", "Marketing campaigns", "Payroll information", "Website traffic"],
+      "answer": "System and process changes",
+      "explanation": "Documentation supports controlled change implementation.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "Advanced UX Writing",
+      "question": "Advanced UX writing focuses on:",
+      "options": ["Improving user interactions", "Database administration", "Network security", "Financial analysis"],
+      "answer": "Improving user interactions",
+      "explanation": "Clear microcopy improves user experiences.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Documentation Excellence",
+      "question": "Documentation excellence is achieved through:",
+      "options": ["High-quality, user-focused content", "Long documents only", "Complex language", "Minimal reviews"],
+      "answer": "High-quality, user-focused content",
+      "explanation": "Excellent documentation is accurate, useful, and accessible.",
+      "points": 3
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "Enterprise Content Strategy",
+      "question": "Enterprise content strategy aligns content with:",
+      "options": ["Business objectives", "Hardware upgrades", "Network traffic", "Database storage"],
+      "answer": "Business objectives",
+      "explanation": "Content strategy ensures content supports organizational goals.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "Documentation Governance",
+      "question": "Documentation governance establishes:",
+      "options": ["Policies and standards", "Marketing budgets", "Database indexes", "Server settings"],
+      "answer": "Policies and standards",
+      "explanation": "Governance ensures consistency and compliance.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "AI-Assisted Writing",
+      "question": "AI-assisted writing is primarily used to:",
+      "options": ["Improve writing efficiency", "Replace all documentation", "Manage hardware", "Build networks"],
+      "answer": "Improve writing efficiency",
+      "explanation": "AI tools help generate, edit, and improve content.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "Knowledge Architecture",
+      "question": "Knowledge architecture focuses on:",
+      "options": ["Structuring organizational knowledge", "Website hosting", "Database backups", "Hardware design"],
+      "answer": "Structuring organizational knowledge",
+      "explanation": "It helps users locate and understand information.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "Content Engineering",
+      "question": "Content engineering applies engineering principles to:",
+      "options": ["Content creation and management", "Building servers", "Creating advertisements", "Managing payroll"],
+      "answer": "Content creation and management",
+      "explanation": "Content engineering improves scalability and reuse.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "Documentation Platforms",
+      "question": "Documentation platforms are used to:",
+      "options": ["Create and publish documentation", "Manage hardware", "Configure networks", "Build databases"],
+      "answer": "Create and publish documentation",
+      "explanation": "Platforms centralize documentation workflows.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "Information Systems",
+      "question": "Information systems help organizations:",
+      "options": ["Manage and distribute information", "Design logos", "Build processors", "Create games"],
+      "answer": "Manage and distribute information",
+      "explanation": "Information systems support business processes and decision-making.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "Digital Knowledge Management",
+      "question": "Digital knowledge management focuses on:",
+      "options": ["Managing knowledge using technology", "Building hardware", "Running networks", "Writing code"],
+      "answer": "Managing knowledge using technology",
+      "explanation": "Technology improves knowledge sharing and retention.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "Documentation Analytics",
+      "question": "Documentation analytics measures:",
+      "options": ["Documentation usage and performance", "CPU speed", "Database growth", "Network traffic"],
+      "answer": "Documentation usage and performance",
+      "explanation": "Analytics provides insights into content effectiveness.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "Global Documentation",
+      "question": "Global documentation is designed for:",
+      "options": ["International audiences", "Local audiences only", "Developers only", "Managers only"],
+      "answer": "International audiences",
+      "explanation": "Global documentation supports multiple regions and cultures.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "Localization Strategy",
+      "question": "Localization strategy ensures content is:",
+      "options": ["Culturally appropriate", "Technically complex", "Shorter", "Hidden"],
+      "answer": "Culturally appropriate",
+      "explanation": "Localization adapts content for specific regions.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "Documentation Automation Architecture",
+      "question": "Automation architecture defines:",
+      "options": ["How documentation automation operates", "Database schemas", "Network topologies", "Financial systems"],
+      "answer": "How documentation automation operates",
+      "explanation": "Architecture supports scalable automation.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "Content Intelligence",
+      "question": "Content intelligence uses:",
+      "options": ["Data and AI insights", "Manual filing systems", "Paper documents only", "Network hardware"],
+      "answer": "Data and AI insights",
+      "explanation": "Content intelligence improves decision-making.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "Enterprise Knowledge Systems",
+      "question": "Enterprise knowledge systems are designed to:",
+      "options": ["Store and share organizational knowledge", "Host games", "Build websites", "Manage payroll"],
+      "answer": "Store and share organizational knowledge",
+      "explanation": "These systems support knowledge retention and access.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "Documentation Transformation",
+      "question": "Documentation transformation focuses on:",
+      "options": ["Modernizing documentation practices", "Reducing content quality", "Removing standards", "Deleting archives"],
+      "answer": "Modernizing documentation practices",
+      "explanation": "Transformation improves efficiency and user experience.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "Strategic Communication",
+      "question": "Strategic communication aligns messaging with:",
+      "options": ["Business goals", "Database structures", "Hardware specifications", "Network devices"],
+      "answer": "Business goals",
+      "explanation": "Communication should support organizational objectives.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "Information Governance",
+      "question": "Information governance ensures:",
+      "options": ["Proper management of information", "Website hosting", "Software development", "Printer maintenance"],
+      "answer": "Proper management of information",
+      "explanation": "Governance establishes policies and controls.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Documentation Innovation",
+      "question": "Documentation innovation introduces:",
+      "options": ["New approaches and technologies", "Manual-only workflows", "Paper-only processes", "No automation"],
+      "answer": "New approaches and technologies",
+      "explanation": "Innovation improves documentation effectiveness.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Content Lifecycle Management",
+      "question": "Content lifecycle management covers:",
+      "options": ["Creation through retirement", "Publishing only", "Editing only", "Reviewing only"],
+      "answer": "Creation through retirement",
+      "explanation": "Content requires management throughout its lifecycle.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "Enterprise Content Operations",
+      "question": "Content operations focus on:",
+      "options": ["Managing content workflows", "Network administration", "Hardware maintenance", "Software testing"],
+      "answer": "Managing content workflows",
+      "explanation": "Operations improve efficiency and consistency.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "Documentation Leadership Strategy",
+      "question": "Documentation leaders are responsible for:",
+      "options": ["Vision and direction", "Database backups", "Printer support", "Network cabling"],
+      "answer": "Vision and direction",
+      "explanation": "Leadership guides documentation programs and teams.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "Future of Technical Writing",
+      "question": "The future of technical writing is strongly influenced by:",
+      "options": ["AI and automation", "Typewriters", "Manual filing", "Fax machines"],
+      "answer": "AI and automation",
+      "explanation": "Emerging technologies are changing content creation.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "AI Documentation Systems",
+      "question": "AI documentation systems can:",
+      "options": ["Generate and improve documentation", "Build hardware", "Manage payroll", "Design networks"],
+      "answer": "Generate and improve documentation",
+      "explanation": "AI assists with content generation and maintenance.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "Content Excellence",
+      "question": "Content excellence requires:",
+      "options": ["Accuracy, usability, and quality", "Long documents only", "Complex wording", "No reviews"],
+      "answer": "Accuracy, usability, and quality",
+      "explanation": "Excellent content serves user needs effectively.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Strategic Technical Communication",
+      "question": "Strategic technical communication focuses on:",
+      "options": ["Delivering information aligned with organizational goals", "Database management", "Hardware design", "Network maintenance"],
+      "answer": "Delivering information aligned with organizational goals",
+      "explanation": "Communication strategy ensures business value and user success.",
+      "points": 4
+    }
+  ]
+}

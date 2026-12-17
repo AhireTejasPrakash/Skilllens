@@ -1,0 +1,43 @@
+# TODO (SkillLens Skill Assessment & Career Intelligence Platform)
+
+- [ ] Inspect existing assessment endpoints and data formats (done)
+- [ ] Add new folder structure:
+  - [ ] `/skill-analysis/domain-selection`
+  - [ ] `/skill-analysis/exam`
+  - [ ] `/skill-analysis/report`
+- [ ] Add new backend APIs/services:
+  - [ ] `/api/skill-analysis/domains`
+  - [ ] `/api/skill-analysis/generate-exam`
+  - [ ] `/api/skill-analysis/submit`
+  - [ ] Create services: `assessmentService`, `scoringService`, `recommendationService`, `behaviorAnalysisService`
+- [ ] Add new pages (templates):
+  - [ ] `templates/skill-analysis_domain_selection.html`
+  - [ ] `templates/skill-analysis_exam.html`
+  - [ ] `templates/skill-analysis_report.html`
+- [ ] Add new frontend JS:
+  - [ ] `static/skill-analysis.js`
+  - [ ] Implement domain selection -> exam generation
+  - [ ] Fullscreen enforcement + timer + progress + one-question-per-screen
+  - [ ] Anti-cheat tracking: focusViolations + fullscreenViolations + tabSwitches + blur/minimize
+  - [ ] Human confidence scoring + store report to sessionStorage
+- [ ] Implement report sections in `templates/skill-analysis_report.html` per spec:
+  - [ ] Overall score + skill level
+  - [ ] Domain mastery breakdown
+  - [ ] Strengths & Skill gaps
+  - [ ] Learning roadmap
+  - [ ] Career level detection + career recommendations
+  - [ ] Job matching engine output
+  - [ ] Readiness score
+  - [ ] Human verification section
+- [ ] Implement data loading fallback (domains):
+  - [ ] Prefer `data/questions/<domain>.json`
+  - [ ] Fallback to `data/assessments/<domain>.json`
+- [ ] Ensure responsiveness (Tailwind) without changing global theme
+- [ ] Manual test checklist:
+  - [ ] /skill-analysis renders domain list
+  - [ ] selecting a domain opens /skill-analysis/exam
+  - [ ] 20 questions generated with difficulty distribution
+  - [ ] fullscreen exit -> warnings + auto-submit
+  - [ ] submit -> /skill-analysis/report renders correctly
+  - [ ] futureModules placeholder exists in report JSON
+

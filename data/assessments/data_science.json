@@ -1,0 +1,1017 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Statistics Basics",
+      "question": "What is statistics primarily used for?",
+      "options": ["Analyzing data", "Building websites", "Creating networks", "Compiling code"],
+      "answer": "Analyzing data",
+      "explanation": "Statistics helps collect, analyze, and interpret data.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Mean Median Mode",
+      "question": "Which measure represents the average value?",
+      "options": ["Mean", "Median", "Mode", "Range"],
+      "answer": "Mean",
+      "explanation": "Mean is calculated by dividing the sum by the number of values.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "Probability",
+      "question": "Probability values range between:",
+      "options": ["0 and 1", "1 and 10", "-1 and 1", "0 and 100"],
+      "answer": "0 and 1",
+      "explanation": "Probability is expressed as a value between 0 and 1.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "Data Types",
+      "question": "Which is a numerical data type?",
+      "options": ["Integer", "String", "Boolean", "Character"],
+      "answer": "Integer",
+      "explanation": "Integers represent whole numbers.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "Data Cleaning",
+      "question": "Data cleaning primarily removes:",
+      "options": ["Errors and inconsistencies", "Databases", "Algorithms", "Charts"],
+      "answer": "Errors and inconsistencies",
+      "explanation": "Clean data improves analysis quality.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "Excel Basics",
+      "question": "Which symbol begins a formula in Excel?",
+      "options": ["=", "+", "-", "*"],
+      "answer": "=",
+      "explanation": "Excel formulas begin with an equals sign.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "Python for Data Science",
+      "question": "Which language is most commonly used in data science?",
+      "options": ["Python", "HTML", "CSS", "XML"],
+      "answer": "Python",
+      "explanation": "Python provides powerful data science libraries.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "NumPy Basics",
+      "question": "NumPy is mainly used for:",
+      "options": ["Numerical computing", "Web design", "Email management", "Networking"],
+      "answer": "Numerical computing",
+      "explanation": "NumPy provides efficient numerical operations.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Pandas Basics",
+      "question": "Pandas primarily works with:",
+      "options": ["DataFrames", "Routers", "Threads", "Servers"],
+      "answer": "DataFrames",
+      "explanation": "DataFrames are Pandas' core data structure.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Data Visualization",
+      "question": "Data visualization helps users:",
+      "options": ["Understand data visually", "Compile code", "Create databases", "Manage memory"],
+      "answer": "Understand data visually",
+      "explanation": "Charts and graphs simplify interpretation.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Histograms",
+      "question": "A histogram shows:",
+      "options": ["Data distribution", "Network traffic", "Database schema", "Source code"],
+      "answer": "Data distribution",
+      "explanation": "Histograms display frequency distributions.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Scatter Plots",
+      "question": "Scatter plots are useful for showing:",
+      "options": ["Relationships between variables", "File structures", "Algorithms", "Functions"],
+      "answer": "Relationships between variables",
+      "explanation": "Scatter plots reveal patterns and correlations.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "CSV Handling",
+      "question": "CSV stands for:",
+      "options": ["Comma Separated Values", "Computer System Values", "Central Storage Values", "Column Storage Variables"],
+      "answer": "Comma Separated Values",
+      "explanation": "CSV is a common tabular data format.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "Data Collection",
+      "question": "Data collection is the process of:",
+      "options": ["Gathering information", "Deleting records", "Compiling software", "Deploying applications"],
+      "answer": "Gathering information",
+      "explanation": "Data collection is the first step in analysis.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "Missing Values",
+      "question": "Missing values can affect:",
+      "options": ["Analysis accuracy", "Monitor resolution", "Keyboard layout", "Network cables"],
+      "answer": "Analysis accuracy",
+      "explanation": "Incomplete data can bias results.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "Correlation",
+      "question": "Correlation measures:",
+      "options": ["Relationship between variables", "Memory usage", "Disk speed", "Code complexity"],
+      "answer": "Relationship between variables",
+      "explanation": "Correlation indicates how variables move together.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Business Metrics",
+      "question": "Business metrics are used to:",
+      "options": ["Measure performance", "Write code", "Build networks", "Design interfaces"],
+      "answer": "Measure performance",
+      "explanation": "Metrics help organizations evaluate success.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Sampling",
+      "question": "Sampling involves selecting:",
+      "options": ["A subset of data", "Entire population only", "Algorithms", "Databases"],
+      "answer": "A subset of data",
+      "explanation": "Samples represent larger populations.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Descriptive Statistics",
+      "question": "Descriptive statistics summarize:",
+      "options": ["Dataset characteristics", "Source code", "Networks", "Servers"],
+      "answer": "Dataset characteristics",
+      "explanation": "They describe central tendencies and spread.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "Feature Types",
+      "question": "Which is a categorical feature?",
+      "options": ["Gender", "Age", "Salary", "Temperature"],
+      "answer": "Gender",
+      "explanation": "Categorical features represent labels or categories.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "ETL Basics",
+      "question": "ETL stands for:",
+      "options": ["Extract Transform Load", "Evaluate Test Launch", "Extract Test Link", "Encode Transfer Load"],
+      "answer": "Extract Transform Load",
+      "explanation": "ETL prepares data for analysis and storage.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "SQL Basics",
+      "question": "Which SQL command retrieves data?",
+      "options": ["SELECT", "DELETE", "UPDATE", "INSERT"],
+      "answer": "SELECT",
+      "explanation": "SELECT is used to query data.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Data Interpretation",
+      "question": "Data interpretation focuses on:",
+      "options": ["Drawing conclusions", "Writing code", "Building APIs", "Managing servers"],
+      "answer": "Drawing conclusions",
+      "explanation": "Interpretation converts data into insights.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "KPI Analysis",
+      "question": "KPI stands for:",
+      "options": ["Key Performance Indicator", "Knowledge Process Integration", "Key Program Interface", "Knowledge Performance Index"],
+      "answer": "Key Performance Indicator",
+      "explanation": "KPIs measure organizational success.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Reporting",
+      "question": "Reports are created to:",
+      "options": ["Communicate findings", "Compile programs", "Manage memory", "Encrypt data"],
+      "answer": "Communicate findings",
+      "explanation": "Reports present insights to stakeholders.",
+      "points": 1
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "Hypothesis Testing",
+      "question": "Hypothesis testing is used to:",
+      "options": ["Evaluate assumptions using data", "Store data", "Create dashboards", "Train neural networks"],
+      "answer": "Evaluate assumptions using data",
+      "explanation": "Hypothesis testing determines whether evidence supports a claim.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "A/B Testing",
+      "question": "A/B testing compares:",
+      "options": ["Two versions of something", "Two databases", "Two CPUs", "Two APIs"],
+      "answer": "Two versions of something",
+      "explanation": "A/B tests compare alternatives to identify better performance.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "Regression",
+      "question": "Regression is mainly used to predict:",
+      "options": ["Continuous values", "Categories", "Images", "Networks"],
+      "answer": "Continuous values",
+      "explanation": "Regression predicts numerical outcomes.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "Classification",
+      "question": "Classification predicts:",
+      "options": ["Categories", "Continuous values", "Databases", "Files"],
+      "answer": "Categories",
+      "explanation": "Classification assigns observations to classes.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Clustering",
+      "question": "Clustering is an example of:",
+      "options": ["Unsupervised learning", "Supervised learning", "Reinforcement learning", "Transfer learning"],
+      "answer": "Unsupervised learning",
+      "explanation": "Clustering groups similar observations without labels.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Feature Engineering",
+      "question": "Feature engineering involves:",
+      "options": ["Creating useful model inputs", "Building servers", "Creating APIs", "Designing dashboards"],
+      "answer": "Creating useful model inputs",
+      "explanation": "Feature engineering improves model performance.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Data Wrangling",
+      "question": "Data wrangling means:",
+      "options": ["Cleaning and transforming data", "Deleting databases", "Building models", "Creating reports"],
+      "answer": "Cleaning and transforming data",
+      "explanation": "Wrangling prepares raw data for analysis.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "SQL Analytics",
+      "question": "SQL analytics is used for:",
+      "options": ["Analyzing stored data", "Building UIs", "Managing networks", "Deploying applications"],
+      "answer": "Analyzing stored data",
+      "explanation": "SQL is commonly used for analytical queries.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "GroupBy Operations",
+      "question": "GroupBy is used to:",
+      "options": ["Aggregate grouped data", "Delete rows", "Sort files", "Create models"],
+      "answer": "Aggregate grouped data",
+      "explanation": "GroupBy summarizes data by categories.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Joins",
+      "question": "Database joins combine:",
+      "options": ["Multiple tables", "Multiple CPUs", "Multiple APIs", "Multiple dashboards"],
+      "answer": "Multiple tables",
+      "explanation": "Joins merge related information.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Data Pipelines",
+      "question": "A data pipeline automates:",
+      "options": ["Data movement and processing", "UI design", "Code compilation", "System monitoring"],
+      "answer": "Data movement and processing",
+      "explanation": "Pipelines move data between systems.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Time Series Forecasting",
+      "question": "Time series forecasting predicts:",
+      "options": ["Future values over time", "Database records", "File names", "Network devices"],
+      "answer": "Future values over time",
+      "explanation": "Time series models use temporal patterns.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "Decision Trees",
+      "question": "Decision trees make predictions using:",
+      "options": ["Branching decisions", "Neural weights", "Database queries", "Vectors"],
+      "answer": "Branching decisions",
+      "explanation": "Decision trees split data based on conditions.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Random Forest",
+      "question": "Random Forest is a collection of:",
+      "options": ["Decision Trees", "Neural Networks", "Databases", "Graphs"],
+      "answer": "Decision Trees",
+      "explanation": "Random Forest combines multiple trees.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Model Evaluation",
+      "question": "Model evaluation measures:",
+      "options": ["Prediction performance", "Disk space", "Network speed", "UI quality"],
+      "answer": "Prediction performance",
+      "explanation": "Evaluation determines model effectiveness.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "Confusion Matrix",
+      "question": "A confusion matrix is used in:",
+      "options": ["Classification", "Regression", "Clustering", "Visualization"],
+      "answer": "Classification",
+      "explanation": "It summarizes classification outcomes.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "Precision Recall",
+      "question": "Precision measures:",
+      "options": ["Correct positive predictions", "All positives", "All negatives", "Model speed"],
+      "answer": "Correct positive predictions",
+      "explanation": "Precision focuses on positive prediction quality.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "ROC AUC",
+      "question": "ROC AUC evaluates:",
+      "options": ["Classification performance", "Database performance", "Memory usage", "File size"],
+      "answer": "Classification performance",
+      "explanation": "ROC AUC measures model discrimination ability.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Data Ethics",
+      "question": "Data ethics focuses on:",
+      "options": ["Responsible data usage", "Hardware selection", "Code formatting", "UI design"],
+      "answer": "Responsible data usage",
+      "explanation": "Ethics ensures fair and responsible practices.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "Data Governance",
+      "question": "Data governance manages:",
+      "options": ["Data quality and policies", "Networks", "Compilers", "Programming languages"],
+      "answer": "Data quality and policies",
+      "explanation": "Governance ensures reliable data management.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Statistical Modeling",
+      "question": "Statistical models represent:",
+      "options": ["Relationships in data", "Networks", "Operating systems", "Hardware"],
+      "answer": "Relationships in data",
+      "explanation": "Models help explain and predict patterns.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "EDA",
+      "question": "EDA stands for:",
+      "options": ["Exploratory Data Analysis", "Enterprise Data Access", "External Data Analysis", "Extended Data Architecture"],
+      "answer": "Exploratory Data Analysis",
+      "explanation": "EDA explores and summarizes datasets.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Dashboard Design",
+      "question": "Dashboards are used to:",
+      "options": ["Visualize metrics", "Compile code", "Build APIs", "Store files"],
+      "answer": "Visualize metrics",
+      "explanation": "Dashboards present key information visually.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Business Intelligence",
+      "question": "Business Intelligence helps organizations:",
+      "options": ["Make data-driven decisions", "Build hardware", "Create operating systems", "Write compilers"],
+      "answer": "Make data-driven decisions",
+      "explanation": "BI transforms data into actionable insights.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Business Intelligence",
+      "question": "Which tool category is commonly used for BI reporting?",
+      "options": ["Dashboard tools", "Compilers", "Text editors", "Firewalls"],
+      "answer": "Dashboard tools",
+      "explanation": "BI platforms commonly use dashboards and reports.",
+      "points": 2
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Gradient Boosting",
+      "question": "Gradient Boosting builds models by:",
+      "options": ["Sequentially correcting errors", "Random guessing", "Removing features", "Sorting records"],
+      "answer": "Sequentially correcting errors",
+      "explanation": "Each new model focuses on correcting previous mistakes.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "XGBoost",
+      "question": "XGBoost is an optimized implementation of:",
+      "options": ["Gradient Boosting", "Linear Regression", "K-Means", "PCA"],
+      "answer": "Gradient Boosting",
+      "explanation": "XGBoost is designed for speed and performance.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "LightGBM",
+      "question": "LightGBM is primarily used for:",
+      "options": ["Machine Learning", "Database Design", "Network Security", "UI Development"],
+      "answer": "Machine Learning",
+      "explanation": "LightGBM is a gradient boosting framework.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Neural Networks",
+      "question": "Neural networks are inspired by:",
+      "options": ["Human brain", "Databases", "Operating systems", "Web servers"],
+      "answer": "Human brain",
+      "explanation": "Neural networks mimic biological neuron structures.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "NLP Basics",
+      "question": "NLP stands for:",
+      "options": ["Natural Language Processing", "Network Layer Protocol", "Node Learning Process", "Numerical Logic Programming"],
+      "answer": "Natural Language Processing",
+      "explanation": "NLP enables computers to understand human language.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Recommendation Systems",
+      "question": "Recommendation systems are commonly used by:",
+      "options": ["Netflix and Amazon", "Compilers", "Operating systems", "Routers"],
+      "answer": "Netflix and Amazon",
+      "explanation": "They suggest relevant content or products.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "PCA",
+      "question": "PCA is used for:",
+      "options": ["Dimensionality Reduction", "Classification", "Data Storage", "Networking"],
+      "answer": "Dimensionality Reduction",
+      "explanation": "PCA reduces feature dimensions while preserving information.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "Dimensionality Reduction",
+      "question": "Dimensionality reduction helps:",
+      "options": ["Reduce feature count", "Increase storage", "Create databases", "Build APIs"],
+      "answer": "Reduce feature count",
+      "explanation": "It simplifies datasets while retaining useful information.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "Feature Selection",
+      "question": "Feature selection removes:",
+      "options": ["Irrelevant features", "Labels", "Rows", "Databases"],
+      "answer": "Irrelevant features",
+      "explanation": "Selecting important features improves models.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "Model Deployment",
+      "question": "Model deployment means:",
+      "options": ["Making models available for use", "Deleting models", "Training models", "Visualizing models"],
+      "answer": "Making models available for use",
+      "explanation": "Deployment allows real-world usage of models.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "MLOps",
+      "question": "MLOps combines:",
+      "options": ["Machine Learning and Operations", "Models and Optimization", "Memory and Operations", "Metrics and Output"],
+      "answer": "Machine Learning and Operations",
+      "explanation": "MLOps streamlines ML development and deployment.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Airflow",
+      "question": "Apache Airflow is used for:",
+      "options": ["Workflow Scheduling", "Data Visualization", "Database Management", "UI Design"],
+      "answer": "Workflow Scheduling",
+      "explanation": "Airflow automates and schedules workflows.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Spark",
+      "question": "Apache Spark is designed for:",
+      "options": ["Big Data Processing", "Web Design", "Email Services", "Operating Systems"],
+      "answer": "Big Data Processing",
+      "explanation": "Spark processes large datasets efficiently.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "Big Data",
+      "question": "Big Data is characterized by Volume, Variety and:",
+      "options": ["Velocity", "Visibility", "Version", "Validation"],
+      "answer": "Velocity",
+      "explanation": "The 3Vs are Volume, Variety and Velocity.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "Distributed Processing",
+      "question": "Distributed processing uses:",
+      "options": ["Multiple machines", "Single CPU", "One database", "One thread"],
+      "answer": "Multiple machines",
+      "explanation": "Tasks are distributed across systems.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Bayesian Statistics",
+      "question": "Bayesian statistics updates probabilities using:",
+      "options": ["New evidence", "Random guesses", "Sorting", "Compression"],
+      "answer": "New evidence",
+      "explanation": "Bayesian methods revise beliefs with data.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Experimental Design",
+      "question": "Experimental design aims to:",
+      "options": ["Ensure reliable experiments", "Store data", "Build models", "Manage APIs"],
+      "answer": "Ensure reliable experiments",
+      "explanation": "Good design reduces bias and improves validity.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Advanced SQL Optimization",
+      "question": "SQL optimization focuses on:",
+      "options": ["Improving query performance", "Creating charts", "Writing reports", "Training models"],
+      "answer": "Improving query performance",
+      "explanation": "Optimized queries execute faster.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Data Engineering Concepts",
+      "question": "Data engineering focuses on:",
+      "options": ["Building data infrastructure", "Designing logos", "Writing documentation", "Managing browsers"],
+      "answer": "Building data infrastructure",
+      "explanation": "Data engineers create reliable data systems.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Data Warehousing",
+      "question": "A data warehouse is used for:",
+      "options": ["Analytical reporting", "Game development", "Operating systems", "Networking"],
+      "answer": "Analytical reporting",
+      "explanation": "Warehouses store structured historical data.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Data Lakes",
+      "question": "A data lake stores:",
+      "options": ["Raw data", "Only reports", "Only SQL tables", "Only dashboards"],
+      "answer": "Raw data",
+      "explanation": "Data lakes hold structured and unstructured data.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Streaming Data",
+      "question": "Streaming data is processed:",
+      "options": ["Continuously", "Yearly", "Monthly", "Only once"],
+      "answer": "Continuously",
+      "explanation": "Streaming systems handle real-time events.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "TensorFlow",
+      "question": "TensorFlow is primarily used for:",
+      "options": ["Machine Learning", "Database Administration", "Web Hosting", "Operating Systems"],
+      "answer": "Machine Learning",
+      "explanation": "TensorFlow is a popular ML framework.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "PyTorch",
+      "question": "PyTorch is widely used for:",
+      "options": ["Deep Learning", "Word Processing", "Networking", "Databases"],
+      "answer": "Deep Learning",
+      "explanation": "PyTorch is popular in AI research and production.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Advanced",
+      "question": "Which framework is commonly preferred in research environments?",
+      "options": ["PyTorch", "Excel", "MySQL", "PowerPoint"],
+      "answer": "PyTorch",
+      "explanation": "PyTorch is widely adopted in AI research.",
+      "points": 3
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "Deep Learning",
+      "question": "Deep Learning is a subset of:",
+      "options": ["Machine Learning", "Data Warehousing", "Networking", "Operating Systems"],
+      "answer": "Machine Learning",
+      "explanation": "Deep learning uses multi-layer neural networks.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "CNN",
+      "question": "Convolutional Neural Networks are primarily used for:",
+      "options": ["Image Processing", "Database Queries", "Networking", "Spreadsheet Analysis"],
+      "answer": "Image Processing",
+      "explanation": "CNNs excel at analyzing visual data.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "RNN",
+      "question": "Recurrent Neural Networks are best suited for:",
+      "options": ["Sequential Data", "Static Images", "Databases", "Web Pages"],
+      "answer": "Sequential Data",
+      "explanation": "RNNs process sequences such as text and time series.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "Transformers",
+      "question": "Transformers rely heavily on:",
+      "options": ["Attention Mechanisms", "SQL Queries", "Indexes", "Queues"],
+      "answer": "Attention Mechanisms",
+      "explanation": "Attention allows models to focus on relevant information.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "LLM Concepts",
+      "question": "LLM stands for:",
+      "options": ["Large Language Model", "Logical Learning Machine", "Language Logic Model", "Large Learning Matrix"],
+      "answer": "Large Language Model",
+      "explanation": "LLMs are AI models trained on vast amounts of text.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "Reinforcement Learning",
+      "question": "Reinforcement learning uses:",
+      "options": ["Rewards and Penalties", "Labels Only", "SQL Queries", "Static Rules"],
+      "answer": "Rewards and Penalties",
+      "explanation": "Agents learn by interacting with environments.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "Causal Inference",
+      "question": "Causal inference helps determine:",
+      "options": ["Cause and Effect", "Data Storage", "Network Topology", "API Design"],
+      "answer": "Cause and Effect",
+      "explanation": "It distinguishes causation from correlation.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "Advanced MLOps",
+      "question": "Advanced MLOps focuses on:",
+      "options": ["Production ML Lifecycle", "UI Design", "Hardware Repair", "Spreadsheet Formatting"],
+      "answer": "Production ML Lifecycle",
+      "explanation": "MLOps manages deployment, monitoring, and maintenance.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "Model Monitoring",
+      "question": "Model monitoring detects:",
+      "options": ["Performance Drift", "Keyboard Issues", "Database Schemas", "File Extensions"],
+      "answer": "Performance Drift",
+      "explanation": "Monitoring ensures models remain accurate over time.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "Explainable AI",
+      "question": "Explainable AI aims to:",
+      "options": ["Make AI Decisions Understandable", "Increase Storage", "Optimize Databases", "Compress Images"],
+      "answer": "Make AI Decisions Understandable",
+      "explanation": "XAI improves transparency and trust.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "AutoML",
+      "question": "AutoML automates:",
+      "options": ["Machine Learning Tasks", "Networking", "Database Backups", "UI Design"],
+      "answer": "Machine Learning Tasks",
+      "explanation": "AutoML simplifies model creation and tuning.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "Vector Databases",
+      "question": "Vector databases are optimized for:",
+      "options": ["Similarity Search", "SQL Transactions", "Email Storage", "Web Hosting"],
+      "answer": "Similarity Search",
+      "explanation": "They efficiently store and search embeddings.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "Distributed ML",
+      "question": "Distributed ML uses:",
+      "options": ["Multiple Machines", "Single CPU", "Single Database", "Single Thread"],
+      "answer": "Multiple Machines",
+      "explanation": "Distributed training accelerates model development.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "AI Ethics",
+      "question": "AI Ethics focuses on:",
+      "options": ["Responsible AI Usage", "Programming Syntax", "Data Compression", "Cloud Storage"],
+      "answer": "Responsible AI Usage",
+      "explanation": "Ethical AI considers fairness, privacy, and accountability.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "Research Methods",
+      "question": "Research methods help ensure:",
+      "options": ["Valid Findings", "Faster CPUs", "Better UI", "Smaller Databases"],
+      "answer": "Valid Findings",
+      "explanation": "Strong methodologies improve research quality.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "Statistical Learning Theory",
+      "question": "Statistical learning theory studies:",
+      "options": ["Model Generalization", "Database Design", "Networking", "Operating Systems"],
+      "answer": "Model Generalization",
+      "explanation": "It explains how models learn from data.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "Production ML Systems",
+      "question": "Production ML systems prioritize:",
+      "options": ["Reliability and Scalability", "Color Schemes", "Keyboard Layouts", "File Naming"],
+      "answer": "Reliability and Scalability",
+      "explanation": "Production systems must handle real-world workloads.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Enterprise Analytics",
+      "question": "Enterprise analytics supports:",
+      "options": ["Business Decision-Making", "Game Development", "Hardware Manufacturing", "Networking"],
+      "answer": "Business Decision-Making",
+      "explanation": "Analytics provides strategic business insights.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Data Architecture",
+      "question": "Data architecture defines:",
+      "options": ["How Data is Organized", "How CPUs Work", "Network Protocols", "Compiler Design"],
+      "answer": "How Data is Organized",
+      "explanation": "Architecture governs data flow and structure.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "Real-Time Analytics",
+      "question": "Real-time analytics processes data:",
+      "options": ["Immediately", "Monthly", "Yearly", "After Archiving"],
+      "answer": "Immediately",
+      "explanation": "Insights are generated as data arrives.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "Generative AI Analytics",
+      "question": "Generative AI primarily creates:",
+      "options": ["New Content", "Database Tables", "Network Devices", "Operating Systems"],
+      "answer": "New Content",
+      "explanation": "Generative AI can create text, images, code, and more.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "Knowledge Graphs",
+      "question": "Knowledge graphs represent:",
+      "options": ["Entities and Relationships", "Files and Folders", "Tables Only", "Network Cables"],
+      "answer": "Entities and Relationships",
+      "explanation": "Knowledge graphs model connected information.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "Graph Analytics",
+      "question": "Graph analytics focuses on:",
+      "options": ["Relationships in Networks", "Spreadsheet Formatting", "Image Editing", "UI Design"],
+      "answer": "Relationships in Networks",
+      "explanation": "Graph analysis explores connections between entities.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "Optimization Theory",
+      "question": "Optimization theory aims to:",
+      "options": ["Find Best Solutions", "Increase File Size", "Create APIs", "Store Data"],
+      "answer": "Find Best Solutions",
+      "explanation": "Optimization identifies the most effective outcomes.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Advanced Forecasting",
+      "question": "Advanced forecasting is used to predict:",
+      "options": ["Future Trends", "Database Schemas", "Programming Languages", "Operating Systems"],
+      "answer": "Future Trends",
+      "explanation": "Forecasting estimates future outcomes using historical data.",
+      "points": 4
+    }
+  ]
+}

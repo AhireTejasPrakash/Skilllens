@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillLens | Domain Selection</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body{ font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50">
+  <!-- NAVBAR (reuse existing design) -->
+  <nav class="bg-white border-b">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div>
+        <h2 class="text-2xl font-bold">
+          SkillLens
+          <span class="accent">Enterprise</span>
+        </h2>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="text-sm text-slate-600">Assessment Session</div>
+        <div class="bg-orange-100 text-orange-700 px-4 py-2 rounded-lg text-sm font-semibold">Skill Analysis</div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="primary-bg text-white py-10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div>
+          <h1 class="text-4xl font-bold">Choose a Domain</h1>
+          <p class="text-slate-300 mt-3">Select a domain to generate your 20-question skill assessment.</p>
+        </div>
+        <div class="bg-white text-slate-900 px-6 py-4 rounded-xl shadow">
+          <p class="text-xs uppercase tracking-wide text-slate-500">Assessment</p>
+          <p class="text-3xl font-bold text-orange-600">20 Questions</p>
+          <p class="text-sm text-slate-600 mt-1">20 Minutes • MCQ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto px-6 py-10">
+    <div class="bg-white p-8 rounded-xl shadow border">
+      <h2 class="text-2xl font-semibold mb-6">Available Domains</h2>
+      <div id="domain-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+      <div class="mt-8 flex justify-end">
+        <button id="continue-btn" class="hidden bg-orange-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600">
+          Start Exam
+        </button>
+      </div>
+
+      <div id="selected-domain" class="mt-6 text-slate-700 hidden">
+        <span class="font-semibold text-slate-900">Selected:</span>
+        <span id="selected-domain-name" class="text-orange-600 font-semibold"></span>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const DOMAINS = [
+      "Computer Programming",
+      "Data Science",
+      "Software Proficiency",
+      "Design Engineering",
+      "Digital Marketing",
+      "Technical Writing",
+      "AI & Generative AI",
+      "Cloud & DevOps",
+      "Cybersecurity"
+    ];
+
+    const domainGrid = document.getElementById('domain-grid');
+    const continueBtn = document.getElementById('continue-btn');
+    const selectedDomainBox = document.getElementById('selected-domain');
+    const selectedDomainName = document.getElementById('selected-domain-name');
+
+    let selectedDomain = null;
+
+    function renderDomains(domains){
+      domainGrid.innerHTML = '';
+      domains.forEach(d => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'border rounded-xl p-5 text-left transition-smooth hover:border-orange-300 hover:bg-orange-50';
+        btn.innerHTML = `
+          <div class="font-semibold text-slate-900">${d}</div>
+          <div class="text-sm text-slate-600 mt-2">100 MCQs • Random 20 for you</div>
+        `;
+        btn.addEventListener('click', () => {
+          selectedDomain = d;
+          Array.from(domainGrid.querySelectorAll('button')).forEach(x => {
+            x.classList.remove('border-orange-500','bg-orange-50');
+          });
+          btn.classList.add('border-orange-500','bg-orange-50');
+          selectedDomainName.innerText = d;
+          selectedDomainBox.classList.remove('hidden');
+          continueBtn.classList.remove('hidden');
+        });
+        domainGrid.appendChild(btn);
+      });
+    }
+
+    renderDomains(DOMAINS);
+
+    continueBtn.addEventListener('click', async () => {
+      if(!selectedDomain) {
+        alert('Please select a domain.');
+        return;
+      }
+      // store selection and go to exam shell
+      sessionStorage.setItem('skillAnalysisDomain', selectedDomain);
+      sessionStorage.removeItem('skillAnalysisExam');
+      window.location.href = '/skill-analysis/exam';
+    });
+  </script>
+
+  <style>
+    .primary-bg{ background:#0f172a; }
+    .accent{ color:#f97316; }
+  </style>
+</body>
+</html>
+

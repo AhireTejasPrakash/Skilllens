@@ -1,0 +1,8 @@
+data/jobs.csv
+data/jobs.csv
+
+.env
+data/jobs.csv
+venv/
+node_modules/
+__pycache__/

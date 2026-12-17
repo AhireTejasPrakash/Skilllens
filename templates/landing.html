@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillLens Enterprise | AI Career Intelligence</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="{{ url_for('static', filename='radar.js') }}"></script>
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+/* India-tech palette */
+.primary-bg { background-color: #0f172a; }
+.primary-text { color: #0f172a; }
+.accent { color: #f97316; }
+.accent-bg { background-color: #f97316; }
+
+/* Smooth transitions */
+.transition-smooth {
+    transition: all 0.25s ease;
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <div class="bg-[#0f172a] text-white p-2 rounded-lg">
+                <i data-lucide="briefcase"></i>
+            </div>
+            <span class="text-xl font-semibold primary-text">
+                SkillLens <span class="accent">Enterprise</span>
+            </span>
+        </div>
+
+        <div class="hidden md:flex gap-6 text-sm font-medium">
+            <a href="#about" class="hover:text-[#f97316] transition-smooth">About</a>
+            <a href="#engines" class="hover:text-[#f97316] transition-smooth">AI Engines</a>
+            <a href="#vision" class="hover:text-[#f97316] transition-smooth">Vision</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="primary-bg text-white py-20">
+
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+        <!-- Left Content -->
+        <div>
+            <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                AI-Powered Career Intelligence
+                <br>
+                <span class="accent">Built for India's Workforce</span>
+            </h1>
+
+            <p class="mt-6 text-gray-300 text-lg">
+                SkillLens combines market-level job intelligence with AI-driven resume analysis
+                to empower individuals, institutions, and policy ecosystems.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="/market"
+                   class="accent-bg text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:opacity-90 transition-smooth text-center">
+                      Analyze My Skills
+                </a>
+
+                <!-- Testing button for Resume vs Job Analyzer -->
+                <a href="/job-analyzer"
+                   class="border border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-[#0f172a] transition-smooth text-center">
+                    Resume vs Job Analyzer
+                </a>
+
+                <!-- Skill Analysis (MCQ) Testing Button -->
+                <a href="/skill-analysis"
+                   class="border border-orange-200 bg-orange-50 text-orange-700 px-6 py-3 rounded-lg font-semibold hover:bg-orange-100 hover:text-orange-800 transition-smooth text-center">
+                    Test SkillLens Skills (MCQ)
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="relative flex justify-center">
+            <div class="absolute inset-0 bg-orange-400 opacity-20 blur-3xl rounded-full"></div>
+
+    <img src="{{ url_for('static', filename='images/motive.png') }}"
+     alt="SkillLens Vision"
+     class="relative w-[1600px] h-[340px] rounded-xl shadow-2xl border border-white/20">
+        </div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold primary-text">
+            Bridging Skill Gaps at National Scale
+        </h2>
+
+        <p class="mt-6 text-gray-600 max-w-3xl mx-auto text-lg">
+            With analysis across 30,000+ real job listings, SkillLens identifies market demand,
+            predicts salary alignment, and generates structured learning pathways to enhance employability.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= AI ENGINES SECTION ================= -->
+<section id="engines" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold text-center primary-text mb-12">
+            Dual AI Intelligence Engines
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <!-- Market Engine Card -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-xl transition-smooth">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-[#0f172a] text-white p-3 rounded-lg">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold primary-text">
+                         Anaysis My Skills
+                    </h3>
+                </div>
+
+                <ul class="text-gray-600 space-y-2">
+                    <li>• Semantic job matching</li>
+                    <li>• ₹ India salary prediction</li>
+                    <li>• Skill gap analysis</li>
+                    <li>• Structured learning roadmap</li>
+                </ul>
+
+                <a href="/market"
+                   class="mt-6 inline-block accent text-sm font-semibold hover:underline">
+                    Launch Market Engine →
+                </a>
+            </div>
+
+            <!-- Resume Engine Card -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-xl transition-smooth">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-[#0f172a] text-white p-3 rounded-lg">
+                        <i data-lucide="file-text"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold primary-text">
+                        Resume vs Job Analyzer
+                    </h3>
+                </div>
+
+                <ul class="text-gray-600 space-y-2">
+                    <li>• AI-powered skill extraction</li>
+                    <li>• Matching skill detection</li>
+                    <li>• Skills to improve identification</li>
+                    <li>• Structured improvement insights</li>
+                </ul>
+
+                <a href="/job-analyzer"
+                   class="mt-6 inline-block accent text-sm font-semibold hover:underline">
+                    Launch Resume Analyzer →
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= VISION SECTION ================= -->
+<section id="vision" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold primary-text">
+            Our Vision
+        </h2>
+
+        <p class="mt-6 text-gray-600 text-lg">
+            To align individual career pathways with India's evolving economic and technological landscape,
+            supporting workforce readiness at both institutional and national levels.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="primary-bg text-gray-400 py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+        © 2026 SkillLens Enterprise • AI Career Intelligence Platform • Built for India
+    </div>
+</footer>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>

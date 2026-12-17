@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillLens | Skill Analysis Exam</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50">
+  <!-- NAVBAR (reuse existing design) -->
+  <nav class="bg-white border-b">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div>
+        <h2 class="text-2xl font-bold">
+          SkillLens
+          <span class="accent">Enterprise</span>
+        </h2>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="text-sm text-slate-600">Assessment Session</div>
+        <div class="bg-orange-100 text-orange-700 px-4 py-2 rounded-lg text-sm font-semibold">AI Skill Evaluation</div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="primary-bg text-white py-10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div>
+          <h1 class="text-4xl font-bold">Skill Assessment</h1>
+          <p class="text-slate-300 mt-3">One question per screen • Fullscreen required</p>
+        </div>
+        <div class="bg-white text-slate-900 px-6 py-4 rounded-xl shadow">
+          <p class="text-xs uppercase tracking-wide text-slate-500">Assessment Timer</p>
+          <p id="timer" class="text-3xl font-bold text-red-600">20:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto px-6 py-10">
+    <!-- PROGRESS -->
+    <div class="bg-white p-6 rounded-xl shadow border mb-8">
+      <div class="flex justify-between mb-3">
+        <span class="font-semibold">Question <span id="current-question">1</span> of 20</span>
+        <span class="text-orange-600 font-semibold">Progress</span>
+      </div>
+      <div class="w-full bg-slate-200 rounded-full h-3">
+        <div id="progress-bar" class="accent-bg h-3 rounded-full" style="width:5%"></div>
+      </div>
+    </div>
+
+    <!-- QUESTION CARD -->
+    <div class="question-card bg-white p-8 rounded-xl shadow border">
+      <div class="mb-6">
+        <span id="difficulty-pill" class="text-sm bg-orange-100 text-orange-700 px-3 py-1 rounded-full">Easy Level</span>
+      </div>
+      <h2 id="question-text" class="text-2xl font-semibold mb-8">Loading question...</h2>
+      <div id="options-container" class="space-y-4"></div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <div class="flex justify-between mt-8">
+      <button id="prev-btn" class="bg-slate-200 px-6 py-3 rounded-lg font-semibold hover:bg-slate-300">Previous</button>
+      <button id="next-btn" class="bg-orange-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600">Next Question</button>
+    </div>
+
+    <!-- SUBMIT -->
+    <div class="mt-10 text-center">
+      <button id="submit-btn" class="bg-green-600 text-white px-10 py-4 rounded-xl text-lg font-bold hover:bg-green-700">
+        Submit Assessment
+      </button>
+    </div>
+
+    <!-- SIDEBAR SUMMARY (static placeholders; styling must not change) -->
+    <section class="max-w-5xl mx-auto px-6 pb-12">
+      <div class="grid md:grid-cols-4 gap-6 mt-10">
+        <div class="bg-white p-5 rounded-xl shadow border text-center">
+          <p class="text-sm text-slate-500">Easy</p>
+          <p id="easy-count" class="text-3xl font-bold text-green-600">5</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow border text-center">
+          <p class="text-sm text-slate-500">Intermediate</p>
+          <p id="intermediate-count" class="text-3xl font-bold text-blue-600">5</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow border text-center">
+          <p class="text-sm text-slate-500">Intermediate Advanced</p>
+          <p id="intermediate-adv-count" class="text-3xl font-bold text-orange-600">5</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow border text-center">
+          <p class="text-sm text-slate-500">Advanced</p>
+          <p id="advanced-count" class="text-3xl font-bold text-red-600">5</p>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <style>
+    .primary-bg{ background:#0f172a; }
+    .accent{ color:#f97316; }
+    .accent-bg{ background:#f97316; }
+    .question-card{ transition:all .3s ease; }
+    .option-card{ transition:all .2s ease; cursor:pointer; }
+    .option-card:hover{ transform:translateY(-2px); }
+    .option-selected{ border:2px solid #f97316; background:#fff7ed; }
+  </style>
+
+  <script>
+    const TOTAL_QUESTIONS = 20;
+    let totalSeconds = 20 * 60;
+
+    let exam = null;
+    let questions = [];
+    let selectedAnswers = new Array(TOTAL_QUESTIONS).fill(null);
+
+    let currentQuestionIndex = 0;
+    let questionStartTs = null;
+    let responseTimes = new Array(TOTAL_QUESTIONS).fill(null);
+
+    // Anti-cheat / human behavior
+    let pasteAttempts = 0;
+    let tabSwitches = 0;
+    let fullscreenViolations = 0;
+    let focusViolations = 0;
+    let mouseActivity = 0;
+    let scrollActivity = 0;
+    let clickActivity = 0;
+    let answerChangeFrequency = 0;
+    let previousSelected = new Array(TOTAL_QUESTIONS).fill(null);
+
+    let mouseMoveCount = 0;
+    let lastMouseTs = null;
+
+    function setFullscreenGuard(){
+      const tryFullscreen = async () => {
+        try {
+          if(!document.fullscreenElement){
+            await document.documentElement.requestFullscreen();
+          }
+        }catch(e){}
+      };
+
+      const onFullscreenChange = () => {
+        if(!document.fullscreenElement){
+          fullscreenViolations++;
+          if(fullscreenViolations === 1){
+            alert('Please return to fullscreen mode.');
+          } else {
+            alert('Leaving fullscreen again may invalidate your assessment. Auto-submitting now.');
+            submitAssessment(true);
+          }
+        }
+      };
+
+      document.addEventListener('fullscreenchange', onFullscreenChange);
+      document.addEventListener('visibilitychange', () => {
+        if(document.visibilityState === 'hidden'){
+          tabSwitches++;
+          focusViolations++;
+        }
+      });
+
+      // blur/minimize
+      window.addEventListener('blur', () => {
+        focusViolations++;
+      });
+
+      tryFullscreen();
+      setTimeout(tryFullscreen, 600);
+    }
+
+    function attachBehaviorTracking(){
+      window.addEventListener('paste', () => { pasteAttempts++; });
+      document.addEventListener('scroll', () => { scrollActivity++; }, { passive: true });
+      document.addEventListener('click', (e) => {
+        // ignore clicks on the input options: we'll still count as activity
+        clickActivity++;
+      });
+      document.addEventListener('mousemove', () => {
+        mouseMoveCount++;
+        lastMouseTs = Date.now();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        // basic anti-minimize keystrokes: keep counters minimal
+      });
+
+      // focus loss tracking
+      document.addEventListener('visibilitychange', () => {
+        if(document.visibilityState === 'hidden') focusViolations++;
+      });
+    }
+
+    async function fetchOrGenerateExam(){
+      const domain = sessionStorage.getItem('skillAnalysisDomain');
+      if(!domain){
+        window.location.href = '/skill-analysis';
+        return;
+      }
+
+      const cached = sessionStorage.getItem('skillAnalysisExam');
+      if(cached){
+        exam = JSON.parse(cached);
+        questions = exam.questions;
+        return;
+      }
+
+      const res = await fetch('/api/skill-analysis/generate-exam', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({ domain })
+      });
+      const data = await res.json();
+      if(!res.ok){
+        alert(data?.error || 'Failed to generate exam');
+        window.location.href = '/skill-analysis';
+        return;
+      }
+      exam = data;
+      questions = exam.questions;
+      sessionStorage.setItem('skillAnalysisExam', JSON.stringify(exam));
+    }
+
+    function renderQuestion(){
+      const q = questions[currentQuestionIndex];
+      if(!q) return;
+
+      document.getElementById('question-text').innerText = q.question;
+
+      let diff = (q.difficulty || 'easy');
+      if(diff === 'intermediate_advanced') diff = 'intermediate advanced';
+      const label = diff.replace('intermediate_advanced','Intermediate Advanced').replace('intermediate advanced','Intermediate Advanced');
+      document.getElementById('difficulty-pill').innerText = label
+        .split(' ')
+        .map(s => s.charAt(0).toUpperCase() + s.slice(1))
+        .join(' ') + ' Level';
+
+      const container = document.getElementById('options-container');
+      container.innerHTML = '';
+
+      q.options.forEach((opt, idx) => {
+        const div = document.createElement('div');
+        div.className = 'option-card border rounded-xl p-4';
+        div.dataset.optionIndex = idx;
+        div.innerText = String.fromCharCode(65 + idx) + '. ' + opt;
+        div.addEventListener('click', () => selectOption(idx));
+        container.appendChild(div);
+      });
+
+      // restore
+      const selected = selectedAnswers[currentQuestionIndex];
+      if(selected !== null && selected !== undefined){
+        selectOption(selected, true);
+      }
+
+      questionStartTs = Date.now();
+      responseTimes[currentQuestionIndex] = responseTimes[currentQuestionIndex] || null;
+    }
+
+    function selectOption(optionIndex, silent=false){
+      const prev = previousSelected[currentQuestionIndex];
+      if(prev !== null && prev !== undefined && prev !== optionIndex){
+        answerChangeFrequency++;
+      }
+
+      previousSelected[currentQuestionIndex] = optionIndex;
+      selectedAnswers[currentQuestionIndex] = optionIndex;
+
+      document.querySelectorAll('#options-container .option-card').forEach(el => el.classList.remove('option-selected'));
+      const chosen = document.querySelector(`#options-container .option-card[data-option-index="${optionIndex}"]`);
+      if(chosen) chosen.classList.add('option-selected');
+
+      if(!silent){
+        const rt = Date.now() - (questionStartTs || Date.now());
+        responseTimes[currentQuestionIndex] = rt;
+      }
+    }
+
+    function updateProgressUI(){
+      document.getElementById('current-question').innerText = (currentQuestionIndex + 1);
+      document.getElementById('progress-bar').style.width = ((currentQuestionIndex + 1) / TOTAL_QUESTIONS) * 100 + '%';
+    }
+
+    function ensureAnswered(){
+      if(selectedAnswers[currentQuestionIndex] === null){
+        alert('Please select an option before continuing.');
+        return false;
+      }
+      return true;
+    }
+
+    function startTimer(){
+      const timerElement = document.getElementById('timer');
+      setInterval(() => {
+        const minutes = Math.floor(totalSeconds / 60);
+        const seconds = totalSeconds % 60;
+        timerElement.innerText = `${String(minutes).padStart(2,'0')}:${String(seconds).padStart(2,'0')}`;
+        if(totalSeconds > 0) totalSeconds--;
+        if(totalSeconds <= 0){
+          submitAssessment(true);
+        }
+      }, 1000);
+    }
+
+    function buildBehaviorPayload(){
+      // mouseActivity from move count (lightweight)
+      mouseActivity = mouseMoveCount;
+      return {
+        pasteAttempts,
+        tabSwitches,
+        fullscreenViolations,
+        focusViolations,
+        mouseActivity,
+        scrollActivity,
+        clickActivity,
+        answerChangeFrequency,
+        avgResponseTimeMs: (() => {
+          const filled = responseTimes.filter(v => typeof v === 'number');
+          if(!filled.length) return 0;
+          return filled.reduce((a,b)=>a+b,0) / filled.length;
+        })()
+      };
+    }
+
+    async function submitAssessment(auto=false){
+      if(window.__submitted) return;
+      window.__submitted = true;
+
+      // Ensure unanswered are set to null; scoring will handle.
+      const behavior = buildBehaviorPayload();
+
+      const answersPayload = questions.map((q,i) => ({
+        questionId: q.id ?? (i+1),
+        difficulty: q.difficulty,
+        correctOptionIndex: q.answerIndex,
+        selectedOptionIndex: selectedAnswers[i],
+        targetSkills: q.targetSkills || [],
+      }));
+
+      const domain = sessionStorage.getItem('skillAnalysisDomain');
+
+      const payload = {
+        domain,
+        examId: exam?.examId,
+        answers: answersPayload,
+        behavior,
+      };
+
+      try{
+        const res = await fetch('/api/skill-analysis/submit', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if(!res.ok) throw new Error(data?.error || 'Submit failed');
+
+        sessionStorage.setItem('skillAnalysisReport', JSON.stringify(data));
+        window.location.href = '/skill-analysis/report';
+      }catch(e){
+        // fallback minimal report
+        const fallback = {
+          error: String(e),
+          overallScore: 0,
+          percentage: 0,
+          totalScore: 0,
+          easy: 0,
+          intermediate: 0,
+          intermediateAdvanced: 0,
+          advanced: 0,
+          strengths: [],
+          skillGaps: [],
+          roadmap: [],
+          careerLevelDetection: 'Beginner',
+          careerRecommendations: [],
+          jobMatchingEngine: [],
+          readinessScore: 0,
+          humanVerification: {
+            humanScore: 50,
+            aiProbability: { score: 50, label: 'Medium' },
+            humanVerificationStatus: 'Uncertain'
+          },
+          focusViolations,
+          fullscreenViolations,
+        };
+        sessionStorage.setItem('skillAnalysisReport', JSON.stringify(fallback));
+        window.location.href = '/skill-analysis/report';
+      }
+    }
+
+    // wire
+    document.getElementById('next-btn').addEventListener('click', () => {
+      if(!ensureAnswered()) return;
+      if(currentQuestionIndex < TOTAL_QUESTIONS - 1){
+        currentQuestionIndex++;
+        updateProgressUI();
+        renderQuestion();
+      }
+    });
+
+    document.getElementById('prev-btn').addEventListener('click', () => {
+      if(currentQuestionIndex > 0){
+        currentQuestionIndex--;
+        updateProgressUI();
+        renderQuestion();
+      }
+    });
+
+    document.getElementById('submit-btn').addEventListener('click', () => submitAssessment(false));
+
+    setFullscreenGuard();
+    attachBehaviorTracking();
+    startTimer();
+
+    fetchOrGenerateExam().then(() => {
+      updateProgressUI();
+      renderQuestion();
+    });
+  </script>
+</body>
+</html>
+

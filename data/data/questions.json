@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "domain": "Computer Programming",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of a programming language?",
+    "options": ["JavaScript", "SQL", "HTML", "CSS"],
+    "answerIndex": 0,
+    "targetSkills": ["Programming Fundamentals"]
+  },
+  {
+    "id": 2,
+    "domain": "Computer Programming",
+    "difficulty": "easy",
+    "question": "What does a 'variable' represent in programming?",
+    "options": ["A constant value", "A named storage location", "A type of loop", "A function only"],
+    "answerIndex": 1,
+    "targetSkills": ["Variables & Data Types"]
+  },
+  {
+    "id": 3,
+    "domain": "Computer Programming",
+    "difficulty": "easy",
+    "question": "Which symbol is commonly used to access an array element by index in JavaScript?",
+    "options": ["{}", "()", "[]", "<>"],
+    "answerIndex": 2,
+    "targetSkills": ["Arrays"]
+  },
+  {
+    "id": 4,
+    "domain": "Computer Programming",
+    "difficulty": "easy",
+    "question": "What is the output of 2 + 3 in most programming languages?",
+    "options": ["23", "5", "6", "Error"],
+    "answerIndex": 1,
+    "targetSkills": ["Operators"]
+  },
+  {
+    "id": 5,
+    "domain": "Computer Programming",
+    "difficulty": "easy",
+    "question": "Which of these is a correct way to declare a constant in JavaScript?",
+    "options": ["var x = 10", "let x = 10", "const x = 10", "constant x = 10"],
+    "answerIndex": 2,
+    "targetSkills": ["Control Flow & Declarations"]
+  },
+
+  {
+    "id": 6,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate",
+    "question": "What is the time complexity of binary search in a sorted array?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "answerIndex": 1,
+    "targetSkills": ["Algorithms"]
+  },
+  {
+    "id": 7,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate",
+    "question": "What does Big-O notation primarily describe?",
+    "options": ["Best-case memory usage", "Asymptotic growth rate", "Exact runtime", "Number of test cases"],
+    "answerIndex": 1,
+    "targetSkills": ["Complexity"]
+  },
+  {
+    "id": 8,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate",
+    "question": "Which data structure is typically used for LIFO (Last-In, First-Out)?",
+    "options": ["Queue", "Stack", "Heap", "Graph"],
+    "answerIndex": 1,
+    "targetSkills": ["Data Structures"]
+  },
+  {
+    "id": 9,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate",
+    "question": "What is a 'function' in programming?",
+    "options": ["A data type", "A reusable block of code", "A file format", "A network protocol"],
+    "answerIndex": 1,
+    "targetSkills": ["Functions"]
+  },
+  {
+    "id": 10,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate",
+    "question": "Which of the following best describes a loop?",
+    "options": ["Runs a block of code repeatedly", "Declares a new variable", "Handles exceptions only", "Defines a class"],
+    "answerIndex": 0,
+    "targetSkills": ["Loops"]
+  },
+
+  {
+    "id": 11,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate_advanced",
+    "question": "In many languages, what does 'immutability' mean?",
+    "options": ["Objects cannot be changed after creation", "Objects must be deleted", "Objects are always null", "Objects are stored remotely"],
+    "answerIndex": 0,
+    "targetSkills": ["Software Engineering Concepts"]
+  },
+  {
+    "id": 12,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate_advanced",
+    "question": "Which approach helps prevent race conditions in multithreaded programs?",
+    "options": ["Using locks/mutexes", "Disabling threads", "Increasing CPU cores", "Ignoring shared state"],
+    "answerIndex": 0,
+    "targetSkills": ["Concurrency"]
+  },
+  {
+    "id": 13,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate_advanced",
+    "question": "What is the purpose of a hash function in hash tables?",
+    "options": ["Converts keys to indices", "Sorts keys alphabetically", "Encrypts data by default", "Retrieves data by pattern"],
+    "answerIndex": 0,
+    "targetSkills": ["Hashing"]
+  },
+  {
+    "id": 14,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate_advanced",
+    "question": "Which is a common use case for recursion?",
+    "options": ["Tree traversal", "Reducing file size", "Network routing only", "Rendering CSS"],
+    "answerIndex": 0,
+    "targetSkills": ["Recursion"]
+  },
+  {
+    "id": 15,
+    "domain": "Computer Programming",
+    "difficulty": "intermediate_advanced",
+    "question": "What is a 'time-space tradeoff'?",
+    "options": ["You always optimize only time", "You often improve performance by using more memory (or vice versa)", "You avoid all memory usage", "You remove all loops"],
+    "answerIndex": 1,
+    "targetSkills": ["Design Tradeoffs"]
+  },
+
+  {
+    "id": 16,
+    "domain": "Computer Programming",
+    "difficulty": "advanced",
+    "question": "Which pattern is often used to separate concerns between data and UI?",
+    "options": ["MVC/MVVM", "Hardcoding", "Global-only state", "Duplicate code"],
+    "answerIndex": 0,
+    "targetSkills": ["Architecture"]
+  },
+  {
+    "id": 17,
+    "domain": "Computer Programming",
+    "difficulty": "advanced",
+    "question": "What is a typical goal of refactoring?",
+    "options": ["Add new features only", "Improve internal structure without changing behavior", "Rewrite using a different language always", "Remove all tests"],
+    "answerIndex": 1,
+    "targetSkills": ["Refactoring"]
+  },
+  {
+    "id": 18,
+    "domain": "Computer Programming",
+    "difficulty": "advanced",
+    "question": "Which is a sign of poor algorithmic design?",
+    "options": ["Consistent performance", "Unnecessary nested loops", "Small clear functions", "Using appropriate data structures"],
+    "answerIndex": 1,
+    "targetSkills": ["Algorithm Design"]
+  },
+  {
+    "id": 19,
+    "domain": "Computer Programming",
+    "difficulty": "advanced",
+    "question": "Which statement about Big-O is correct?",
+    "options": ["It measures exact runtime", "It describes growth as input size increases", "It only applies to best-case", "It includes hardware-specific constants only"],
+    "answerIndex": 1,
+    "targetSkills": ["Complexity"]
+  },
+  {
+    "id": 20,
+    "domain": "Computer Programming",
+    "difficulty": "advanced",
+    "question": "What is 'idempotency' in distributed systems?",
+    "options": ["An operation produces the same result even if called multiple times", "An operation can only run once", "Operations are always fast", "A message is always delivered"],
+    "answerIndex": 0,
+    "targetSkills": ["Distributed Systems"]
+  }
+]
+

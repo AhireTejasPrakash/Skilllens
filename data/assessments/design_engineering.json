@@ -1,0 +1,1017 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Engineering Fundamentals",
+      "question": "Engineering is primarily the application of:",
+      "options": ["Science and Mathematics", "History", "Literature", "Philosophy"],
+      "answer": "Science and Mathematics",
+      "explanation": "Engineering applies scientific and mathematical principles to solve problems.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Engineering Drawing",
+      "question": "Engineering drawings are used to:",
+      "options": ["Communicate design specifications", "Write code", "Store databases", "Manage networks"],
+      "answer": "Communicate design specifications",
+      "explanation": "Drawings provide technical details for manufacturing and construction.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "Technical Sketching",
+      "question": "Technical sketches are primarily used during:",
+      "options": ["Concept development", "Database design", "Marketing", "Accounting"],
+      "answer": "Concept development",
+      "explanation": "Sketches help visualize ideas quickly.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "CAD Basics",
+      "question": "CAD stands for:",
+      "options": ["Computer-Aided Design", "Computer Application Development", "Control and Design", "Computerized Analysis Data"],
+      "answer": "Computer-Aided Design",
+      "explanation": "CAD software is used for creating engineering designs.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "AutoCAD Basics",
+      "question": "AutoCAD is primarily used for:",
+      "options": ["Technical Drawing", "Video Editing", "Programming", "Accounting"],
+      "answer": "Technical Drawing",
+      "explanation": "AutoCAD is a popular CAD drafting application.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "SolidWorks Basics",
+      "question": "SolidWorks is mainly used for:",
+      "options": ["3D Mechanical Design", "Spreadsheet Analysis", "Networking", "Email Management"],
+      "answer": "3D Mechanical Design",
+      "explanation": "SolidWorks is widely used for 3D modeling and product design.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "2D Drafting",
+      "question": "2D drafting creates:",
+      "options": ["Flat technical drawings", "3D animations", "Databases", "Programs"],
+      "answer": "Flat technical drawings",
+      "explanation": "2D drafting represents objects in two dimensions.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "3D Modeling",
+      "question": "3D models represent objects with:",
+      "options": ["Length, Width, and Height", "Length only", "Width only", "Height only"],
+      "answer": "Length, Width, and Height",
+      "explanation": "3D models include all spatial dimensions.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Measurement Systems",
+      "question": "Which is a metric unit of length?",
+      "options": ["Meter", "Foot", "Yard", "Inch"],
+      "answer": "Meter",
+      "explanation": "The meter is the standard metric unit of length.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Tolerances",
+      "question": "Engineering tolerances define:",
+      "options": ["Acceptable dimensional variation", "Color specifications", "Material cost", "Project schedule"],
+      "answer": "Acceptable dimensional variation",
+      "explanation": "Tolerances specify allowable limits for dimensions.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Materials Science Basics",
+      "question": "Steel is primarily classified as:",
+      "options": ["Metal", "Polymer", "Ceramic", "Composite"],
+      "answer": "Metal",
+      "explanation": "Steel is an alloy primarily composed of iron.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Manufacturing Processes",
+      "question": "Casting is a process that involves:",
+      "options": ["Pouring molten material into a mold", "Cutting metal", "Drilling holes", "Welding parts"],
+      "answer": "Pouring molten material into a mold",
+      "explanation": "Casting creates parts by solidifying material in a mold.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "Mechanical Components",
+      "question": "Which component is commonly used to transmit rotational motion?",
+      "options": ["Gear", "Wire", "Pipe", "Bracket"],
+      "answer": "Gear",
+      "explanation": "Gears transfer motion and torque.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "Electrical Components",
+      "question": "A resistor is used to:",
+      "options": ["Limit current flow", "Store energy", "Generate electricity", "Amplify signals"],
+      "answer": "Limit current flow",
+      "explanation": "Resistors control current in circuits.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "Circuit Basics",
+      "question": "A closed electrical circuit allows:",
+      "options": ["Current to flow", "Voltage to disappear", "Resistance to stop", "Power to vanish"],
+      "answer": "Current to flow",
+      "explanation": "Current flows only when the circuit is complete.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "Design Thinking",
+      "question": "Design thinking focuses on:",
+      "options": ["User-centered problem solving", "Database optimization", "Programming languages", "Accounting"],
+      "answer": "User-centered problem solving",
+      "explanation": "Design thinking emphasizes understanding user needs.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Product Development",
+      "question": "Product development begins with:",
+      "options": ["Idea generation", "Manufacturing", "Marketing", "Maintenance"],
+      "answer": "Idea generation",
+      "explanation": "Every product starts with identifying a need or idea.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Blueprint Reading",
+      "question": "Blueprints provide:",
+      "options": ["Construction and design details", "Marketing plans", "Source code", "Financial reports"],
+      "answer": "Construction and design details",
+      "explanation": "Blueprints communicate technical specifications.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Safety Standards",
+      "question": "Safety standards are intended to:",
+      "options": ["Reduce risk", "Increase cost", "Delay projects", "Replace designs"],
+      "answer": "Reduce risk",
+      "explanation": "Standards help protect people and equipment.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "Quality Basics",
+      "question": "Quality control ensures products:",
+      "options": ["Meet requirements", "Use more materials", "Cost more", "Ship slower"],
+      "answer": "Meet requirements",
+      "explanation": "Quality control verifies compliance with specifications.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "Engineering Mathematics",
+      "question": "Algebra is commonly used in engineering for:",
+      "options": ["Solving equations", "Creating graphics", "Managing databases", "Writing emails"],
+      "answer": "Solving equations",
+      "explanation": "Mathematics is fundamental to engineering calculations.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "Geometry",
+      "question": "A triangle has how many sides?",
+      "options": ["3", "4", "5", "6"],
+      "answer": "3",
+      "explanation": "A triangle is a three-sided polygon.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Technical Documentation",
+      "question": "Technical documentation is used to:",
+      "options": ["Record engineering information", "Design logos", "Edit videos", "Manage payroll"],
+      "answer": "Record engineering information",
+      "explanation": "Documentation ensures knowledge sharing and traceability.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "Design Reviews",
+      "question": "The purpose of a design review is to:",
+      "options": ["Evaluate a design", "Launch a product", "Hire engineers", "Build prototypes"],
+      "answer": "Evaluate a design",
+      "explanation": "Reviews identify issues and improvement opportunities.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Engineering Ethics",
+      "question": "Engineering ethics requires engineers to:",
+      "options": ["Act responsibly and professionally", "Ignore safety", "Increase costs", "Avoid standards"],
+      "answer": "Act responsibly and professionally",
+      "explanation": "Ethics guides engineers to protect public welfare.",
+      "points": 1
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "GD&T",
+      "question": "GD&T stands for:",
+      "options": ["Geometric Dimensioning and Tolerancing", "General Design and Testing", "Graphic Design and Technology", "Geometric Design and Testing"],
+      "answer": "Geometric Dimensioning and Tolerancing",
+      "explanation": "GD&T is a symbolic language used on engineering drawings.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "Parametric Modeling",
+      "question": "Parametric modeling allows designers to:",
+      "options": ["Modify dimensions dynamically", "Create videos", "Manage databases", "Write code"],
+      "answer": "Modify dimensions dynamically",
+      "explanation": "Parametric models update automatically when dimensions change.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "Assembly Design",
+      "question": "Assembly design focuses on:",
+      "options": ["Combining multiple components", "Creating spreadsheets", "Writing reports", "Managing emails"],
+      "answer": "Combining multiple components",
+      "explanation": "Assemblies show how parts fit together.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "Sheet Metal Design",
+      "question": "Sheet metal design is commonly used for:",
+      "options": ["Enclosures and brackets", "Software development", "Network design", "Marketing"],
+      "answer": "Enclosures and brackets",
+      "explanation": "Sheet metal is widely used in manufacturing.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Welding Design",
+      "question": "Welding is a process used to:",
+      "options": ["Join materials permanently", "Measure dimensions", "Paint surfaces", "Create reports"],
+      "answer": "Join materials permanently",
+      "explanation": "Welding fuses materials together using heat or pressure.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Structural Analysis",
+      "question": "Structural analysis evaluates:",
+      "options": ["Loads and stresses", "Marketing performance", "Database speed", "Network traffic"],
+      "answer": "Loads and stresses",
+      "explanation": "Structural analysis determines how structures respond to forces.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "FEA Basics",
+      "question": "FEA stands for:",
+      "options": ["Finite Element Analysis", "Functional Engineering Assessment", "Factory Evaluation Analysis", "Field Engineering Application"],
+      "answer": "Finite Element Analysis",
+      "explanation": "FEA predicts behavior under physical conditions.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "CFD Basics",
+      "question": "CFD is primarily used to analyze:",
+      "options": ["Fluid Flow", "Electrical Circuits", "Databases", "User Interfaces"],
+      "answer": "Fluid Flow",
+      "explanation": "Computational Fluid Dynamics studies fluid behavior.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "PCB Design",
+      "question": "PCB stands for:",
+      "options": ["Printed Circuit Board", "Primary Control Board", "Power Circuit Base", "Process Control Board"],
+      "answer": "Printed Circuit Board",
+      "explanation": "PCBs connect and support electronic components.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Electronics Design",
+      "question": "Electronics design involves:",
+      "options": ["Creating electronic circuits", "Writing software only", "Managing databases", "Designing buildings"],
+      "answer": "Creating electronic circuits",
+      "explanation": "Electronic systems are built using components and circuits.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Mechanical Design",
+      "question": "Mechanical design focuses on:",
+      "options": ["Machines and components", "Websites", "Financial systems", "Networks"],
+      "answer": "Machines and components",
+      "explanation": "Mechanical engineers design products and mechanisms.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Design Validation",
+      "question": "Design validation confirms:",
+      "options": ["The design meets user needs", "The budget is approved", "The software is installed", "The database is online"],
+      "answer": "The design meets user needs",
+      "explanation": "Validation checks whether requirements are satisfied.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "Design Optimization",
+      "question": "Design optimization aims to:",
+      "options": ["Improve performance", "Increase complexity", "Reduce documentation", "Avoid testing"],
+      "answer": "Improve performance",
+      "explanation": "Optimization improves efficiency and effectiveness.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Material Selection",
+      "question": "Material selection depends on:",
+      "options": ["Performance requirements", "Employee count", "Office location", "Software version"],
+      "answer": "Performance requirements",
+      "explanation": "Materials are selected based on strength, cost, and function.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Manufacturing Design",
+      "question": "Manufacturing design considers:",
+      "options": ["Production feasibility", "Email management", "Network security", "Graphic design"],
+      "answer": "Production feasibility",
+      "explanation": "Products should be easy and economical to manufacture.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "DFM",
+      "question": "DFM stands for:",
+      "options": ["Design for Manufacturing", "Design for Maintenance", "Development Flow Management", "Digital Factory Modeling"],
+      "answer": "Design for Manufacturing",
+      "explanation": "DFM improves manufacturing efficiency.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "DFA",
+      "question": "DFA stands for:",
+      "options": ["Design for Assembly", "Development for Analysis", "Data Flow Architecture", "Digital Factory Automation"],
+      "answer": "Design for Assembly",
+      "explanation": "DFA simplifies product assembly.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "Reliability Engineering",
+      "question": "Reliability engineering focuses on:",
+      "options": ["Product dependability", "Marketing strategy", "Database design", "Coding standards"],
+      "answer": "Product dependability",
+      "explanation": "Reliable products perform consistently over time.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Product Lifecycle Management",
+      "question": "PLM manages a product from:",
+      "options": ["Concept to retirement", "Manufacturing only", "Marketing only", "Sales only"],
+      "answer": "Concept to retirement",
+      "explanation": "PLM covers the entire product lifecycle.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "BOM Management",
+      "question": "BOM stands for:",
+      "options": ["Bill of Materials", "Business Operations Model", "Board of Management", "Base Operations Matrix"],
+      "answer": "Bill of Materials",
+      "explanation": "A BOM lists components required for a product.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Engineering Change Management",
+      "question": "Engineering change management controls:",
+      "options": ["Design modifications", "Employee salaries", "Website traffic", "Office supplies"],
+      "answer": "Design modifications",
+      "explanation": "Changes must be tracked and approved.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Reverse Engineering",
+      "question": "Reverse engineering involves:",
+      "options": ["Analyzing existing products", "Deleting designs", "Creating reports", "Managing databases"],
+      "answer": "Analyzing existing products",
+      "explanation": "Reverse engineering helps understand how products work.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Prototyping",
+      "question": "A prototype is:",
+      "options": ["An early product version", "A final manufactured item", "A database", "A spreadsheet"],
+      "answer": "An early product version",
+      "explanation": "Prototypes are used for testing and validation.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Rapid Manufacturing",
+      "question": "Rapid manufacturing emphasizes:",
+      "options": ["Fast production methods", "Manual assembly only", "Marketing campaigns", "Software deployment"],
+      "answer": "Fast production methods",
+      "explanation": "Rapid manufacturing reduces development time.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Testing Procedures",
+      "question": "Testing procedures are used to:",
+      "options": ["Verify product performance", "Increase costs", "Manage employees", "Design websites"],
+      "answer": "Verify product performance",
+      "explanation": "Testing confirms products meet requirements.",
+      "points": 2
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Advanced CAD",
+      "question": "Advanced CAD tools are primarily used for:",
+      "options": ["Complex product design", "Email management", "Database administration", "Video editing"],
+      "answer": "Complex product design",
+      "explanation": "Advanced CAD enables sophisticated modeling and simulation.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "Simulation Engineering",
+      "question": "Simulation engineering helps engineers:",
+      "options": ["Predict system behavior", "Create presentations", "Manage finances", "Write documentation"],
+      "answer": "Predict system behavior",
+      "explanation": "Simulations evaluate designs before physical production.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "Thermal Analysis",
+      "question": "Thermal analysis studies:",
+      "options": ["Heat transfer", "Network traffic", "Database performance", "Software licenses"],
+      "answer": "Heat transfer",
+      "explanation": "Thermal analysis evaluates temperature distribution and heat flow.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Stress Analysis",
+      "question": "Stress analysis determines:",
+      "options": ["Structural strength", "Employee productivity", "Marketing reach", "Server uptime"],
+      "answer": "Structural strength",
+      "explanation": "Stress analysis evaluates loads and material response.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "Failure Analysis",
+      "question": "Failure analysis investigates:",
+      "options": ["Causes of product failure", "Business growth", "Software updates", "Office expenses"],
+      "answer": "Causes of product failure",
+      "explanation": "Failure analysis identifies root causes of defects.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Robotics Design",
+      "question": "Robotics design combines:",
+      "options": ["Mechanical, electrical, and software systems", "Accounting and finance", "Marketing and sales", "Networking and security"],
+      "answer": "Mechanical, electrical, and software systems",
+      "explanation": "Robots require integration of multiple engineering disciplines.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Mechatronics",
+      "question": "Mechatronics integrates:",
+      "options": ["Mechanical and electronic systems", "Databases and networks", "Accounting and HR", "Marketing and logistics"],
+      "answer": "Mechanical and electronic systems",
+      "explanation": "Mechatronics combines mechanics, electronics, and control systems.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "Embedded Systems Design",
+      "question": "Embedded systems are designed for:",
+      "options": ["Specific functions", "General office work", "Video editing", "Database management"],
+      "answer": "Specific functions",
+      "explanation": "Embedded systems perform dedicated tasks within larger devices.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "Control Systems",
+      "question": "A control system regulates:",
+      "options": ["System behavior", "Marketing budgets", "Database records", "Web traffic"],
+      "answer": "System behavior",
+      "explanation": "Control systems maintain desired outputs.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "Industrial Automation",
+      "question": "Industrial automation reduces:",
+      "options": ["Manual intervention", "Product quality", "System reliability", "Manufacturing speed"],
+      "answer": "Manual intervention",
+      "explanation": "Automation increases efficiency and consistency.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "Product Architecture",
+      "question": "Product architecture defines:",
+      "options": ["System structure and components", "Marketing strategy", "Financial planning", "Database indexing"],
+      "answer": "System structure and components",
+      "explanation": "Architecture determines how product components interact.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Design Verification",
+      "question": "Design verification ensures:",
+      "options": ["Design meets specifications", "Product is sold", "Project is funded", "Database is optimized"],
+      "answer": "Design meets specifications",
+      "explanation": "Verification checks compliance with requirements.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Digital Twin",
+      "question": "A digital twin is:",
+      "options": ["Virtual representation of a physical asset", "Backup database", "Security protocol", "Project plan"],
+      "answer": "Virtual representation of a physical asset",
+      "explanation": "Digital twins simulate real-world systems.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "Smart Manufacturing",
+      "question": "Smart manufacturing uses:",
+      "options": ["Data and automation", "Manual processes only", "Paper records only", "Standalone machines"],
+      "answer": "Data and automation",
+      "explanation": "Smart manufacturing leverages connected technologies.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "Industry 4.0",
+      "question": "Industry 4.0 emphasizes:",
+      "options": ["Connected intelligent systems", "Manual assembly", "Traditional paperwork", "Offline processes"],
+      "answer": "Connected intelligent systems",
+      "explanation": "Industry 4.0 integrates IoT, AI, and automation.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Additive Manufacturing",
+      "question": "Additive manufacturing is commonly known as:",
+      "options": ["3D Printing", "Casting", "Forging", "Welding"],
+      "answer": "3D Printing",
+      "explanation": "Additive manufacturing builds objects layer by layer.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "CNC Programming",
+      "question": "CNC machines are controlled using:",
+      "options": ["Computer programs", "Manual drawings", "Paper forms", "Emails"],
+      "answer": "Computer programs",
+      "explanation": "CNC automates precision manufacturing.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Industrial Design",
+      "question": "Industrial design focuses on:",
+      "options": ["Function and aesthetics", "Accounting", "Networking", "Programming"],
+      "answer": "Function and aesthetics",
+      "explanation": "Industrial design improves usability and appearance.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Ergonomics",
+      "question": "Ergonomics aims to:",
+      "options": ["Improve human interaction with products", "Reduce product sales", "Increase material costs", "Manage servers"],
+      "answer": "Improve human interaction with products",
+      "explanation": "Ergonomics enhances comfort, safety, and efficiency.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Sustainability Engineering",
+      "question": "Sustainability engineering seeks to:",
+      "options": ["Reduce environmental impact", "Increase waste", "Use more energy", "Eliminate recycling"],
+      "answer": "Reduce environmental impact",
+      "explanation": "Sustainable engineering promotes responsible resource use.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Risk Analysis",
+      "question": "Risk analysis identifies:",
+      "options": ["Potential problems", "Customer reviews", "Employee records", "Website traffic"],
+      "answer": "Potential problems",
+      "explanation": "Risk analysis helps mitigate project and product risks.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Compliance Engineering",
+      "question": "Compliance engineering ensures:",
+      "options": ["Regulatory adherence", "Higher profits", "Faster internet", "More storage"],
+      "answer": "Regulatory adherence",
+      "explanation": "Products must comply with standards and regulations.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "Advanced Materials",
+      "question": "Advanced materials are developed to provide:",
+      "options": ["Enhanced performance", "Lower functionality", "Higher complexity only", "Reduced safety"],
+      "answer": "Enhanced performance",
+      "explanation": "Advanced materials improve strength, durability, or efficiency.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "Design Leadership",
+      "question": "Design leadership involves:",
+      "options": ["Guiding engineering teams", "Managing payroll", "Operating machinery", "Writing contracts"],
+      "answer": "Guiding engineering teams",
+      "explanation": "Leaders coordinate design efforts and innovation.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Innovation Management",
+      "question": "Innovation management focuses on:",
+      "options": ["Developing and implementing new ideas", "Maintaining old systems only", "Reducing creativity", "Avoiding change"],
+      "answer": "Developing and implementing new ideas",
+      "explanation": "Innovation drives competitive advantage and growth.",
+      "points": 3
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "Systems Engineering",
+      "question": "Systems engineering focuses on:",
+      "options": ["Managing complex systems", "Writing code only", "Creating spreadsheets", "Marketing products"],
+      "answer": "Managing complex systems",
+      "explanation": "Systems engineering integrates multiple disciplines to create successful systems.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "Enterprise Engineering",
+      "question": "Enterprise engineering aligns:",
+      "options": ["Business processes and technology", "Databases and websites", "Emails and documents", "Printers and scanners"],
+      "answer": "Business processes and technology",
+      "explanation": "Enterprise engineering optimizes organizational operations.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "Engineering Strategy",
+      "question": "Engineering strategy helps organizations:",
+      "options": ["Achieve long-term technical goals", "Manage payroll", "Create advertisements", "Host websites"],
+      "answer": "Achieve long-term technical goals",
+      "explanation": "Strategy aligns engineering activities with business objectives.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "Product Innovation",
+      "question": "Product innovation focuses on:",
+      "options": ["Creating new or improved products", "Managing inventory", "Writing reports", "Operating machinery"],
+      "answer": "Creating new or improved products",
+      "explanation": "Innovation drives product competitiveness and growth.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "Digital Engineering",
+      "question": "Digital engineering uses:",
+      "options": ["Digital tools throughout the product lifecycle", "Paper-based processes", "Manual calculations only", "Traditional drafting only"],
+      "answer": "Digital tools throughout the product lifecycle",
+      "explanation": "Digital engineering improves collaboration and efficiency.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "Model-Based Systems Engineering",
+      "question": "MBSE primarily uses:",
+      "options": ["Models instead of documents", "Spreadsheets only", "Paper drawings", "Emails"],
+      "answer": "Models instead of documents",
+      "explanation": "MBSE improves system understanding and traceability.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "Aerospace Design",
+      "question": "Aerospace design involves:",
+      "options": ["Aircraft and spacecraft systems", "Database systems", "Mobile applications", "Accounting software"],
+      "answer": "Aircraft and spacecraft systems",
+      "explanation": "Aerospace engineers develop aviation and space technologies.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "Automotive Design",
+      "question": "Automotive design focuses on:",
+      "options": ["Vehicle development", "Network security", "Financial reporting", "Cloud infrastructure"],
+      "answer": "Vehicle development",
+      "explanation": "Automotive engineers design and improve vehicles.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "Medical Device Design",
+      "question": "Medical device design prioritizes:",
+      "options": ["Safety and regulatory compliance", "Entertainment", "Advertising", "Gaming"],
+      "answer": "Safety and regulatory compliance",
+      "explanation": "Medical devices must meet strict standards.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "Semiconductor Design",
+      "question": "Semiconductor design is related to:",
+      "options": ["Integrated circuits and chips", "Construction materials", "Hydraulic systems", "Industrial robots"],
+      "answer": "Integrated circuits and chips",
+      "explanation": "Semiconductors power modern electronics.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "Renewable Energy Systems",
+      "question": "Which is a renewable energy source?",
+      "options": ["Solar Energy", "Coal", "Diesel", "Natural Gas"],
+      "answer": "Solar Energy",
+      "explanation": "Renewable energy sources can be replenished naturally.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "Smart Products",
+      "question": "Smart products typically include:",
+      "options": ["Sensors and connectivity", "Only mechanical parts", "Paper manuals", "No electronics"],
+      "answer": "Sensors and connectivity",
+      "explanation": "Smart products interact with users and systems.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "IoT Engineering",
+      "question": "IoT stands for:",
+      "options": ["Internet of Things", "Integration of Technology", "Internet of Tools", "Intelligent Operating Technology"],
+      "answer": "Internet of Things",
+      "explanation": "IoT connects devices through the internet.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "Cyber-Physical Systems",
+      "question": "Cyber-physical systems combine:",
+      "options": ["Physical and digital components", "Marketing and finance", "Hardware and accounting", "Databases and printers"],
+      "answer": "Physical and digital components",
+      "explanation": "These systems integrate computing with physical processes.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "Engineering Governance",
+      "question": "Engineering governance ensures:",
+      "options": ["Compliance and accountability", "Higher marketing budgets", "Website traffic", "Printer management"],
+      "answer": "Compliance and accountability",
+      "explanation": "Governance establishes engineering standards and controls.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "Safety Engineering",
+      "question": "Safety engineering aims to:",
+      "options": ["Prevent accidents and hazards", "Increase complexity", "Reduce testing", "Avoid standards"],
+      "answer": "Prevent accidents and hazards",
+      "explanation": "Safety engineering minimizes risk to people and systems.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "Design Assurance",
+      "question": "Design assurance verifies:",
+      "options": ["Requirements are satisfied", "Sales targets are met", "Employees are trained", "Servers are online"],
+      "answer": "Requirements are satisfied",
+      "explanation": "Design assurance ensures product quality and compliance.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Lifecycle Engineering",
+      "question": "Lifecycle engineering considers:",
+      "options": ["Entire product lifespan", "Manufacturing only", "Sales only", "Maintenance only"],
+      "answer": "Entire product lifespan",
+      "explanation": "Lifecycle engineering covers design through disposal.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Technology Roadmapping",
+      "question": "Technology roadmaps help organizations:",
+      "options": ["Plan future technology investments", "Manage payroll", "Design logos", "Track inventory"],
+      "answer": "Plan future technology investments",
+      "explanation": "Roadmaps align technology with strategic goals.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "Engineering Analytics",
+      "question": "Engineering analytics uses data to:",
+      "options": ["Improve decision-making", "Create advertisements", "Design websites", "Manage emails"],
+      "answer": "Improve decision-making",
+      "explanation": "Analytics supports engineering performance and optimization.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "Predictive Maintenance",
+      "question": "Predictive maintenance uses data to:",
+      "options": ["Predict equipment failures", "Increase downtime", "Reduce monitoring", "Replace design reviews"],
+      "answer": "Predict equipment failures",
+      "explanation": "Predictive maintenance reduces unexpected breakdowns.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "Future Manufacturing",
+      "question": "Future manufacturing emphasizes:",
+      "options": ["Automation and intelligence", "Manual labor only", "Paper records", "Standalone machines"],
+      "answer": "Automation and intelligence",
+      "explanation": "Future factories use AI, IoT, and robotics.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "Advanced Product Development",
+      "question": "Advanced product development focuses on:",
+      "options": ["Innovative product creation", "Accounting systems", "Web browsing", "Network cabling"],
+      "answer": "Innovative product creation",
+      "explanation": "Advanced development accelerates innovation and competitiveness.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "Global Engineering Management",
+      "question": "Global engineering management involves:",
+      "options": ["Managing international engineering teams", "Local accounting", "Office maintenance", "Printer support"],
+      "answer": "Managing international engineering teams",
+      "explanation": "Global projects require cross-cultural coordination.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Engineering Excellence",
+      "question": "Engineering excellence represents:",
+      "options": ["High standards of engineering performance", "Basic documentation", "Minimal testing", "Low-cost production only"],
+      "answer": "High standards of engineering performance",
+      "explanation": "Engineering excellence focuses on quality, innovation, and continuous improvement.",
+      "points": 4
+    }
+  ]
+}

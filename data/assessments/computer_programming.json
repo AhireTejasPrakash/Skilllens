@@ -1,0 +1,1023 @@
+{
+  "domain": "Computer Programming",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals",
+      "question": "What does CPU stand for?",
+      "options": ["Central Processing Unit", "Computer Processing Unit", "Control Processing Unit", "Central Program Utility"],
+      "answer": "Central Processing Unit",
+      "explanation": "CPU stands for Central Processing Unit.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Operating Systems Basics",
+      "question": "Which of the following is an operating system?",
+      "options": ["Linux", "Python", "MySQL", "HTML"],
+      "answer": "Linux",
+      "explanation": "Linux is an operating system.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "CPU & Memory",
+      "question": "Which memory is volatile?",
+      "options": ["RAM", "ROM", "SSD", "Hard Disk"],
+      "answer": "RAM",
+      "explanation": "RAM loses its contents when power is removed.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "Programming Syntax",
+      "question": "What is syntax in programming?",
+      "options": ["Rules for writing code", "Program output", "Database structure", "Compiler type"],
+      "answer": "Rules for writing code",
+      "explanation": "Syntax defines how code must be written.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "Variables & Data Types",
+      "question": "Which data type stores whole numbers in most languages?",
+      "options": ["int", "float", "string", "boolean"],
+      "answer": "int",
+      "explanation": "Integers store whole numbers.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "Conditional Statements",
+      "question": "Which keyword is used for conditional logic in Python?",
+      "options": ["if", "for", "while", "class"],
+      "answer": "if",
+      "explanation": "if is used to evaluate conditions.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "Loops",
+      "question": "Which loop repeats while a condition is true?",
+      "options": ["while", "switch", "case", "break"],
+      "answer": "while",
+      "explanation": "while loops continue until the condition becomes false.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "Functions",
+      "question": "What is the purpose of a function?",
+      "options": ["Reuse code", "Store data", "Create databases", "Compile code"],
+      "answer": "Reuse code",
+      "explanation": "Functions help organize and reuse logic.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "question": "What is an array?",
+      "options": ["Collection of elements", "A loop", "A condition", "A compiler"],
+      "answer": "Collection of elements",
+      "explanation": "Arrays store multiple values.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "question": "A string is used to store:",
+      "options": ["Text", "Numbers only", "Images", "Functions"],
+      "answer": "Text",
+      "explanation": "Strings represent textual data.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Input / Output",
+      "question": "Which Python function accepts user input?",
+      "options": ["input()", "print()", "scan()", "read()"],
+      "answer": "input()",
+      "explanation": "input() reads data from the user.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Python Basics",
+      "question": "Which symbol starts a comment in Python?",
+      "options": ["#", "//", "/*", "--"],
+      "answer": "#",
+      "explanation": "Python comments begin with #.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "Java Basics",
+      "question": "Java source files use which extension?",
+      "options": [".java", ".js", ".py", ".cpp"],
+      "answer": ".java",
+      "explanation": "Java source files end with .java.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "JavaScript Basics",
+      "question": "JavaScript primarily runs in:",
+      "options": ["Web browsers", "Databases", "Printers", "Routers"],
+      "answer": "Web browsers",
+      "explanation": "JavaScript powers web interactivity.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "HTML Basics",
+      "question": "HTML stands for:",
+      "options": ["HyperText Markup Language", "HighText Machine Language", "Hyper Transfer Markup Language", "Hyper Tool Markup Language"],
+      "answer": "HyperText Markup Language",
+      "explanation": "HTML is used to structure web pages.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "CSS Basics",
+      "question": "CSS is mainly used for:",
+      "options": ["Styling web pages", "Database management", "Compiling code", "Version control"],
+      "answer": "Styling web pages",
+      "explanation": "CSS controls appearance and layout.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Git Basics",
+      "question": "Which command initializes a Git repository?",
+      "options": ["git init", "git clone", "git pull", "git push"],
+      "answer": "git init",
+      "explanation": "git init creates a new repository.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "IDE Usage",
+      "question": "What is an IDE?",
+      "options": ["Integrated Development Environment", "Internet Development Engine", "Internal Debug Environment", "Integrated Database Engine"],
+      "answer": "Integrated Development Environment",
+      "explanation": "IDEs provide tools for coding and debugging.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Debugging Basics",
+      "question": "Debugging means:",
+      "options": ["Finding and fixing errors", "Writing documentation", "Deploying software", "Creating databases"],
+      "answer": "Finding and fixing errors",
+      "explanation": "Debugging removes defects from code.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "Error Types",
+      "question": "Which error occurs due to invalid code structure?",
+      "options": ["Syntax Error", "Runtime Error", "Logical Error", "Network Error"],
+      "answer": "Syntax Error",
+      "explanation": "Syntax errors violate language grammar rules.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "OOP Introduction",
+      "question": "OOP stands for:",
+      "options": ["Object-Oriented Programming", "Operational Output Programming", "Object Output Process", "Open Object Platform"],
+      "answer": "Object-Oriented Programming",
+      "explanation": "OOP organizes code around objects.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "Basic SQL",
+      "question": "Which SQL command retrieves data?",
+      "options": ["SELECT", "INSERT", "DELETE", "UPDATE"],
+      "answer": "SELECT",
+      "explanation": "SELECT is used to query data.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Data Structures Intro",
+      "question": "Which data structure follows FIFO?",
+      "options": ["Queue", "Stack", "Tree", "Graph"],
+      "answer": "Queue",
+      "explanation": "Queue uses First-In-First-Out.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "APIs Basics",
+      "question": "API stands for:",
+      "options": ["Application Programming Interface", "Application Process Integration", "Advanced Program Interface", "Automated Program Integration"],
+      "answer": "Application Programming Interface",
+      "explanation": "APIs enable communication between software systems.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Software Development Lifecycle",
+      "question": "What does SDLC stand for?",
+      "options": ["Software Development Life Cycle", "System Development Logic Cycle", "Software Deployment Life Cycle", "System Design Life Cycle"],
+      "answer": "Software Development Life Cycle",
+      "explanation": "SDLC defines stages of software creation.",
+      "points": 1
+    }
+
+
+    
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "Time Complexity",
+      "question": "What is the time complexity of linear search in the worst case?",
+      "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"],
+      "answer": "O(n)",
+      "explanation": "Linear search may need to check every element.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "Space Complexity",
+      "question": "Space complexity measures:",
+      "options": ["Execution time", "Memory usage", "CPU speed", "Disk size"],
+      "answer": "Memory usage",
+      "explanation": "Space complexity represents memory consumed by an algorithm.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "Linked Lists",
+      "question": "Which operation is efficient in a linked list compared to an array?",
+      "options": ["Insertion at beginning", "Random access", "Binary search", "Index lookup"],
+      "answer": "Insertion at beginning",
+      "explanation": "Linked lists allow efficient insertion without shifting elements.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "Stacks",
+      "question": "Which operation removes the top element from a stack?",
+      "options": ["Push", "Pop", "Peek", "Insert"],
+      "answer": "Pop",
+      "explanation": "Pop removes the most recently added element.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Queues",
+      "question": "Which operation adds an element to a queue?",
+      "options": ["Push", "Insert", "Enqueue", "Append"],
+      "answer": "Enqueue",
+      "explanation": "Enqueue inserts an element at the rear of the queue.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Trees",
+      "question": "Which node is at the top of a tree?",
+      "options": ["Leaf", "Parent", "Root", "Child"],
+      "answer": "Root",
+      "explanation": "The root node is the starting point of a tree.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Graphs",
+      "question": "A graph consists of:",
+      "options": ["Nodes and Edges", "Tables and Rows", "Keys and Values", "Classes and Objects"],
+      "answer": "Nodes and Edges",
+      "explanation": "Graphs are made up of vertices (nodes) and edges.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "Hash Tables",
+      "question": "What is the average lookup time in a hash table?",
+      "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+      "answer": "O(1)",
+      "explanation": "Hash tables provide constant average-time lookup.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "Searching Algorithms",
+      "question": "Binary search requires data to be:",
+      "options": ["Randomized", "Encrypted", "Sorted", "Duplicated"],
+      "answer": "Sorted",
+      "explanation": "Binary search only works on sorted data.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Sorting Algorithms",
+      "question": "Which sorting algorithm repeatedly swaps adjacent elements?",
+      "options": ["Merge Sort", "Quick Sort", "Bubble Sort", "Heap Sort"],
+      "answer": "Bubble Sort",
+      "explanation": "Bubble sort compares and swaps adjacent values.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Recursion",
+      "question": "Recursion occurs when a function:",
+      "options": ["Calls itself", "Returns nothing", "Uses loops", "Uses classes"],
+      "answer": "Calls itself",
+      "explanation": "Recursive functions solve problems by calling themselves.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Dynamic Programming Intro",
+      "question": "Dynamic programming is mainly used to:",
+      "options": ["Reduce repeated calculations", "Create databases", "Build APIs", "Compile code"],
+      "answer": "Reduce repeated calculations",
+      "explanation": "DP stores previously computed results.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "OOP Principles",
+      "question": "Which is NOT a core OOP principle?",
+      "options": ["Encapsulation", "Inheritance", "Polymorphism", "Compilation"],
+      "answer": "Compilation",
+      "explanation": "Compilation is unrelated to OOP principles.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Inheritance",
+      "question": "Inheritance allows a class to:",
+      "options": ["Reuse properties of another class", "Delete methods", "Store files", "Connect databases"],
+      "answer": "Reuse properties of another class",
+      "explanation": "Inheritance promotes code reuse.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Polymorphism",
+      "question": "Polymorphism allows:",
+      "options": ["One interface, many implementations", "One database, many tables", "One loop, many variables", "One file, many folders"],
+      "answer": "One interface, many implementations",
+      "explanation": "Polymorphism enables different behaviors through the same interface.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "Encapsulation",
+      "question": "Encapsulation helps by:",
+      "options": ["Protecting data", "Increasing file size", "Reducing RAM", "Creating APIs"],
+      "answer": "Protecting data",
+      "explanation": "Encapsulation hides internal implementation details.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "Abstraction",
+      "question": "Abstraction focuses on:",
+      "options": ["Essential features", "Database design", "Hardware manufacturing", "Memory allocation only"],
+      "answer": "Essential features",
+      "explanation": "Abstraction hides unnecessary details.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "SQL Joins",
+      "question": "Which JOIN returns matching rows from both tables?",
+      "options": ["LEFT JOIN", "RIGHT JOIN", "INNER JOIN", "FULL OUTER JOIN"],
+      "answer": "INNER JOIN",
+      "explanation": "INNER JOIN returns rows that exist in both tables.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Database Relationships",
+      "question": "A student enrolled in many courses is an example of:",
+      "options": ["One-to-One", "One-to-Many", "Many-to-Many", "No Relationship"],
+      "answer": "Many-to-Many",
+      "explanation": "Students and courses commonly have many-to-many relationships.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "REST APIs",
+      "question": "Which HTTP method is used to retrieve data?",
+      "options": ["POST", "PUT", "GET", "DELETE"],
+      "answer": "GET",
+      "explanation": "GET requests fetch resources.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Authentication",
+      "question": "Authentication verifies:",
+      "options": ["User identity", "User permissions", "Database structure", "API speed"],
+      "answer": "User identity",
+      "explanation": "Authentication confirms who the user is.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Git Branching",
+      "question": "Which command creates a new Git branch?",
+      "options": ["git create", "git branch", "git fork", "git checkout new"],
+      "answer": "git branch",
+      "explanation": "git branch creates a new branch.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Unit Testing",
+      "question": "Unit tests validate:",
+      "options": ["Individual components", "Entire networks", "Databases only", "Operating systems"],
+      "answer": "Individual components",
+      "explanation": "Unit testing focuses on small pieces of code.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Exception Handling",
+      "question": "Which block catches exceptions in many languages?",
+      "options": ["catch", "loop", "switch", "case"],
+      "answer": "catch",
+      "explanation": "The catch block handles thrown exceptions.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Design Patterns Basics",
+      "question": "Design patterns provide:",
+      "options": ["Reusable solutions to common problems", "Database records", "Programming languages", "Compilers"],
+      "answer": "Reusable solutions to common problems",
+      "explanation": "Design patterns are proven software design solutions.",
+      "points": 2
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Advanced Recursion",
+      "question": "What is a common risk of deep recursive calls?",
+      "options": ["Stack Overflow", "Memory Leak", "Deadlock", "Race Condition"],
+      "answer": "Stack Overflow",
+      "explanation": "Too many recursive calls can exhaust the call stack.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "Dynamic Programming",
+      "question": "Dynamic programming typically uses:",
+      "options": ["Memoization", "Encryption", "Serialization", "Virtualization"],
+      "answer": "Memoization",
+      "explanation": "Memoization stores previously computed results.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "Binary Trees",
+      "question": "In a Binary Search Tree, left child values are:",
+      "options": ["Less than parent", "Greater than parent", "Equal to parent", "Random"],
+      "answer": "Less than parent",
+      "explanation": "BST property requires smaller values on the left.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Graph Traversal",
+      "question": "Which data structure is commonly used in BFS?",
+      "options": ["Queue", "Stack", "Heap", "Array"],
+      "answer": "Queue",
+      "explanation": "Breadth First Search uses a queue.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "Database Normalization",
+      "question": "Normalization primarily reduces:",
+      "options": ["Data Redundancy", "Security", "CPU Usage", "Network Traffic"],
+      "answer": "Data Redundancy",
+      "explanation": "Normalization eliminates duplicate data.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Indexing",
+      "question": "Database indexing improves:",
+      "options": ["Query Performance", "Storage Capacity", "UI Design", "Code Formatting"],
+      "answer": "Query Performance",
+      "explanation": "Indexes help databases find records faster.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Multithreading",
+      "question": "Multithreading allows:",
+      "options": ["Concurrent execution", "Database replication", "API creation", "Code encryption"],
+      "answer": "Concurrent execution",
+      "explanation": "Multiple threads can run tasks concurrently.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "Concurrency",
+      "question": "A race condition occurs when:",
+      "options": ["Multiple threads access shared data unsafely", "Database crashes", "API times out", "Compiler fails"],
+      "answer": "Multiple threads access shared data unsafely",
+      "explanation": "Race conditions arise from unsynchronized access.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "API Security",
+      "question": "Which practice improves API security?",
+      "options": ["Authentication", "Hardcoding passwords", "Disabling HTTPS", "Open access"],
+      "answer": "Authentication",
+      "explanation": "Authentication verifies users before granting access.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "OAuth",
+      "question": "OAuth is primarily used for:",
+      "options": ["Authorization", "Compilation", "Caching", "Indexing"],
+      "answer": "Authorization",
+      "explanation": "OAuth enables delegated access.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "JWT",
+      "question": "JWT stands for:",
+      "options": ["JSON Web Token", "Java Web Token", "JSON Worker Tool", "Java Worker Token"],
+      "answer": "JSON Web Token",
+      "explanation": "JWT is a compact authentication token format.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Caching",
+      "question": "Caching improves performance by:",
+      "options": ["Reducing repeated computations", "Increasing CPU speed", "Adding memory", "Compiling code"],
+      "answer": "Reducing repeated computations",
+      "explanation": "Cached data can be reused quickly.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Docker Basics",
+      "question": "Docker is used for:",
+      "options": ["Containerization", "Database Design", "UI Development", "Version Control"],
+      "answer": "Containerization",
+      "explanation": "Docker packages applications into containers.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "Kubernetes Basics",
+      "question": "Kubernetes primarily manages:",
+      "options": ["Containers", "Databases", "Browsers", "Compilers"],
+      "answer": "Containers",
+      "explanation": "Kubernetes orchestrates containerized applications.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "CI/CD Pipelines",
+      "question": "CI stands for:",
+      "options": ["Continuous Integration", "Code Inspection", "Container Integration", "Centralized Infrastructure"],
+      "answer": "Continuous Integration",
+      "explanation": "CI automates integration and testing.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Load Testing",
+      "question": "Load testing evaluates:",
+      "options": ["System behavior under expected traffic", "Code style", "Database schema", "UI layout"],
+      "answer": "System behavior under expected traffic",
+      "explanation": "Load testing measures performance under demand.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Memory Management",
+      "question": "Memory management is responsible for:",
+      "options": ["Allocating and releasing memory", "Creating APIs", "Managing users", "Compiling code"],
+      "answer": "Allocating and releasing memory",
+      "explanation": "Programs require efficient memory allocation.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Garbage Collection",
+      "question": "Garbage collection automatically:",
+      "options": ["Frees unused memory", "Creates objects", "Compiles code", "Encrypts data"],
+      "answer": "Frees unused memory",
+      "explanation": "Garbage collectors reclaim memory no longer needed.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Design Patterns Advanced",
+      "question": "Which pattern ensures only one instance exists?",
+      "options": ["Singleton", "Factory", "Observer", "Adapter"],
+      "answer": "Singleton",
+      "explanation": "Singleton restricts object creation to one instance.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Distributed Computing Intro",
+      "question": "Distributed computing uses:",
+      "options": ["Multiple connected computers", "One CPU only", "One database only", "Single-thread execution"],
+      "answer": "Multiple connected computers",
+      "explanation": "Workloads are distributed across systems.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Event Driven Architecture",
+      "question": "In event-driven systems, components communicate through:",
+      "options": ["Events", "SQL Tables", "Threads", "Loops"],
+      "answer": "Events",
+      "explanation": "Events trigger actions in other services.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Message Queues",
+      "question": "Message queues help with:",
+      "options": ["Asynchronous communication", "Code formatting", "Memory allocation", "Encryption"],
+      "answer": "Asynchronous communication",
+      "explanation": "Queues decouple producers and consumers.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "System Monitoring",
+      "question": "System monitoring helps track:",
+      "options": ["Performance and health", "Source code comments", "UI themes", "File names"],
+      "answer": "Performance and health",
+      "explanation": "Monitoring provides visibility into systems.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "Logging",
+      "question": "Application logs are mainly used for:",
+      "options": ["Troubleshooting", "Compiling", "Caching", "Deployment"],
+      "answer": "Troubleshooting",
+      "explanation": "Logs help identify issues and track events.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Performance Optimization",
+      "question": "Performance optimization aims to:",
+      "options": ["Improve efficiency", "Increase bugs", "Reduce security", "Duplicate code"],
+      "answer": "Improve efficiency",
+      "explanation": "Optimization enhances speed and resource usage.",
+      "points": 3
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Advanced",
+      "topic": "System Design",
+      "question": "What is the primary goal of system design?",
+      "options": ["Build scalable systems", "Write CSS", "Create images", "Manage printers"],
+      "answer": "Build scalable systems",
+      "explanation": "System design focuses on building scalable, reliable applications.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Advanced",
+      "topic": "Microservices",
+      "question": "Microservices architecture divides applications into:",
+      "options": ["Independent services", "Single monolith", "Database tables", "Threads"],
+      "answer": "Independent services",
+      "explanation": "Microservices split applications into loosely coupled services.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Advanced",
+      "topic": "Distributed Systems",
+      "question": "A distributed system consists of:",
+      "options": ["Multiple networked computers", "One CPU", "One database", "One thread"],
+      "answer": "Multiple networked computers",
+      "explanation": "Distributed systems coordinate multiple machines.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Advanced",
+      "topic": "CAP Theorem",
+      "question": "CAP theorem includes Consistency, Availability, and:",
+      "options": ["Partition Tolerance", "Performance", "Portability", "Persistence"],
+      "answer": "Partition Tolerance",
+      "explanation": "CAP theorem defines trade-offs in distributed systems.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Advanced",
+      "topic": "Event Sourcing",
+      "question": "Event sourcing stores:",
+      "options": ["State changes as events", "Only final state", "Only logs", "Only cache"],
+      "answer": "State changes as events",
+      "explanation": "Events become the source of truth.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Advanced",
+      "topic": "CQRS",
+      "question": "CQRS separates:",
+      "options": ["Read and Write operations", "Frontend and Backend", "API and Database", "Cache and Storage"],
+      "answer": "Read and Write operations",
+      "explanation": "CQRS uses separate models for commands and queries.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Advanced",
+      "topic": "Scalability",
+      "question": "Horizontal scaling means:",
+      "options": ["Adding more servers", "Adding RAM to one server", "Increasing CPU only", "Compressing files"],
+      "answer": "Adding more servers",
+      "explanation": "Horizontal scaling distributes load across servers.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Advanced",
+      "topic": "Load Balancing",
+      "question": "Load balancers distribute:",
+      "options": ["Incoming traffic", "Database records", "Source code", "User passwords"],
+      "answer": "Incoming traffic",
+      "explanation": "Load balancers improve availability and performance.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Advanced",
+      "topic": "Reverse Proxy",
+      "question": "A reverse proxy sits:",
+      "options": ["In front of servers", "Behind databases", "Inside applications", "On client devices"],
+      "answer": "In front of servers",
+      "explanation": "Reverse proxies handle requests before backend servers.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Advanced",
+      "topic": "Database Sharding",
+      "question": "Sharding is used to:",
+      "options": ["Split data across databases", "Encrypt records", "Compress tables", "Create indexes"],
+      "answer": "Split data across databases",
+      "explanation": "Sharding enables horizontal database scaling.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Advanced",
+      "topic": "Replication",
+      "question": "Database replication creates:",
+      "options": ["Copies of data", "Indexes", "Transactions", "Tables"],
+      "answer": "Copies of data",
+      "explanation": "Replication improves availability and redundancy.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Advanced",
+      "topic": "High Availability",
+      "question": "High availability aims to:",
+      "options": ["Minimize downtime", "Increase bugs", "Reduce storage", "Slow performance"],
+      "answer": "Minimize downtime",
+      "explanation": "HA systems remain operational during failures.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Advanced",
+      "topic": "Fault Tolerance",
+      "question": "Fault tolerance means:",
+      "options": ["System continues despite failures", "No failures occur", "Manual recovery only", "No monitoring required"],
+      "answer": "System continues despite failures",
+      "explanation": "Fault-tolerant systems handle failures gracefully.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Advanced",
+      "topic": "Distributed Caching",
+      "question": "Distributed caching improves:",
+      "options": ["Response time", "Code readability", "Compilation speed", "File size"],
+      "answer": "Response time",
+      "explanation": "Frequently accessed data is served faster.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Advanced",
+      "topic": "Service Discovery",
+      "question": "Service discovery helps services:",
+      "options": ["Find each other dynamically", "Compile code", "Encrypt data", "Store files"],
+      "answer": "Find each other dynamically",
+      "explanation": "Service discovery is common in microservices.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Advanced",
+      "topic": "Container Orchestration",
+      "question": "Which tool is widely used for container orchestration?",
+      "options": ["Kubernetes", "Git", "MySQL", "Nginx"],
+      "answer": "Kubernetes",
+      "explanation": "Kubernetes automates deployment and management of containers.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Advanced",
+      "topic": "Cloud Native Architecture",
+      "question": "Cloud-native applications are designed for:",
+      "options": ["Cloud environments", "Desktop-only systems", "Printers", "Embedded chips only"],
+      "answer": "Cloud environments",
+      "explanation": "Cloud-native apps leverage cloud scalability and resilience.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Advanced",
+      "topic": "Security Architecture",
+      "question": "Security architecture focuses on:",
+      "options": ["Protecting systems and data", "Writing CSS", "Creating reports", "Managing printers"],
+      "answer": "Protecting systems and data",
+      "explanation": "Security architecture defines protection strategies.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Advanced",
+      "topic": "API Gateway",
+      "question": "An API Gateway acts as:",
+      "options": ["Single entry point", "Database server", "Compiler", "Queue only"],
+      "answer": "Single entry point",
+      "explanation": "API gateways manage requests to backend services.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Advanced",
+      "topic": "Distributed Transactions",
+      "question": "Distributed transactions involve:",
+      "options": ["Multiple systems", "Single table", "Single thread", "One CPU"],
+      "answer": "Multiple systems",
+      "explanation": "Transactions span more than one service or database.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Advanced",
+      "topic": "Consensus Algorithms",
+      "question": "Raft and Paxos are examples of:",
+      "options": ["Consensus algorithms", "Sorting algorithms", "Encryption algorithms", "Compression algorithms"],
+      "answer": "Consensus algorithms",
+      "explanation": "They help distributed systems agree on a value.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Advanced",
+      "topic": "Kafka Architecture",
+      "question": "Kafka is primarily used for:",
+      "options": ["Event streaming", "Image editing", "Spreadsheet processing", "UI design"],
+      "answer": "Event streaming",
+      "explanation": "Kafka enables real-time event-driven systems.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Advanced",
+      "topic": "Large Scale Systems",
+      "question": "Large-scale systems must prioritize:",
+      "options": ["Scalability and reliability", "Font selection", "Color schemes", "File naming"],
+      "answer": "Scalability and reliability",
+      "explanation": "Large systems serve many users and workloads.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Advanced",
+      "topic": "Performance Engineering",
+      "question": "Performance engineering focuses on:",
+      "options": ["System efficiency", "UI themes", "Documentation", "Licensing"],
+      "answer": "System efficiency",
+      "explanation": "Performance engineering improves speed and resource usage.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Advanced",
+      "topic": "Enterprise Architecture",
+      "question": "Enterprise architecture aligns:",
+      "options": ["Business and IT strategy", "Printers and routers", "CSS and HTML", "RAM and CPU"],
+      "answer": "Business and IT strategy",
+      "explanation": "Enterprise architecture ensures technology supports business goals.",
+      "points": 4
+    }
+  ]
+}

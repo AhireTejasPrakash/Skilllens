@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Intelligence | SkillLens Enterprise</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<!-- 
+<script src="{{ url_for('static', filename='radar.js') }}" defer></script> -->
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+.primary-bg { background-color: #0f172a; }
+.primary-text { color: #0f172a; }
+.accent { color: #f97316; }
+.accent-bg { background-color: #f97316; }
+
+.skill-tag {
+    padding: 8px 16px;
+    border-radius: 9999px;
+    background-color: white !important;
+    cursor: pointer;
+    font-size: 14px;
+    border: 1px solid #e5e7eb;
+    transition: all 0.25s ease;
+    display: inline-block;   /* 🔥 Important */
+}
+
+/* 🔥 Hover Effect */
+.skill-tag:hover {
+    background-color: #b64d03;
+    color: black;
+    border-color: #f97316;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(249, 115, 22, 0.25);
+}
+
+/* Active State */
+.skill-tag.active {
+    background-color: #f97316;
+    color: black;
+    border-color: #f97316;
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.25);
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <div class="bg-[#0f172a] text-white p-2 rounded-lg">
+                <i data-lucide="briefcase"></i>
+            </div>
+            <span class="text-xl font-semibold primary-text">
+                SkillLens <span class="accent">Enterprise</span>
+            </span>
+        </div>
+
+        <a href="/" class="text-sm font-medium hover:text-[#f97316] transition">
+            Back to Home
+        </a>
+
+    </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<section class="primary-bg text-white py-14">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h1 class="text-3xl md:text-4xl font-bold">
+            Market Intelligence Engine
+        </h1>
+
+        <p class="mt-4 text-gray-300 max-w-2xl mx-auto">
+            Analyze your skills against 30,000+ live job roles in India.
+            Discover salary alignment, skill gaps, and structured learning pathways.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= INPUT SECTION ================= -->
+<section class="py-16">
+    <div class="max-w-4xl mx-auto px-6">
+
+        <div class="bg-white p-10 rounded-xl shadow-lg border border-gray-200 space-y-8">
+
+            <!-- Resume Upload -->
+            <!-- <div>
+                <label class="block text-sm font-medium mb-2">
+                    Upload Resume (Optional)
+                </label>
+                <input type="file" id="resumeUpload"
+                       class="w-full p-3 border rounded-lg">
+            </div> -->
+
+            <!-- Domain Selector -->
+            <!-- Technical Skill Categories -->
+            <div>
+            <label class="block text-sm font-medium mb-3">Select Technical Domain</label>
+            <div class="flex flex-wrap gap-3">
+
+            <span class="tech-domain skill-tag"
+            data-skills="Python, Java, SQL, C++, R">
+            Computer Programming
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Data mining, Data visualization, Machine learning, Rust, Hadoop">
+            Data Analysis / Science
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Excel, PowerPoint, SAP, Oracle ERP">
+            Software Proficiency
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="AutoCAD, SolidWorks, UX/UI design, Adobe Photoshop">
+            Design & Engineering
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="SEO, SEM, Social Media Management, Google Analytics">
+            Digital Marketing
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Technical Documentation, API Writing, Report Writing">
+            Technical Writing
+            </span>
+
+            <!-- Trending Skills -->
+            <span class="tech-domain skill-tag"
+            data-skills="Artificial Intelligence, Generative AI, Prompt Engineering, Deep Learning">
+            AI & Generative AI
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Cloud Computing, AWS, Azure, DevOps, Docker, Kubernetes">
+            Cloud & DevOps
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Cybersecurity, Ethical Hacking, Network Security">
+            Cybersecurity
+            </span>
+
+            </div>
+            </div>
+
+            <!-- Technical Skills -->
+            <div>
+                <label class="block text-sm font-medium mb-2">
+                    Technical Skills
+                </label>
+                <textarea id="skills-input"
+                          rows="4"
+                          class="w-full p-4 border rounded-lg focus:ring-2 focus:ring-[#f97316]"
+                          placeholder="Example: Python, SQL, React, Machine Learning"></textarea>
+            </div>
+
+            <!-- Soft Skills -->
+            <div>
+                <label class="block text-sm font-medium mb-3">
+                    Soft Skills
+                </label>
+
+                <div class="flex flex-wrap gap-3">
+
+                    <span class="skill-tag">Communication</span>
+                    <span class="skill-tag">Leadership</span>
+                    <span class="skill-tag">Teamwork</span>
+                    <span class="skill-tag">Problem Solving</span>
+                    <span class="skill-tag">Critical Thinking</span>
+                    <span class="skill-tag">Adaptability</span>
+                    <span class="skill-tag">Time Management</span>
+                    <span class="skill-tag">Creativity</span>
+
+                </div>
+            </div>
+
+            <!-- Analyze Button -->
+            <button id="analyze-btn"
+                    class="w-full accent-bg text-white py-4 rounded-lg font-semibold shadow-md hover:opacity-90 transition">
+                Run Market Intelligence Analysis
+            </button>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>

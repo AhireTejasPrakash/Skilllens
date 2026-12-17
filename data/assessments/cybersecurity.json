@@ -1,0 +1,1521 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Cybersecurity Fundamentals",
+      "question": "What is cybersecurity?",
+      "options": [
+        "Protecting systems, networks, and data from attacks",
+        "Building computer hardware",
+        "Creating websites",
+        "Managing databases"
+      ],
+      "answer": "Protecting systems, networks, and data from attacks",
+      "explanation": "Cybersecurity protects digital assets from unauthorized access and threats.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "CIA Triad",
+      "question": "The CIA Triad stands for:",
+      "options": [
+        "Confidentiality, Integrity, Availability",
+        "Control, Inspection, Access",
+        "Confidentiality, Internet, Access",
+        "Control, Integrity, Authentication"
+      ],
+      "answer": "Confidentiality, Integrity, Availability",
+      "explanation": "The CIA Triad is the foundation of information security.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "Threats",
+      "question": "A cybersecurity threat is:",
+      "options": [
+        "A potential cause of harm",
+        "A firewall rule",
+        "A software update",
+        "A backup file"
+      ],
+      "answer": "A potential cause of harm",
+      "explanation": "Threats can exploit vulnerabilities and damage systems.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "Vulnerabilities",
+      "question": "A vulnerability is:",
+      "options": [
+        "A weakness in a system",
+        "A strong password",
+        "A security patch",
+        "A firewall"
+      ],
+      "answer": "A weakness in a system",
+      "explanation": "Attackers often exploit vulnerabilities to gain access.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "Malware",
+      "question": "Malware is:",
+      "options": [
+        "Malicious software",
+        "Security software",
+        "Backup software",
+        "Monitoring software"
+      ],
+      "answer": "Malicious software",
+      "explanation": "Malware is designed to harm or exploit systems.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "Virus",
+      "question": "A computer virus:",
+      "options": [
+        "Replicates by attaching to files",
+        "Improves system performance",
+        "Encrypts backups",
+        "Blocks websites"
+      ],
+      "answer": "Replicates by attaching to files",
+      "explanation": "Viruses spread by infecting executable files.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "Worms",
+      "question": "A worm differs from a virus because it:",
+      "options": [
+        "Can spread without user interaction",
+        "Requires a host file",
+        "Only affects websites",
+        "Cannot replicate"
+      ],
+      "answer": "Can spread without user interaction",
+      "explanation": "Worms self-propagate across networks.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "Trojans",
+      "question": "A Trojan is malware that:",
+      "options": [
+        "Disguises itself as legitimate software",
+        "Encrypts files automatically",
+        "Improves security",
+        "Blocks network traffic"
+      ],
+      "answer": "Disguises itself as legitimate software",
+      "explanation": "Trojans trick users into installing them.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Ransomware",
+      "question": "Ransomware typically:",
+      "options": [
+        "Encrypts files and demands payment",
+        "Deletes hardware",
+        "Improves performance",
+        "Updates software"
+      ],
+      "answer": "Encrypts files and demands payment",
+      "explanation": "Ransomware locks access to data until a ransom is paid.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Phishing",
+      "question": "Phishing attacks attempt to:",
+      "options": [
+        "Steal sensitive information",
+        "Increase storage space",
+        "Improve security",
+        "Backup files"
+      ],
+      "answer": "Steal sensitive information",
+      "explanation": "Phishing often uses fake emails or websites.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Passwords",
+      "question": "A strong password should:",
+      "options": [
+        "Be long and complex",
+        "Contain only numbers",
+        "Be easy to guess",
+        "Use personal information"
+      ],
+      "answer": "Be long and complex",
+      "explanation": "Strong passwords reduce the risk of compromise.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Multi-Factor Authentication",
+      "question": "MFA stands for:",
+      "options": [
+        "Multi-Factor Authentication",
+        "Multiple File Access",
+        "Managed Firewall Access",
+        "Mainframe Authentication"
+      ],
+      "answer": "Multi-Factor Authentication",
+      "explanation": "MFA requires multiple verification methods.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "Authentication",
+      "question": "Authentication verifies:",
+      "options": [
+        "A user's identity",
+        "Network speed",
+        "Database size",
+        "Storage capacity"
+      ],
+      "answer": "A user's identity",
+      "explanation": "Authentication confirms who a user is.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "Authorization",
+      "question": "Authorization determines:",
+      "options": [
+        "What a user can access",
+        "Who a user is",
+        "How fast a network is",
+        "How much storage exists"
+      ],
+      "answer": "What a user can access",
+      "explanation": "Authorization controls permissions after authentication.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "Firewalls",
+      "question": "A firewall is used to:",
+      "options": [
+        "Filter network traffic",
+        "Create backups",
+        "Write code",
+        "Manage databases"
+      ],
+      "answer": "Filter network traffic",
+      "explanation": "Firewalls help block unauthorized access.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "Antivirus",
+      "question": "Antivirus software helps:",
+      "options": [
+        "Detect and remove malware",
+        "Increase internet speed",
+        "Build networks",
+        "Manage hardware"
+      ],
+      "answer": "Detect and remove malware",
+      "explanation": "Antivirus software protects systems from malicious programs.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Encryption",
+      "question": "Encryption converts data into:",
+      "options": [
+        "Unreadable ciphertext",
+        "Source code",
+        "Plain text",
+        "Database records"
+      ],
+      "answer": "Unreadable ciphertext",
+      "explanation": "Encryption protects data confidentiality.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Decryption",
+      "question": "Decryption is the process of:",
+      "options": [
+        "Converting ciphertext back to readable data",
+        "Deleting data",
+        "Compressing files",
+        "Backing up systems"
+      ],
+      "answer": "Converting ciphertext back to readable data",
+      "explanation": "Decryption restores encrypted information.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Network Security",
+      "question": "Network security focuses on:",
+      "options": [
+        "Protecting network infrastructure",
+        "Building websites",
+        "Designing logos",
+        "Creating presentations"
+      ],
+      "answer": "Protecting network infrastructure",
+      "explanation": "Network security protects communications and devices.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "Security Policies",
+      "question": "Security policies define:",
+      "options": [
+        "Rules and procedures for security",
+        "Programming languages",
+        "Hardware specifications",
+        "Database schemas"
+      ],
+      "answer": "Rules and procedures for security",
+      "explanation": "Policies guide organizational security practices.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "Social Engineering",
+      "question": "Social engineering attacks target:",
+      "options": [
+        "People rather than technology",
+        "Only servers",
+        "Only networks",
+        "Only databases"
+      ],
+      "answer": "People rather than technology",
+      "explanation": "Attackers manipulate individuals to gain access.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "Data Privacy",
+      "question": "Data privacy focuses on:",
+      "options": [
+        "Protecting personal information",
+        "Increasing bandwidth",
+        "Creating backups",
+        "Installing software"
+      ],
+      "answer": "Protecting personal information",
+      "explanation": "Privacy ensures personal data is handled responsibly.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Security Awareness",
+      "question": "Security awareness training helps users:",
+      "options": [
+        "Recognize security threats",
+        "Write software",
+        "Manage databases",
+        "Configure routers"
+      ],
+      "answer": "Recognize security threats",
+      "explanation": "Training reduces the risk of human error.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "Backups",
+      "question": "Backups are important because they:",
+      "options": [
+        "Allow data recovery",
+        "Increase CPU speed",
+        "Reduce memory usage",
+        "Improve graphics"
+      ],
+      "answer": "Allow data recovery",
+      "explanation": "Backups protect against data loss and ransomware.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Incident Response",
+      "question": "Incident response is the process of:",
+      "options": [
+        "Handling security incidents",
+        "Building networks",
+        "Writing documentation",
+        "Creating databases"
+      ],
+      "answer": "Handling security incidents",
+      "explanation": "Incident response helps contain and recover from attacks.",
+      "points": 1
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "Network Attacks",
+      "question": "A Denial-of-Service (DoS) attack aims to:",
+      "options": [
+        "Make a service unavailable",
+        "Encrypt files",
+        "Improve performance",
+        "Create backups"
+      ],
+      "answer": "Make a service unavailable",
+      "explanation": "DoS attacks overwhelm systems with excessive traffic.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "DDoS Attacks",
+      "question": "A DDoS attack differs from a DoS attack because it uses:",
+      "options": [
+        "Multiple compromised systems",
+        "One computer only",
+        "A firewall",
+        "A VPN"
+      ],
+      "answer": "Multiple compromised systems",
+      "explanation": "Distributed attacks originate from many sources.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "VPN",
+      "question": "A VPN primarily provides:",
+      "options": [
+        "Secure encrypted communication",
+        "Database storage",
+        "Antivirus protection",
+        "Load balancing"
+      ],
+      "answer": "Secure encrypted communication",
+      "explanation": "VPNs protect data in transit across networks.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "IDS",
+      "question": "An Intrusion Detection System (IDS) is used to:",
+      "options": [
+        "Detect suspicious activity",
+        "Block all traffic",
+        "Store passwords",
+        "Manage databases"
+      ],
+      "answer": "Detect suspicious activity",
+      "explanation": "IDS monitors and alerts on potential threats.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "IPS",
+      "question": "An Intrusion Prevention System (IPS) can:",
+      "options": [
+        "Detect and block attacks",
+        "Only monitor traffic",
+        "Create backups",
+        "Encrypt databases"
+      ],
+      "answer": "Detect and block attacks",
+      "explanation": "IPS actively prevents malicious activity.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Security Information and Event Management",
+      "question": "SIEM solutions are used for:",
+      "options": [
+        "Security monitoring and analysis",
+        "Database design",
+        "Software development",
+        "Network installation"
+      ],
+      "answer": "Security monitoring and analysis",
+      "explanation": "SIEM platforms collect and analyze security events.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Access Control",
+      "question": "Access control ensures:",
+      "options": [
+        "Only authorized users access resources",
+        "Everyone has full access",
+        "Systems run faster",
+        "Files are compressed"
+      ],
+      "answer": "Only authorized users access resources",
+      "explanation": "Access controls protect sensitive systems and data.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "Role-Based Access Control",
+      "question": "RBAC grants permissions based on:",
+      "options": [
+        "User roles",
+        "User age",
+        "Device type",
+        "Location only"
+      ],
+      "answer": "User roles",
+      "explanation": "RBAC simplifies permission management.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "Least Privilege",
+      "question": "The principle of least privilege means:",
+      "options": [
+        "Granting only necessary permissions",
+        "Giving full administrator access",
+        "Blocking all users",
+        "Disabling authentication"
+      ],
+      "answer": "Granting only necessary permissions",
+      "explanation": "Limiting permissions reduces security risks.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Patch Management",
+      "question": "Patch management involves:",
+      "options": [
+        "Applying security updates",
+        "Creating databases",
+        "Managing cloud billing",
+        "Configuring routers"
+      ],
+      "answer": "Applying security updates",
+      "explanation": "Patches fix vulnerabilities and improve security.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Endpoint Security",
+      "question": "Endpoint security protects:",
+      "options": [
+        "User devices such as laptops and phones",
+        "Only servers",
+        "Only databases",
+        "Only websites"
+      ],
+      "answer": "User devices such as laptops and phones",
+      "explanation": "Endpoints are common targets for attacks.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Web Security",
+      "question": "Web security focuses on protecting:",
+      "options": [
+        "Web applications and websites",
+        "Printers",
+        "Hardware components",
+        "Cloud billing"
+      ],
+      "answer": "Web applications and websites",
+      "explanation": "Web security prevents attacks against online services.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "SQL Injection",
+      "question": "SQL Injection targets:",
+      "options": [
+        "Databases through malicious queries",
+        "Network routers",
+        "Firewalls",
+        "Operating systems"
+      ],
+      "answer": "Databases through malicious queries",
+      "explanation": "SQL Injection exploits poorly validated input.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Cross-Site Scripting",
+      "question": "XSS stands for:",
+      "options": [
+        "Cross-Site Scripting",
+        "Cross-System Security",
+        "Extended Security Service",
+        "XML Security Standard"
+      ],
+      "answer": "Cross-Site Scripting",
+      "explanation": "XSS injects malicious scripts into web pages.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Cross-Site Request Forgery",
+      "question": "CSRF attacks trick users into:",
+      "options": [
+        "Performing unintended actions",
+        "Installing antivirus",
+        "Creating backups",
+        "Encrypting files"
+      ],
+      "answer": "Performing unintended actions",
+      "explanation": "CSRF exploits authenticated user sessions.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "Penetration Testing",
+      "question": "Penetration testing is:",
+      "options": [
+        "Authorized security testing",
+        "Malware deployment",
+        "Database optimization",
+        "Network monitoring"
+      ],
+      "answer": "Authorized security testing",
+      "explanation": "Pen testers simulate attacks to find weaknesses.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "Vulnerability Assessment",
+      "question": "A vulnerability assessment aims to:",
+      "options": [
+        "Identify security weaknesses",
+        "Install hardware",
+        "Manage users",
+        "Write software"
+      ],
+      "answer": "Identify security weaknesses",
+      "explanation": "Assessments help prioritize remediation efforts.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "Risk Management",
+      "question": "Risk management involves:",
+      "options": [
+        "Identifying and reducing risks",
+        "Creating websites",
+        "Designing databases",
+        "Managing payroll"
+      ],
+      "answer": "Identifying and reducing risks",
+      "explanation": "Risk management helps organizations make informed decisions.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Threat Intelligence",
+      "question": "Threat intelligence provides:",
+      "options": [
+        "Information about emerging threats",
+        "Cloud storage",
+        "Network bandwidth",
+        "Software licenses"
+      ],
+      "answer": "Information about emerging threats",
+      "explanation": "Threat intelligence improves security awareness.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "Security Auditing",
+      "question": "A security audit evaluates:",
+      "options": [
+        "Compliance and security controls",
+        "Employee salaries",
+        "Website design",
+        "Marketing campaigns"
+      ],
+      "answer": "Compliance and security controls",
+      "explanation": "Audits verify security effectiveness.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Digital Forensics",
+      "question": "Digital forensics focuses on:",
+      "options": [
+        "Investigating digital evidence",
+        "Building applications",
+        "Managing databases",
+        "Designing networks"
+      ],
+      "answer": "Investigating digital evidence",
+      "explanation": "Forensics helps analyze incidents and attacks.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Security Compliance",
+      "question": "Compliance ensures adherence to:",
+      "options": [
+        "Regulations and standards",
+        "Programming languages",
+        "Hardware specifications",
+        "Cloud providers"
+      ],
+      "answer": "Regulations and standards",
+      "explanation": "Compliance helps meet legal and industry requirements.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Data Loss Prevention",
+      "question": "DLP is used to:",
+      "options": [
+        "Prevent unauthorized data leakage",
+        "Increase storage",
+        "Create backups",
+        "Manage databases"
+      ],
+      "answer": "Prevent unauthorized data leakage",
+      "explanation": "DLP solutions protect sensitive information.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Business Continuity",
+      "question": "Business continuity planning ensures:",
+      "options": [
+        "Critical operations continue during disruptions",
+        "Faster internet access",
+        "More storage capacity",
+        "Automatic software updates"
+      ],
+      "answer": "Critical operations continue during disruptions",
+      "explanation": "Business continuity minimizes operational impact.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Security Operations Center",
+      "question": "A SOC is responsible for:",
+      "options": [
+        "Monitoring and responding to security events",
+        "Developing software",
+        "Managing databases",
+        "Building hardware"
+      ],
+      "answer": "Monitoring and responding to security events",
+      "explanation": "SOC teams provide continuous security monitoring.",
+      "points": 2
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Advanced Cryptography",
+      "question": "Asymmetric encryption uses:",
+      "options": [
+        "Public and private keys",
+        "One shared key",
+        "Passwords only",
+        "Firewalls"
+      ],
+      "answer": "Public and private keys",
+      "explanation": "Asymmetric cryptography uses key pairs for secure communication.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "PKI",
+      "question": "PKI stands for:",
+      "options": [
+          "Public Key Infrastructure",
+          "Private Key Integration",
+          "Protected Key Interface",
+          "Public Kernel Infrastructure"
+      ],
+      "answer": "Public Key Infrastructure",
+      "explanation": "PKI manages digital certificates and encryption keys.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "Digital Certificates",
+      "question": "Digital certificates are used to:",
+      "options": [
+        "Verify identities online",
+        "Increase storage",
+        "Create databases",
+        "Manage networks"
+      ],
+      "answer": "Verify identities online",
+      "explanation": "Certificates establish trust in digital communications.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Zero Trust Security",
+      "question": "Zero Trust follows which principle?",
+      "options": [
+        "Never trust, always verify",
+        "Trust internal users",
+        "Allow all access",
+        "Disable authentication"
+      ],
+      "answer": "Never trust, always verify",
+      "explanation": "Zero Trust requires continuous verification.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "Identity and Access Management",
+      "question": "IAM is primarily concerned with:",
+      "options": [
+        "Managing identities and permissions",
+        "Database optimization",
+        "Network routing",
+        "Software development"
+      ],
+      "answer": "Managing identities and permissions",
+      "explanation": "IAM controls who can access resources.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Cloud Security",
+      "question": "Cloud security focuses on:",
+      "options": [
+        "Protecting cloud environments",
+        "Building hardware",
+        "Creating software only",
+        "Managing payroll"
+      ],
+      "answer": "Protecting cloud environments",
+      "explanation": "Cloud security protects data, workloads, and services.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Security Architecture",
+      "question": "Security architecture defines:",
+      "options": [
+        "How security controls are structured",
+        "Database tables",
+        "Website themes",
+        "Network cabling"
+      ],
+      "answer": "How security controls are structured",
+      "explanation": "Architecture guides the implementation of security measures.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "Threat Modeling",
+      "question": "Threat modeling helps organizations:",
+      "options": [
+        "Identify potential threats and mitigations",
+        "Create backups",
+        "Increase storage",
+        "Improve graphics"
+      ],
+      "answer": "Identify potential threats and mitigations",
+      "explanation": "Threat modeling improves proactive security planning.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "Red Teaming",
+      "question": "A Red Team simulates:",
+      "options": [
+        "Real-world cyber attacks",
+        "Database backups",
+        "Software updates",
+        "Cloud deployments"
+      ],
+      "answer": "Real-world cyber attacks",
+      "explanation": "Red teams test organizational defenses.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "Blue Teaming",
+      "question": "A Blue Team is responsible for:",
+      "options": [
+        "Defending against cyber attacks",
+        "Writing applications",
+        "Managing databases",
+        "Creating websites"
+      ],
+      "answer": "Defending against cyber attacks",
+      "explanation": "Blue teams monitor and protect systems.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "Purple Teaming",
+      "question": "Purple Teaming combines:",
+      "options": [
+        "Red Team and Blue Team collaboration",
+        "Security and finance",
+        "Networking and databases",
+        "Cloud and hardware"
+      ],
+      "answer": "Red Team and Blue Team collaboration",
+      "explanation": "Purple teams improve security through collaboration.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Endpoint Detection and Response",
+      "question": "EDR solutions provide:",
+      "options": [
+        "Endpoint monitoring and threat response",
+        "Database replication",
+        "Network routing",
+        "Storage optimization"
+      ],
+      "answer": "Endpoint monitoring and threat response",
+      "explanation": "EDR tools detect and respond to endpoint threats.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Security Automation",
+      "question": "Security automation helps:",
+      "options": [
+        "Reduce manual security tasks",
+        "Increase vulnerabilities",
+        "Delete backups",
+        "Disable monitoring"
+      ],
+      "answer": "Reduce manual security tasks",
+      "explanation": "Automation improves efficiency and consistency.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "SOAR",
+      "question": "SOAR stands for:",
+      "options": [
+        "Security Orchestration, Automation and Response",
+        "System Operations and Recovery",
+        "Secure Operations Architecture",
+        "Security Optimization and Reporting"
+      ],
+      "answer": "Security Orchestration, Automation and Response",
+      "explanation": "SOAR platforms automate security workflows.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "Advanced Malware Analysis",
+      "question": "Malware analysis helps determine:",
+      "options": [
+        "How malware behaves",
+        "Database performance",
+        "Cloud costs",
+        "Network speed"
+      ],
+      "answer": "How malware behaves",
+      "explanation": "Analysis helps understand threats and create defenses.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Incident Management",
+      "question": "Incident management focuses on:",
+      "options": [
+        "Responding to and recovering from incidents",
+        "Software development",
+        "Network design",
+        "Database creation"
+      ],
+      "answer": "Responding to and recovering from incidents",
+      "explanation": "Incident management minimizes damage from attacks.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Threat Hunting",
+      "question": "Threat hunting is:",
+      "options": [
+        "Proactively searching for threats",
+        "Installing antivirus",
+        "Managing users",
+        "Building servers"
+      ],
+      "answer": "Proactively searching for threats",
+      "explanation": "Threat hunters identify hidden attackers.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Cyber Threat Intelligence",
+      "question": "Threat intelligence supports:",
+      "options": [
+        "Informed security decisions",
+        "Cloud billing",
+        "Database indexing",
+        "Software licensing"
+      ],
+      "answer": "Informed security decisions",
+      "explanation": "Threat intelligence provides actionable security insights.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Application Security",
+      "question": "Application security focuses on:",
+      "options": [
+        "Protecting software applications",
+        "Network cabling",
+        "Hardware assembly",
+        "Office productivity"
+      ],
+      "answer": "Protecting software applications",
+      "explanation": "Application security prevents software vulnerabilities.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "DevSecOps",
+      "question": "DevSecOps integrates:",
+      "options": [
+        "Security into DevOps processes",
+        "Databases into applications",
+        "Networks into hardware",
+        "Cloud into storage"
+      ],
+      "answer": "Security into DevOps processes",
+      "explanation": "Security becomes part of the development lifecycle.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Compliance Frameworks",
+      "question": "ISO 27001 is an example of:",
+      "options": [
+        "A security compliance framework",
+        "A programming language",
+        "A cloud platform",
+        "A database"
+      ],
+      "answer": "A security compliance framework",
+      "explanation": "ISO 27001 defines information security management standards.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Security Governance",
+      "question": "Security governance ensures:",
+      "options": [
+        "Alignment of security with business goals",
+        "Faster processors",
+        "More storage",
+        "Website hosting"
+      ],
+      "answer": "Alignment of security with business goals",
+      "explanation": "Governance establishes security policies and oversight.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "Data Classification",
+      "question": "Data classification helps organizations:",
+      "options": [
+        "Protect information based on sensitivity",
+        "Increase bandwidth",
+        "Improve graphics",
+        "Reduce backups"
+      ],
+      "answer": "Protect information based on sensitivity",
+      "explanation": "Classification guides security controls.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "Advanced Risk Management",
+      "question": "Risk assessments evaluate:",
+      "options": [
+        "Threats, vulnerabilities, and impact",
+        "Programming languages",
+        "Hardware models",
+        "Operating systems"
+      ],
+      "answer": "Threats, vulnerabilities, and impact",
+      "explanation": "Risk assessments prioritize security efforts.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Enterprise Security",
+      "question": "Enterprise security focuses on:",
+      "options": [
+        "Protecting organizational assets at scale",
+        "Building websites",
+        "Creating presentations",
+        "Managing office supplies"
+      ],
+      "answer": "Protecting organizational assets at scale",
+      "explanation": "Enterprise security covers people, processes, and technology.",
+      "points": 3
+    }
+  ]
+}
+
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "Zero Trust Architecture",
+      "question": "Zero Trust Architecture assumes:",
+      "options": [
+        "No user or device is trusted by default",
+        "All internal users are trusted",
+        "Networks are always secure",
+        "Authentication is optional"
+      ],
+      "answer": "No user or device is trusted by default",
+      "explanation": "Every access request must be continuously verified.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "Security Architecture",
+      "question": "Security architecture provides:",
+      "options": [
+        "A framework for implementing security controls",
+        "Database schemas",
+        "Programming standards",
+        "Website templates"
+      ],
+      "answer": "A framework for implementing security controls",
+      "explanation": "It defines how security technologies work together.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "Enterprise Cybersecurity",
+      "question": "Enterprise cybersecurity protects:",
+      "options": [
+        "Large-scale organizational assets",
+        "Only websites",
+        "Only databases",
+        "Only mobile devices"
+      ],
+      "answer": "Large-scale organizational assets",
+      "explanation": "Enterprise security covers infrastructure, applications, and users.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "Cybersecurity Governance",
+      "question": "Cybersecurity governance ensures:",
+      "options": [
+        "Security aligns with business objectives",
+        "More storage capacity",
+        "Faster internet speed",
+        "Database optimization"
+      ],
+      "answer": "Security aligns with business objectives",
+      "explanation": "Governance provides oversight and accountability.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "Security Frameworks",
+      "question": "The NIST Cybersecurity Framework helps organizations:",
+      "options": [
+        "Manage cybersecurity risks",
+        "Design websites",
+        "Create databases",
+        "Manage payroll"
+      ],
+      "answer": "Manage cybersecurity risks",
+      "explanation": "NIST provides a structured security framework.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "Cyber Risk Management",
+      "question": "Cyber risk management focuses on:",
+      "options": [
+        "Identifying and reducing security risks",
+        "Building servers",
+        "Creating applications",
+        "Improving graphics"
+      ],
+      "answer": "Identifying and reducing security risks",
+      "explanation": "Organizations prioritize risks based on likelihood and impact.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "Advanced DevSecOps",
+      "question": "Advanced DevSecOps integrates security into:",
+      "options": [
+        "Every stage of software delivery",
+        "Only production environments",
+        "Only testing phases",
+        "Only deployment stages"
+      ],
+      "answer": "Every stage of software delivery",
+      "explanation": "Security is embedded throughout the SDLC.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "Cloud Security Architecture",
+      "question": "Cloud security architecture focuses on:",
+      "options": [
+        "Securing cloud infrastructure and workloads",
+        "Building local networks",
+        "Database indexing",
+        "Office productivity"
+      ],
+      "answer": "Securing cloud infrastructure and workloads",
+      "explanation": "Cloud security addresses identity, data, and infrastructure protection.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "Cyber Resilience",
+      "question": "Cyber resilience is the ability to:",
+      "options": [
+        "Withstand and recover from attacks",
+        "Prevent all attacks",
+        "Increase storage",
+        "Eliminate vulnerabilities"
+      ],
+      "answer": "Withstand and recover from attacks",
+      "explanation": "Resilience ensures continued operations during incidents.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "Supply Chain Security",
+      "question": "Supply chain security focuses on:",
+      "options": [
+        "Risks from third-party vendors and software",
+        "Cloud storage management",
+        "Database performance",
+        "Website design"
+      ],
+      "answer": "Risks from third-party vendors and software",
+      "explanation": "Supply chain attacks target trusted dependencies.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "Threat Intelligence Platforms",
+      "question": "Threat intelligence platforms help organizations:",
+      "options": [
+        "Collect and analyze threat data",
+        "Build applications",
+        "Manage servers",
+        "Design networks"
+      ],
+      "answer": "Collect and analyze threat data",
+      "explanation": "Threat intelligence improves proactive defense.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "Security Operations Leadership",
+      "question": "Security operations leaders are responsible for:",
+      "options": [
+        "Managing security monitoring and response",
+        "Developing websites",
+        "Database administration",
+        "Graphic design"
+      ],
+      "answer": "Managing security monitoring and response",
+      "explanation": "Leadership ensures effective security operations.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "Advanced Threat Detection",
+      "question": "Advanced threat detection uses:",
+      "options": [
+        "Analytics and behavioral monitoring",
+        "Manual logs only",
+        "Printed reports",
+        "Hardware upgrades"
+      ],
+      "answer": "Analytics and behavioral monitoring",
+      "explanation": "Modern detection systems identify sophisticated threats.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "AI in Cybersecurity",
+      "question": "AI can improve cybersecurity by:",
+      "options": [
+        "Automating threat detection and response",
+        "Removing firewalls",
+        "Disabling monitoring",
+        "Eliminating backups"
+      ],
+      "answer": "Automating threat detection and response",
+      "explanation": "AI helps identify threats faster and more accurately.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "Cybersecurity Innovation",
+      "question": "Cybersecurity innovation focuses on:",
+      "options": [
+        "Developing new security capabilities",
+        "Increasing vulnerabilities",
+        "Removing encryption",
+        "Reducing monitoring"
+      ],
+      "answer": "Developing new security capabilities",
+      "explanation": "Innovation helps address evolving threats.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "Enterprise Security Strategy",
+      "question": "A security strategy should align with:",
+      "options": [
+        "Business goals and risk management",
+        "Office layouts",
+        "Printer settings",
+        "Database backups"
+      ],
+      "answer": "Business goals and risk management",
+      "explanation": "Security should support organizational objectives.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "Cybersecurity Compliance",
+      "question": "Compliance programs help organizations:",
+      "options": [
+        "Meet legal and regulatory requirements",
+        "Improve graphics",
+        "Increase storage",
+        "Build networks"
+      ],
+      "answer": "Meet legal and regulatory requirements",
+      "explanation": "Compliance reduces legal and operational risks.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Future of Cybersecurity",
+      "question": "The future of cybersecurity is expected to include:",
+      "options": [
+        "Greater use of AI and automation",
+        "Less security monitoring",
+        "Fewer cyber threats",
+        "No cloud security"
+      ],
+      "answer": "Greater use of AI and automation",
+      "explanation": "AI will play a growing role in defense and response.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Cybersecurity Economics",
+      "question": "Cybersecurity economics evaluates:",
+      "options": [
+        "The costs and benefits of security investments",
+        "Programming languages",
+        "Database schemas",
+        "Network protocols"
+      ],
+      "answer": "The costs and benefits of security investments",
+      "explanation": "Organizations balance security spending with risk reduction.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "National Cybersecurity",
+      "question": "National cybersecurity focuses on protecting:",
+      "options": [
+        "Critical infrastructure and national interests",
+        "Only websites",
+        "Only mobile devices",
+        "Only databases"
+      ],
+      "answer": "Critical infrastructure and national interests",
+      "explanation": "Governments protect essential services and systems.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "Strategic Security Management",
+      "question": "Strategic security management focuses on:",
+      "options": [
+        "Long-term security planning",
+        "Printer maintenance",
+        "Website design",
+        "Database creation"
+      ],
+      "answer": "Long-term security planning",
+      "explanation": "Strategic planning supports sustainable security programs.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "Cybersecurity Excellence",
+      "question": "Cybersecurity excellence requires:",
+      "options": [
+        "Strong governance, technology, and people",
+        "Only technology",
+        "Only policies",
+        "Only training"
+      ],
+      "answer": "Strong governance, technology, and people",
+      "explanation": "A balanced approach creates effective security programs.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "Security Operating Model",
+      "question": "A security operating model defines:",
+      "options": [
+        "How security functions are managed",
+        "Database schemas",
+        "Programming syntax",
+        "Website templates"
+      ],
+      "answer": "How security functions are managed",
+      "explanation": "Operating models establish responsibilities and processes.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "Enterprise Resilience",
+      "question": "Enterprise resilience ensures:",
+      "options": [
+        "Business continuity despite disruptions",
+        "Unlimited storage",
+        "Faster processors",
+        "Reduced networking"
+      ],
+      "answer": "Business continuity despite disruptions",
+      "explanation": "Resilience helps organizations recover quickly from incidents.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Strategic Cybersecurity Management",
+      "question": "Strategic cybersecurity management aims to:",
+      "options": [
+        "Protect business value while managing risk",
+        "Eliminate all cyber threats",
+        "Remove security controls",
+        "Reduce monitoring"
+      ],
+      "answer": "Protect business value while managing risk",
+      "explanation": "Organizations balance security, risk, and business objectives.",
+      "points": 4
+    }
+  ]
+}
+

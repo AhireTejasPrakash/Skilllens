@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analysis Results | SkillLens Enterprise</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<script src="{{ url_for('static', filename='radar_market.js') }}" defer></script>
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+.primary-bg { background-color: #0f172a; }
+.primary-text { color: #0f172a; }
+.accent { color: #f97316; }
+.accent-bg { background-color: #f97316; }
+
+.result-card {
+    transition: all 0.25s ease;
+}
+.result-card:hover {
+    transform: translateY(-4px);
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <div class="bg-[#0f172a] text-white p-2 rounded-lg">
+                <i data-lucide="briefcase"></i>
+            </div>
+            <span class="text-xl font-semibold primary-text">
+                SkillLens <span class="accent">Enterprise</span>
+            </span>
+        </div>
+
+        <div class="flex items-center gap-4">
+
+            <button id="download-report-btn"
+                    class="flex items-center gap-2 accent-bg text-white px-4 py-2 rounded-lg font-medium shadow hover:opacity-90 transition">
+                <i data-lucide="download" class="w-4 h-4"></i>
+                Download Report
+            </button>
+
+            <a href="/market"
+               class="text-sm font-medium hover:text-[#f97316] transition">
+               New Analysis
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<section class="primary-bg text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold">
+            Market Intelligence Results
+        </h1>
+        <p class="mt-4 text-gray-300">
+            Role alignment, salary insights, skill gap analysis, and structured roadmap.
+        </p>
+    </div>
+</section>
+
+<!-- ================= MAIN CONTENT ================= -->
+<section class="py-16">
+    <div class="max-w-7xl mx-auto px-6 space-y-12">
+
+        <!-- RESULT CARDS -->
+        <div>
+            <h2 class="text-2xl font-semibold mb-6 primary-text">
+                Top Career Matches
+            </h2>
+
+            <div id="career-cards"
+                 class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            </div>
+        </div>
+
+        
+
+        <!-- RADAR + SKILL GAP -->
+        <div class="grid lg:grid-cols-2 gap-10">
+
+            <div class="bg-white p-8 rounded-xl shadow border border-gray-200">
+                <h3 class="text-xl font-semibold mb-6 primary-text">
+                    Skill Alignment Radar
+                </h3>
+    
+                <div style="height:500px;">
+            <canvas id="resumeRadar"></canvas>
+                    </div>
+
+            </div>
+                    
+
+            <div class="bg-white p-8 rounded-xl shadow border border-gray-200">
+                <h3 class="text-xl font-semibold mb-6 primary-text">
+                    Skill Gap Analysis
+                </h3>
+
+                <h4 class="text-green-600 font-medium mb-2">
+                    Acquired Skills
+                </h4>
+                <div id="acquired-skills-container"
+                     class="flex flex-wrap gap-2 mb-6">
+                </div>
+
+                <h4 class="text-red-600 font-medium mb-2">
+                    Missing Skills
+                </h4>
+                <div id="missing-skills-container"
+                     class="flex flex-wrap gap-2">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ROADMAP -->
+        <div class="bg-white p-8 rounded-xl shadow border border-gray-200">
+            <h3 class="text-xl font-semibold mb-6 primary-text">
+                Structured Learning Roadmap
+            </h3>
+            <div id="roadmap-container" class="space-y-4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FLOATING CHATBOT ================= -->
+
+<div id="floating-chat"
+     class="fixed bottom-6 right-6 w-80 max-w-[90%] bg-white border border-gray-200 rounded-xl shadow-2xl flex flex-col">
+
+    <div class="bg-[#0f172a] text-white px-4 py-3 rounded-t-xl flex justify-between items-center">
+        <span class="text-sm font-semibold">SkillLens Assistant</span>
+        <button onclick="toggleChat()" class="text-xs">–</button>
+    </div>
+
+    <div id="chat-body"
+         class="p-4 h-64 overflow-y-auto text-sm bg-gray-50">
+    </div>
+
+    <div class="flex border-t">
+        <input type="text"
+               id="floating-chat-input"
+               placeholder="Ask about salary, roadmap..."
+               class="flex-1 p-3 text-sm outline-none">
+        <button id="floating-send-btn"
+                class="bg-[#f97316] text-white px-4 text-sm">
+            Send
+        </button>
+    </div>
+
+</div>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>

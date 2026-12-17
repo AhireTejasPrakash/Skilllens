@@ -1,0 +1,1018 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "MS Word",
+      "question": "Which application is primarily used for creating text documents?",
+      "options": ["MS Word", "Excel", "PowerPoint", "Outlook"],
+      "answer": "MS Word",
+      "explanation": "MS Word is used for creating and editing documents.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Excel Basics",
+      "question": "What is the intersection of a row and column called in Excel?",
+      "options": ["Cell", "Sheet", "Range", "Table"],
+      "answer": "Cell",
+      "explanation": "A cell is where a row and column meet.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "PowerPoint",
+      "question": "PowerPoint is primarily used for:",
+      "options": ["Presentations", "Databases", "Programming", "Email"],
+      "answer": "Presentations",
+      "explanation": "PowerPoint is used to create presentations and slideshows.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "Outlook",
+      "question": "Microsoft Outlook is mainly used for:",
+      "options": ["Email Management", "Photo Editing", "Database Design", "Coding"],
+      "answer": "Email Management",
+      "explanation": "Outlook helps manage emails, calendars, and contacts.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "Google Docs",
+      "question": "Google Docs is a:",
+      "options": ["Cloud-based document editor", "Database", "Browser", "Spreadsheet"],
+      "answer": "Cloud-based document editor",
+      "explanation": "Google Docs allows online document creation and collaboration.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "Google Sheets",
+      "question": "Google Sheets is used for:",
+      "options": ["Spreadsheets", "Presentations", "Emails", "Programming"],
+      "answer": "Spreadsheets",
+      "explanation": "Google Sheets is Google's spreadsheet application.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "File Management",
+      "question": "Which action moves a file to another location while removing it from the original?",
+      "options": ["Cut and Paste", "Copy and Paste", "Duplicate", "Rename"],
+      "answer": "Cut and Paste",
+      "explanation": "Cut and Paste transfers a file to a new location.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "Windows",
+      "question": "Which company develops Windows?",
+      "options": ["Microsoft", "Google", "Apple", "IBM"],
+      "answer": "Microsoft",
+      "explanation": "Windows is developed by Microsoft.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "macOS",
+      "question": "macOS is developed by:",
+      "options": ["Apple", "Microsoft", "Google", "Linux Foundation"],
+      "answer": "Apple",
+      "explanation": "macOS is Apple's desktop operating system.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Keyboard Shortcuts",
+      "question": "Which shortcut is commonly used to copy selected content?",
+      "options": ["Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
+      "answer": "Ctrl + C",
+      "explanation": "Ctrl + C copies selected text or files.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Browser Usage",
+      "question": "Which of the following is a web browser?",
+      "options": ["Chrome", "Excel", "Word", "PowerPoint"],
+      "answer": "Chrome",
+      "explanation": "Google Chrome is a popular web browser.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "PDF Tools",
+      "question": "PDF stands for:",
+      "options": ["Portable Document Format", "Public Data File", "Print Document File", "Program Data Format"],
+      "answer": "Portable Document Format",
+      "explanation": "PDF is a widely used document format.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "Printing",
+      "question": "Which device produces a hard copy of a document?",
+      "options": ["Printer", "Monitor", "Scanner", "Projector"],
+      "answer": "Printer",
+      "explanation": "Printers produce physical copies of documents.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "Email Basics",
+      "question": "Which field contains the recipient's email address?",
+      "options": ["To", "Subject", "CC", "Body"],
+      "answer": "To",
+      "explanation": "The To field specifies the main recipient.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "Collaboration Tools",
+      "question": "Collaboration tools help teams:",
+      "options": ["Work together", "Format disks", "Write drivers", "Build hardware"],
+      "answer": "Work together",
+      "explanation": "These tools improve communication and teamwork.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "Teams",
+      "question": "Microsoft Teams is mainly used for:",
+      "options": ["Communication and Meetings", "Database Design", "Programming", "Photo Editing"],
+      "answer": "Communication and Meetings",
+      "explanation": "Teams supports chat, calls, and collaboration.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Zoom",
+      "question": "Zoom is primarily a:",
+      "options": ["Video Conferencing Tool", "Spreadsheet", "Database", "Browser"],
+      "answer": "Video Conferencing Tool",
+      "explanation": "Zoom enables virtual meetings and webinars.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Slack",
+      "question": "Slack is commonly used for:",
+      "options": ["Team Messaging", "Accounting", "Database Hosting", "Graphic Design"],
+      "answer": "Team Messaging",
+      "explanation": "Slack is a workplace communication platform.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "OneDrive",
+      "question": "OneDrive is a:",
+      "options": ["Cloud Storage Service", "Programming Language", "Database", "Operating System"],
+      "answer": "Cloud Storage Service",
+      "explanation": "OneDrive stores files online.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "Google Drive",
+      "question": "Google Drive is used for:",
+      "options": ["Cloud File Storage", "Video Editing", "Programming", "Networking"],
+      "answer": "Cloud File Storage",
+      "explanation": "Google Drive stores and shares files online.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "Data Entry",
+      "question": "Data entry involves:",
+      "options": ["Inputting information", "Programming software", "Creating databases", "Installing hardware"],
+      "answer": "Inputting information",
+      "explanation": "Data entry records information into systems.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "Spreadsheet Formatting",
+      "question": "Formatting is used to:",
+      "options": ["Improve appearance and readability", "Delete data", "Create databases", "Compile programs"],
+      "answer": "Improve appearance and readability",
+      "explanation": "Formatting makes spreadsheets easier to understand.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Presentation Design",
+      "question": "Good presentation design should be:",
+      "options": ["Clear and Simple", "Overcrowded", "Text-only", "Unstructured"],
+      "answer": "Clear and Simple",
+      "explanation": "Simple designs improve audience understanding.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "Basic Troubleshooting",
+      "question": "What is often the first troubleshooting step?",
+      "options": ["Identify the problem", "Replace hardware", "Reinstall OS", "Delete files"],
+      "answer": "Identify the problem",
+      "explanation": "Understanding the issue is the first troubleshooting step.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Office Productivity",
+      "question": "Office productivity tools help users:",
+      "options": ["Work efficiently", "Build CPUs", "Manage Networks", "Write Operating Systems"],
+      "answer": "Work efficiently",
+      "explanation": "Productivity tools improve workflow and efficiency.",
+      "points": 1
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "Advanced Excel",
+      "question": "Which Excel feature is commonly used to summarize large datasets?",
+      "options": ["Pivot Table", "Header", "Worksheet Tab", "Comment"],
+      "answer": "Pivot Table",
+      "explanation": "Pivot Tables help summarize and analyze large amounts of data.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "Pivot Tables",
+      "question": "Pivot Tables are primarily used for:",
+      "options": ["Data Analysis", "Programming", "Email Management", "Graphic Design"],
+      "answer": "Data Analysis",
+      "explanation": "Pivot Tables allow quick data summarization and reporting.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "VLOOKUP",
+      "question": "VLOOKUP is used to:",
+      "options": ["Search and retrieve data", "Format cells", "Create charts", "Delete rows"],
+      "answer": "Search and retrieve data",
+      "explanation": "VLOOKUP searches for a value and returns matching information.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "XLOOKUP",
+      "question": "XLOOKUP improves upon:",
+      "options": ["VLOOKUP", "SUM", "COUNT", "AVERAGE"],
+      "answer": "VLOOKUP",
+      "explanation": "XLOOKUP is a more flexible replacement for VLOOKUP.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Power Query",
+      "question": "Power Query is mainly used for:",
+      "options": ["Data Transformation", "Presentation Design", "Email Scheduling", "Programming"],
+      "answer": "Data Transformation",
+      "explanation": "Power Query imports, cleans, and transforms data.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Outlook Automation",
+      "question": "Outlook automation can help users:",
+      "options": ["Manage emails efficiently", "Design logos", "Build databases", "Write code"],
+      "answer": "Manage emails efficiently",
+      "explanation": "Rules and automation reduce repetitive email tasks.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Teams Administration",
+      "question": "Teams administrators manage:",
+      "options": ["Users and Permissions", "Database Servers", "Websites", "Operating Systems"],
+      "answer": "Users and Permissions",
+      "explanation": "Admins configure users, policies, and collaboration settings.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "SharePoint",
+      "question": "SharePoint is commonly used for:",
+      "options": ["Document Management", "Programming", "Video Editing", "Gaming"],
+      "answer": "Document Management",
+      "explanation": "SharePoint helps teams store and collaborate on documents.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "Collaboration Workflows",
+      "question": "Workflows are designed to:",
+      "options": ["Automate business processes", "Create hardware", "Manage networks", "Compile software"],
+      "answer": "Automate business processes",
+      "explanation": "Workflows streamline repetitive tasks and approvals.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Google Workspace",
+      "question": "Google Workspace includes:",
+      "options": ["Docs, Sheets, and Drive", "Photoshop and Illustrator", "Windows and Office", "Linux and Docker"],
+      "answer": "Docs, Sheets, and Drive",
+      "explanation": "Google Workspace provides cloud productivity tools.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Reporting",
+      "question": "Business reports are created to:",
+      "options": ["Present information and insights", "Develop software", "Create databases", "Manage networks"],
+      "answer": "Present information and insights",
+      "explanation": "Reports help stakeholders understand performance.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Data Validation",
+      "question": "Data validation helps ensure:",
+      "options": ["Accurate input", "Faster internet", "Better graphics", "More storage"],
+      "answer": "Accurate input",
+      "explanation": "Validation restricts incorrect data entry.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "Dashboards",
+      "question": "Dashboards are primarily used for:",
+      "options": ["Visualizing key metrics", "Programming", "Printing", "Networking"],
+      "answer": "Visualizing key metrics",
+      "explanation": "Dashboards provide a quick overview of important data.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Power BI Basics",
+      "question": "Power BI is a tool for:",
+      "options": ["Business Intelligence", "Video Editing", "Programming", "Gaming"],
+      "answer": "Business Intelligence",
+      "explanation": "Power BI helps create reports and dashboards.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Tableau Basics",
+      "question": "Tableau is primarily used for:",
+      "options": ["Data Visualization", "Email Management", "Database Administration", "Operating Systems"],
+      "answer": "Data Visualization",
+      "explanation": "Tableau helps create interactive visualizations.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "CRM Systems",
+      "question": "CRM stands for:",
+      "options": ["Customer Relationship Management", "Central Resource Management", "Customer Resource Module", "Client Reporting Mechanism"],
+      "answer": "Customer Relationship Management",
+      "explanation": "CRM systems help manage customer interactions.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "ERP Systems",
+      "question": "ERP stands for:",
+      "options": ["Enterprise Resource Planning", "Enterprise Reporting Platform", "Electronic Resource Process", "Enterprise Recovery Planning"],
+      "answer": "Enterprise Resource Planning",
+      "explanation": "ERP integrates business processes across departments.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "Project Tools",
+      "question": "Project management tools help teams:",
+      "options": ["Track tasks and progress", "Create hardware", "Compile software", "Manage databases"],
+      "answer": "Track tasks and progress",
+      "explanation": "Project tools organize work and deadlines.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Jira",
+      "question": "Jira is commonly used for:",
+      "options": ["Project Tracking", "Graphic Design", "Database Hosting", "Email Marketing"],
+      "answer": "Project Tracking",
+      "explanation": "Jira helps teams manage tasks and agile projects.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "Trello",
+      "question": "Trello organizes work using:",
+      "options": ["Boards and Cards", "Tables and Queries", "Servers and Clients", "Files and Folders"],
+      "answer": "Boards and Cards",
+      "explanation": "Trello visualizes work using boards, lists, and cards.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Notion",
+      "question": "Notion combines:",
+      "options": ["Notes, Docs, and Project Management", "Programming and Databases", "Operating Systems and Browsers", "Networks and Security"],
+      "answer": "Notes, Docs, and Project Management",
+      "explanation": "Notion is an all-in-one workspace platform.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Automation Tools",
+      "question": "Automation tools reduce:",
+      "options": ["Manual effort", "Storage space", "Internet speed", "Monitor size"],
+      "answer": "Manual effort",
+      "explanation": "Automation increases efficiency by handling repetitive tasks.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Macros",
+      "question": "Macros are used to:",
+      "options": ["Automate repetitive tasks", "Create databases", "Manage hardware", "Design websites"],
+      "answer": "Automate repetitive tasks",
+      "explanation": "Macros execute a sequence of predefined actions.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Forms",
+      "question": "Digital forms are mainly used for:",
+      "options": ["Collecting information", "Programming", "Video Editing", "Network Monitoring"],
+      "answer": "Collecting information",
+      "explanation": "Forms gather structured data from users.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Analytics",
+      "question": "Analytics helps organizations:",
+      "options": ["Make informed decisions", "Build hardware", "Create operating systems", "Manage printers"],
+      "answer": "Make informed decisions",
+      "explanation": "Analytics transforms data into actionable insights.",
+      "points": 2
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Excel VBA",
+      "question": "VBA in Excel stands for:",
+      "options": ["Visual Basic for Applications", "Virtual Business Automation", "Visual Business Application", "Variable Based Automation"],
+      "answer": "Visual Basic for Applications",
+      "explanation": "VBA is Microsoft's scripting language used to automate Excel tasks.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "Power BI Advanced",
+      "question": "DAX in Power BI is used for:",
+      "options": ["Data Analysis Expressions", "Database Access Extension", "Digital Analytics Exchange", "Data Automation XML"],
+      "answer": "Data Analysis Expressions",
+      "explanation": "DAX is the formula language used in Power BI.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "Tableau Advanced",
+      "question": "Which feature allows interactive filtering across dashboards in Tableau?",
+      "options": ["Dashboard Actions", "Macros", "Workflows", "Templates"],
+      "answer": "Dashboard Actions",
+      "explanation": "Dashboard Actions create interactive user experiences.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Data Modeling",
+      "question": "Data modeling is the process of:",
+      "options": ["Structuring data relationships", "Creating presentations", "Writing code", "Managing emails"],
+      "answer": "Structuring data relationships",
+      "explanation": "Data models define how data is stored and connected.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "Workflow Automation",
+      "question": "Workflow automation helps organizations:",
+      "options": ["Reduce repetitive tasks", "Increase manual work", "Manage hardware", "Design websites"],
+      "answer": "Reduce repetitive tasks",
+      "explanation": "Automation improves efficiency and consistency.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Zapier",
+      "question": "Zapier is primarily used for:",
+      "options": ["Connecting applications", "Database hosting", "Video editing", "Operating systems"],
+      "answer": "Connecting applications",
+      "explanation": "Zapier automates workflows between apps.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Make.com",
+      "question": "Make.com is a platform for:",
+      "options": ["Workflow Automation", "Spreadsheet Editing", "Programming Languages", "Cloud Storage"],
+      "answer": "Workflow Automation",
+      "explanation": "Make.com helps automate business processes.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "SharePoint Admin",
+      "question": "A SharePoint administrator manages:",
+      "options": ["Sites and Permissions", "Network Routers", "Database Engines", "Operating Systems"],
+      "answer": "Sites and Permissions",
+      "explanation": "SharePoint admins control access and collaboration settings.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "CRM Analytics",
+      "question": "CRM analytics helps organizations understand:",
+      "options": ["Customer Behavior", "CPU Usage", "Network Traffic", "Source Code"],
+      "answer": "Customer Behavior",
+      "explanation": "CRM analytics improves customer engagement and sales.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "ERP Analytics",
+      "question": "ERP analytics provides insights into:",
+      "options": ["Business Operations", "Web Browsers", "Programming Languages", "Graphic Design"],
+      "answer": "Business Operations",
+      "explanation": "ERP analytics supports strategic decision-making.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "SaaS Administration",
+      "question": "SaaS stands for:",
+      "options": ["Software as a Service", "System as a Service", "Software and Security", "Service and Storage"],
+      "answer": "Software as a Service",
+      "explanation": "SaaS applications are delivered over the internet.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Reporting Systems",
+      "question": "Reporting systems are designed to:",
+      "options": ["Generate business insights", "Compile software", "Host websites", "Create databases"],
+      "answer": "Generate business insights",
+      "explanation": "Reporting systems provide decision-support information.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "SQL Reporting",
+      "question": "SQL reporting commonly uses:",
+      "options": ["Queries", "Macros", "Slides", "Templates"],
+      "answer": "Queries",
+      "explanation": "Queries retrieve data for reports.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "Process Optimization",
+      "question": "Process optimization aims to:",
+      "options": ["Improve efficiency", "Increase manual work", "Reduce automation", "Delete data"],
+      "answer": "Improve efficiency",
+      "explanation": "Optimization improves productivity and performance.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "Governance",
+      "question": "Governance ensures:",
+      "options": ["Policies and Compliance", "Faster CPUs", "Better Monitors", "Larger Databases"],
+      "answer": "Policies and Compliance",
+      "explanation": "Governance establishes standards and controls.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Security Settings",
+      "question": "Security settings help protect:",
+      "options": ["Systems and Data", "Fonts", "Spreadsheets Only", "Printers"],
+      "answer": "Systems and Data",
+      "explanation": "Security settings reduce risks and vulnerabilities.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Collaboration Architecture",
+      "question": "Collaboration architecture focuses on:",
+      "options": ["Team Communication Frameworks", "Database Engines", "Network Cables", "Operating Systems"],
+      "answer": "Team Communication Frameworks",
+      "explanation": "It supports effective collaboration across teams.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Knowledge Management",
+      "question": "Knowledge management helps organizations:",
+      "options": ["Capture and Share Knowledge", "Create Hardware", "Write Drivers", "Host Websites"],
+      "answer": "Capture and Share Knowledge",
+      "explanation": "Knowledge management preserves organizational expertise.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Enterprise Productivity",
+      "question": "Enterprise productivity focuses on:",
+      "options": ["Improving Workforce Efficiency", "Gaming", "Hardware Design", "Video Editing"],
+      "answer": "Improving Workforce Efficiency",
+      "explanation": "Productivity tools help employees work effectively.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Integration Tools",
+      "question": "Integration tools connect:",
+      "options": ["Different Systems", "Only Databases", "Only Browsers", "Only Emails"],
+      "answer": "Different Systems",
+      "explanation": "Integration enables data flow between applications.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Automation Scripts",
+      "question": "Automation scripts are used to:",
+      "options": ["Perform repetitive tasks", "Design graphics", "Create presentations", "Manage hardware"],
+      "answer": "Perform repetitive tasks",
+      "explanation": "Scripts automate routine operations.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Data Governance",
+      "question": "Data governance ensures:",
+      "options": ["Data Quality and Compliance", "Video Quality", "Printer Settings", "Network Speed"],
+      "answer": "Data Quality and Compliance",
+      "explanation": "Governance improves trust and consistency in data.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "Audit Reporting",
+      "question": "Audit reports are created to:",
+      "options": ["Verify Compliance", "Develop Software", "Build Networks", "Manage Hardware"],
+      "answer": "Verify Compliance",
+      "explanation": "Audits ensure adherence to policies and standards.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "KPI Dashboards",
+      "question": "KPI dashboards display:",
+      "options": ["Performance Metrics", "Programming Code", "Operating Systems", "File Structures"],
+      "answer": "Performance Metrics",
+      "explanation": "KPIs track organizational objectives.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Business Systems",
+      "question": "Business systems support:",
+      "options": ["Organizational Processes", "Gaming", "Web Browsing", "Graphic Design"],
+      "answer": "Organizational Processes",
+      "explanation": "Business systems help run and manage operations.",
+      "points": 3
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "Enterprise Systems",
+      "question": "Enterprise systems are designed to:",
+      "options": ["Support organization-wide operations", "Edit photos", "Browse websites", "Create games"],
+      "answer": "Support organization-wide operations",
+      "explanation": "Enterprise systems integrate and support business processes across departments.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "Digital Workplace",
+      "question": "A digital workplace enables:",
+      "options": ["Collaboration using digital tools", "Hardware manufacturing", "Network installation", "Database creation"],
+      "answer": "Collaboration using digital tools",
+      "explanation": "Digital workplaces improve productivity through technology.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "Process Engineering",
+      "question": "Process engineering focuses on:",
+      "options": ["Improving business workflows", "Building websites", "Managing printers", "Creating graphics"],
+      "answer": "Improving business workflows",
+      "explanation": "It aims to optimize processes and efficiency.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "RPA",
+      "question": "RPA stands for:",
+      "options": ["Robotic Process Automation", "Remote Process Access", "Resource Planning Automation", "Reporting Process Analysis"],
+      "answer": "Robotic Process Automation",
+      "explanation": "RPA automates repetitive business tasks.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "UiPath",
+      "question": "UiPath is a popular platform for:",
+      "options": ["RPA Development", "Database Design", "Video Editing", "Web Hosting"],
+      "answer": "RPA Development",
+      "explanation": "UiPath is widely used to build automation workflows.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "Automation Architecture",
+      "question": "Automation architecture defines:",
+      "options": ["How automation systems are structured", "Website layouts", "Database schemas only", "Programming syntax"],
+      "answer": "How automation systems are structured",
+      "explanation": "Architecture provides a framework for scalable automation.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "Business Transformation",
+      "question": "Business transformation often involves:",
+      "options": ["Adopting new technologies and processes", "Replacing all employees", "Deleting databases", "Building hardware"],
+      "answer": "Adopting new technologies and processes",
+      "explanation": "Transformation improves competitiveness and efficiency.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "Enterprise Analytics",
+      "question": "Enterprise analytics supports:",
+      "options": ["Strategic decision-making", "Video rendering", "Printer management", "Operating system development"],
+      "answer": "Strategic decision-making",
+      "explanation": "Analytics provides insights across the organization.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "SaaS Strategy",
+      "question": "A SaaS strategy focuses on:",
+      "options": ["Managing cloud software adoption", "Building CPUs", "Creating operating systems", "Managing hardware inventories"],
+      "answer": "Managing cloud software adoption",
+      "explanation": "Organizations use SaaS to improve flexibility and scalability.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "System Integration",
+      "question": "System integration connects:",
+      "options": ["Different applications and platforms", "Only databases", "Only networks", "Only operating systems"],
+      "answer": "Different applications and platforms",
+      "explanation": "Integration allows systems to exchange information.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "IT Governance",
+      "question": "IT governance ensures technology:",
+      "options": ["Supports business objectives", "Runs faster than competitors", "Uses fewer databases", "Avoids automation"],
+      "answer": "Supports business objectives",
+      "explanation": "Governance aligns IT investments with organizational goals.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "Enterprise Reporting",
+      "question": "Enterprise reporting provides:",
+      "options": ["Organization-wide insights", "Source code", "Operating systems", "Graphics templates"],
+      "answer": "Organization-wide insights",
+      "explanation": "Reports support informed decision-making.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "Productivity Optimization",
+      "question": "Productivity optimization aims to:",
+      "options": ["Improve efficiency and output", "Increase manual tasks", "Reduce collaboration", "Eliminate reporting"],
+      "answer": "Improve efficiency and output",
+      "explanation": "Optimization maximizes resource utilization.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "Knowledge Architecture",
+      "question": "Knowledge architecture organizes:",
+      "options": ["Information and knowledge assets", "Computer hardware", "Network cables", "Printers"],
+      "answer": "Information and knowledge assets",
+      "explanation": "It helps users find and use information effectively.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "Digital Operations",
+      "question": "Digital operations involve:",
+      "options": ["Technology-enabled business processes", "Only software development", "Only marketing", "Only finance"],
+      "answer": "Technology-enabled business processes",
+      "explanation": "Digital operations improve efficiency through technology.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "Enterprise Automation",
+      "question": "Enterprise automation helps organizations:",
+      "options": ["Automate large-scale processes", "Design websites", "Build databases", "Manage printers"],
+      "answer": "Automate large-scale processes",
+      "explanation": "Automation improves productivity and consistency.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "Information Management",
+      "question": "Information management focuses on:",
+      "options": ["Collecting, storing, and using information", "Building networks", "Programming software", "Manufacturing hardware"],
+      "answer": "Collecting, storing, and using information",
+      "explanation": "Good information management improves decision-making.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Process Mining",
+      "question": "Process mining analyzes:",
+      "options": ["Business process data", "Source code", "Images", "Network cables"],
+      "answer": "Business process data",
+      "explanation": "It helps discover and improve workflows.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Change Management",
+      "question": "Change management helps organizations:",
+      "options": ["Adapt to new processes and technologies", "Build servers", "Manage databases", "Design graphics"],
+      "answer": "Adapt to new processes and technologies",
+      "explanation": "It ensures smooth transitions during change initiatives.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "Solution Architecture",
+      "question": "Solution architecture defines:",
+      "options": ["How systems solve business problems", "Programming syntax", "Network cables", "File names"],
+      "answer": "How systems solve business problems",
+      "explanation": "Architects design solutions aligned with requirements.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "Workflow Engineering",
+      "question": "Workflow engineering focuses on:",
+      "options": ["Designing efficient processes", "Creating operating systems", "Managing printers", "Writing reports"],
+      "answer": "Designing efficient processes",
+      "explanation": "Workflows improve productivity and consistency.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "Strategic Analytics",
+      "question": "Strategic analytics supports:",
+      "options": ["Long-term business decisions", "Daily file management", "Hardware upgrades", "Network cabling"],
+      "answer": "Long-term business decisions",
+      "explanation": "Analytics helps leaders plan future initiatives.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "Technology Adoption",
+      "question": "Technology adoption refers to:",
+      "options": ["Implementing new technologies", "Removing all systems", "Deleting data", "Avoiding automation"],
+      "answer": "Implementing new technologies",
+      "explanation": "Organizations adopt technology to improve operations.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "Enterprise Collaboration",
+      "question": "Enterprise collaboration improves:",
+      "options": ["Communication and teamwork", "Hardware performance", "Database indexing", "Network bandwidth"],
+      "answer": "Communication and teamwork",
+      "explanation": "Collaboration tools connect employees across departments.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Digital Excellence",
+      "question": "Digital excellence refers to:",
+      "options": ["Achieving high performance through digital capabilities", "Building faster CPUs", "Creating operating systems", "Managing printers"],
+      "answer": "Achieving high performance through digital capabilities",
+      "explanation": "Digital excellence combines technology, people, and processes for success.",
+      "points": 4
+    }
+  ]
+}

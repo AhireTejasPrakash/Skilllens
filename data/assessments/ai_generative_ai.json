@@ -1,0 +1,1143 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Artificial Intelligence Basics",
+      "question": "Artificial Intelligence (AI) refers to:",
+      "options": [
+        "Machines performing tasks that require human intelligence",
+        "Computer hardware manufacturing",
+        "Database management",
+        "Web hosting"
+      ],
+      "answer": "Machines performing tasks that require human intelligence",
+      "explanation": "AI enables machines to simulate human decision-making and learning.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Machine Learning Basics",
+      "question": "Machine Learning is a subset of:",
+      "options": [
+        "Artificial Intelligence",
+        "Networking",
+        "Cybersecurity",
+        "Database Systems"
+      ],
+      "answer": "Artificial Intelligence",
+      "explanation": "Machine learning allows systems to learn from data.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "Deep Learning Basics",
+      "question": "Deep Learning is based on:",
+      "options": [
+        "Neural Networks",
+        "Spreadsheets",
+        "Relational Databases",
+        "Operating Systems"
+      ],
+      "answer": "Neural Networks",
+      "explanation": "Deep learning uses multi-layer neural networks.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "Neural Networks",
+      "question": "Neural networks are inspired by:",
+      "options": [
+        "The human brain",
+        "Computer processors",
+        "Databases",
+        "Web servers"
+      ],
+      "answer": "The human brain",
+      "explanation": "Neural networks mimic biological neurons.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "AI Applications",
+      "question": "Which is an example of AI?",
+      "options": [
+        "Virtual Assistant",
+        "USB Drive",
+        "Printer",
+        "Keyboard"
+      ],
+      "answer": "Virtual Assistant",
+      "explanation": "Virtual assistants use AI for language understanding.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "Supervised Learning",
+      "question": "Supervised learning requires:",
+      "options": [
+        "Labeled data",
+        "No data",
+        "Only images",
+        "Only text"
+      ],
+      "answer": "Labeled data",
+      "explanation": "Models learn using input-output pairs.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "Unsupervised Learning",
+      "question": "Unsupervised learning works with:",
+      "options": [
+        "Unlabeled data",
+        "Labeled data only",
+        "Video files only",
+        "Audio files only"
+      ],
+      "answer": "Unlabeled data",
+      "explanation": "The model discovers patterns without labels.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "Reinforcement Learning",
+      "question": "Reinforcement learning uses:",
+      "options": [
+        "Rewards and penalties",
+        "Databases",
+        "Manual rules only",
+        "Spreadsheets"
+      ],
+      "answer": "Rewards and penalties",
+      "explanation": "Agents learn through interactions and feedback.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Training Data",
+      "question": "Training data is used to:",
+      "options": [
+        "Teach a model",
+        "Delete a model",
+        "Compress files",
+        "Build hardware"
+      ],
+      "answer": "Teach a model",
+      "explanation": "Training data helps models learn patterns.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Features and Labels",
+      "question": "In supervised learning, labels represent:",
+      "options": [
+        "Expected outputs",
+        "Input features",
+        "Databases",
+        "Servers"
+      ],
+      "answer": "Expected outputs",
+      "explanation": "Labels are the target values for prediction.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Model Training",
+      "question": "Model training involves:",
+      "options": [
+        "Learning patterns from data",
+        "Installing software",
+        "Creating hardware",
+        "Managing networks"
+      ],
+      "answer": "Learning patterns from data",
+      "explanation": "Training adjusts model parameters using data.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Model Evaluation",
+      "question": "Model evaluation measures:",
+      "options": [
+        "Model performance",
+        "Internet speed",
+        "Storage capacity",
+        "Screen resolution"
+      ],
+      "answer": "Model performance",
+      "explanation": "Evaluation determines how well a model works.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "Overfitting",
+      "question": "Overfitting occurs when a model:",
+      "options": [
+        "Memorizes training data too closely",
+        "Learns nothing",
+        "Deletes data",
+        "Runs out of memory"
+      ],
+      "answer": "Memorizes training data too closely",
+      "explanation": "Overfit models perform poorly on new data.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "Underfitting",
+      "question": "Underfitting happens when a model:",
+      "options": [
+        "Fails to learn patterns",
+        "Learns too much",
+        "Uses too much storage",
+        "Runs too fast"
+      ],
+      "answer": "Fails to learn patterns",
+      "explanation": "Underfit models perform poorly even on training data.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "Natural Language Processing",
+      "question": "NLP stands for:",
+      "options": [
+        "Natural Language Processing",
+        "Network Logic Protocol",
+        "Natural Learning Process",
+        "Neural Language Program"
+      ],
+      "answer": "Natural Language Processing",
+      "explanation": "NLP enables computers to understand human language.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "Computer Vision",
+      "question": "Computer Vision deals with:",
+      "options": [
+        "Images and videos",
+        "Audio files",
+        "Databases",
+        "Networks"
+      ],
+      "answer": "Images and videos",
+      "explanation": "Computer vision helps machines interpret visual information.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Speech Recognition",
+      "question": "Speech recognition converts:",
+      "options": [
+        "Speech into text",
+        "Text into images",
+        "Images into audio",
+        "Video into code"
+      ],
+      "answer": "Speech into text",
+      "explanation": "Speech recognition enables voice-based interaction.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Recommendation Systems",
+      "question": "Recommendation systems suggest:",
+      "options": [
+        "Relevant content or products",
+        "Operating systems",
+        "Hardware upgrades",
+        "Database schemas"
+      ],
+      "answer": "Relevant content or products",
+      "explanation": "Examples include Netflix and Amazon recommendations.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Chatbots",
+      "question": "A chatbot is designed to:",
+      "options": [
+        "Interact with users conversationally",
+        "Manage databases",
+        "Build websites",
+        "Run operating systems"
+      ],
+      "answer": "Interact with users conversationally",
+      "explanation": "Chatbots automate conversations and support tasks.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "AI Ethics Basics",
+      "question": "AI ethics focuses on:",
+      "options": [
+        "Responsible AI usage",
+        "Programming speed",
+        "Storage optimization",
+        "Hardware costs"
+      ],
+      "answer": "Responsible AI usage",
+      "explanation": "Ethics addresses fairness, transparency, and accountability.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "Generative AI Introduction",
+      "question": "Generative AI is designed to:",
+      "options": [
+        "Create new content",
+        "Delete content",
+        "Store content",
+        "Encrypt content"
+      ],
+      "answer": "Create new content",
+      "explanation": "Generative AI can produce text, images, audio, and more.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "LLM Basics",
+      "question": "LLM stands for:",
+      "options": [
+        "Large Language Model",
+        "Logical Learning Machine",
+        "Language Logic Model",
+        "Large Learning Method"
+      ],
+      "answer": "Large Language Model",
+      "explanation": "LLMs are AI models trained on large text datasets.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Prompt Engineering Basics",
+      "question": "Prompt engineering involves:",
+      "options": [
+        "Designing effective AI instructions",
+        "Building hardware",
+        "Writing operating systems",
+        "Managing networks"
+      ],
+      "answer": "Designing effective AI instructions",
+      "explanation": "Well-crafted prompts improve AI outputs.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "AI Tools",
+      "question": "Which is an AI tool?",
+      "options": [
+        "ChatGPT",
+        "Notepad",
+        "Calculator",
+        "Paint"
+      ],
+      "answer": "ChatGPT",
+      "explanation": "ChatGPT is a generative AI application.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Responsible AI",
+      "question": "Responsible AI emphasizes:",
+      "options": [
+        "Fairness and transparency",
+        "Higher electricity usage",
+        "Larger file sizes",
+        "Faster processors"
+      ],
+      "answer": "Fairness and transparency",
+      "explanation": "Responsible AI ensures ethical and trustworthy systems.",
+      "points": 1
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "Regression Models",
+      "question": "Regression models are primarily used to predict:",
+      "options": ["Continuous values", "Categories only", "Images only", "Text only"],
+      "answer": "Continuous values",
+      "explanation": "Regression predicts numerical outputs such as prices or temperatures.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "Classification Models",
+      "question": "Classification models predict:",
+      "options": ["Categories or classes", "Continuous values", "Hardware failures", "Database schemas"],
+      "answer": "Categories or classes",
+      "explanation": "Classification assigns data to predefined classes.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "Clustering",
+      "question": "Clustering is used to:",
+      "options": ["Group similar data points", "Label data", "Train neural networks", "Optimize databases"],
+      "answer": "Group similar data points",
+      "explanation": "Clustering identifies patterns in unlabeled data.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "Decision Trees",
+      "question": "A decision tree makes predictions using:",
+      "options": ["Decision rules", "Neural layers", "Database tables", "Network protocols"],
+      "answer": "Decision rules",
+      "explanation": "Decision trees split data based on feature values.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Random Forest",
+      "question": "Random Forest is an ensemble of:",
+      "options": ["Decision Trees", "Neural Networks", "Databases", "Support Tickets"],
+      "answer": "Decision Trees",
+      "explanation": "Random Forest combines multiple trees for better accuracy.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Gradient Boosting",
+      "question": "Gradient Boosting improves performance by:",
+      "options": ["Combining weak learners sequentially", "Increasing storage", "Reducing features only", "Using no training data"],
+      "answer": "Combining weak learners sequentially",
+      "explanation": "Each model corrects errors made by previous models.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Feature Engineering",
+      "question": "Feature engineering involves:",
+      "options": ["Creating useful input variables", "Building servers", "Managing networks", "Writing documentation"],
+      "answer": "Creating useful input variables",
+      "explanation": "Good features improve model performance.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "Data Preprocessing",
+      "question": "Data preprocessing includes:",
+      "options": ["Cleaning and preparing data", "Deploying applications", "Configuring hardware", "Managing payroll"],
+      "answer": "Cleaning and preparing data",
+      "explanation": "Quality data is essential for accurate models.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "Model Metrics",
+      "question": "Model metrics are used to:",
+      "options": ["Evaluate performance", "Increase storage", "Build hardware", "Write code"],
+      "answer": "Evaluate performance",
+      "explanation": "Metrics measure how well a model performs.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Precision & Recall",
+      "question": "Precision measures:",
+      "options": ["Correct positive predictions", "Training speed", "Storage usage", "Network bandwidth"],
+      "answer": "Correct positive predictions",
+      "explanation": "Precision focuses on prediction accuracy among positives.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Confusion Matrix",
+      "question": "A confusion matrix is used for:",
+      "options": ["Classification evaluation", "Database indexing", "Image editing", "Network monitoring"],
+      "answer": "Classification evaluation",
+      "explanation": "It shows true and false predictions.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "NLP Pipelines",
+      "question": "An NLP pipeline processes:",
+      "options": ["Text data", "Network traffic", "Hardware signals", "Database backups"],
+      "answer": "Text data",
+      "explanation": "NLP pipelines transform text into usable representations.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "Sentiment Analysis",
+      "question": "Sentiment analysis identifies:",
+      "options": ["Emotions or opinions in text", "Images in videos", "Database relationships", "Server performance"],
+      "answer": "Emotions or opinions in text",
+      "explanation": "Sentiment analysis classifies text as positive, negative, or neutral.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "Named Entity Recognition",
+      "question": "NER is used to identify:",
+      "options": ["People, places, and organizations", "Passwords", "Network devices", "Database tables"],
+      "answer": "People, places, and organizations",
+      "explanation": "NER extracts important entities from text.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "Text Classification",
+      "question": "Text classification assigns:",
+      "options": ["Categories to text", "Images to videos", "Networks to servers", "Databases to users"],
+      "answer": "Categories to text",
+      "explanation": "Examples include spam detection and topic classification.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "Embeddings",
+      "question": "Embeddings represent data as:",
+      "options": ["Numerical vectors", "Images", "Tables", "Files"],
+      "answer": "Numerical vectors",
+      "explanation": "Embeddings capture semantic meaning in vector form.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "Transformers",
+      "question": "Transformers are known for using:",
+      "options": ["Attention mechanisms", "Decision trees", "Databases", "Routers"],
+      "answer": "Attention mechanisms",
+      "explanation": "Transformers power modern NLP models.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "Attention Mechanism",
+      "question": "Attention helps a model:",
+      "options": ["Focus on important information", "Increase storage", "Reduce memory only", "Create databases"],
+      "answer": "Focus on important information",
+      "explanation": "Attention improves context understanding.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Prompt Engineering",
+      "question": "Prompt engineering improves:",
+      "options": ["AI output quality", "Internet speed", "Hardware lifespan", "Database size"],
+      "answer": "AI output quality",
+      "explanation": "Well-designed prompts produce better results.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "Fine-Tuning",
+      "question": "Fine-tuning refers to:",
+      "options": ["Training a pre-trained model on specific data", "Building hardware", "Compressing files", "Managing networks"],
+      "answer": "Training a pre-trained model on specific data",
+      "explanation": "Fine-tuning adapts models to specialized tasks.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "RAG Basics",
+      "question": "RAG stands for:",
+      "options": ["Retrieval-Augmented Generation", "Rapid AI Growth", "Reasoning and Guidance", "Resource Allocation Generator"],
+      "answer": "Retrieval-Augmented Generation",
+      "explanation": "RAG combines retrieval systems with generative AI.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Vector Databases",
+      "question": "Vector databases store:",
+      "options": ["Embeddings", "Images only", "Source code only", "Network logs"],
+      "answer": "Embeddings",
+      "explanation": "They enable similarity search for AI applications.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "AI Governance",
+      "question": "AI governance ensures:",
+      "options": ["Responsible AI management", "Higher CPU speed", "Larger databases", "More storage"],
+      "answer": "Responsible AI management",
+      "explanation": "Governance establishes policies and oversight.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Bias in AI",
+      "question": "AI bias occurs when:",
+      "options": ["Results are unfair or skewed", "Models run faster", "Data is encrypted", "Networks fail"],
+      "answer": "Results are unfair or skewed",
+      "explanation": "Bias can originate from data or model design.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Explainable AI",
+      "question": "Explainable AI aims to:",
+      "options": ["Make AI decisions understandable", "Increase model size", "Reduce storage", "Build hardware"],
+      "answer": "Make AI decisions understandable",
+      "explanation": "Explainability improves trust and transparency.",
+      "points": 2
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Advanced Neural Networks",
+      "question": "Deep neural networks typically contain:",
+      "options": ["Multiple hidden layers", "One neuron only", "No layers", "Only output layers"],
+      "answer": "Multiple hidden layers",
+      "explanation": "Deep learning models use many hidden layers to learn complex patterns.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "CNN",
+      "question": "CNNs are primarily used for:",
+      "options": ["Image processing", "Database management", "Network routing", "Spreadsheet analysis"],
+      "answer": "Image processing",
+      "explanation": "Convolutional Neural Networks excel at visual tasks.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "RNN",
+      "question": "RNN stands for:",
+      "options": ["Recurrent Neural Network", "Recursive Network Node", "Random Neural Network", "Regional Neural Network"],
+      "answer": "Recurrent Neural Network",
+      "explanation": "RNNs are designed for sequential data processing.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "LSTM",
+      "question": "LSTM networks help solve:",
+      "options": ["Long-term dependency problems", "Image compression", "Database indexing", "Network congestion"],
+      "answer": "Long-term dependency problems",
+      "explanation": "LSTMs improve sequence learning by retaining information longer.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "GANs",
+      "question": "GAN stands for:",
+      "options": ["Generative Adversarial Network", "General AI Network", "Graph Analysis Network", "Global Attention Network"],
+      "answer": "Generative Adversarial Network",
+      "explanation": "GANs use a generator and discriminator competing against each other.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Diffusion Models",
+      "question": "Diffusion models are widely used for:",
+      "options": ["Image generation", "Database replication", "Network monitoring", "Spreadsheet automation"],
+      "answer": "Image generation",
+      "explanation": "Diffusion models generate high-quality synthetic content.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Large Language Models",
+      "question": "LLMs are trained on:",
+      "options": ["Massive text datasets", "Images only", "Audio only", "Databases only"],
+      "answer": "Massive text datasets",
+      "explanation": "Large Language Models learn patterns from huge text corpora.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "Foundation Models",
+      "question": "Foundation models are designed to:",
+      "options": ["Support multiple downstream tasks", "Run databases", "Manage hardware", "Replace operating systems"],
+      "answer": "Support multiple downstream tasks",
+      "explanation": "Foundation models can be adapted to many applications.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "Transfer Learning",
+      "question": "Transfer learning uses:",
+      "options": ["Knowledge from pre-trained models", "Manual coding only", "No training data", "Hardware acceleration only"],
+      "answer": "Knowledge from pre-trained models",
+      "explanation": "Transfer learning reduces training time and data requirements.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "Reinforcement Learning Advanced",
+      "question": "In reinforcement learning, an agent learns by:",
+      "options": ["Interacting with an environment", "Reading documentation", "Querying databases", "Building networks"],
+      "answer": "Interacting with an environment",
+      "explanation": "Agents maximize rewards through experience.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "Multi-Agent Systems",
+      "question": "Multi-agent systems consist of:",
+      "options": ["Multiple interacting AI agents", "One neural network", "One database", "One server"],
+      "answer": "Multiple interacting AI agents",
+      "explanation": "Agents collaborate or compete to achieve goals.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "MLOps",
+      "question": "MLOps combines machine learning with:",
+      "options": ["Operations practices", "Accounting", "Marketing", "Graphic design"],
+      "answer": "Operations practices",
+      "explanation": "MLOps streamlines model deployment and maintenance.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Model Deployment",
+      "question": "Model deployment means:",
+      "options": ["Making a model available for use", "Deleting a model", "Training from scratch", "Backing up data"],
+      "answer": "Making a model available for use",
+      "explanation": "Deployment moves models into production environments.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "Model Monitoring",
+      "question": "Model monitoring helps detect:",
+      "options": ["Performance degradation", "Hardware upgrades", "Database creation", "Network installation"],
+      "answer": "Performance degradation",
+      "explanation": "Monitoring ensures models continue performing well.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "AI Security",
+      "question": "AI security focuses on:",
+      "options": ["Protecting AI systems and data", "Marketing campaigns", "Financial reports", "Web design"],
+      "answer": "Protecting AI systems and data",
+      "explanation": "Security reduces risks from attacks and misuse.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Adversarial Attacks",
+      "question": "Adversarial attacks attempt to:",
+      "options": ["Mislead AI models", "Improve accuracy", "Optimize storage", "Create backups"],
+      "answer": "Mislead AI models",
+      "explanation": "Small input changes can cause incorrect predictions.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Federated Learning",
+      "question": "Federated learning enables training:",
+      "options": ["Without centralizing data", "Only in data centers", "Without models", "Without computation"],
+      "answer": "Without centralizing data",
+      "explanation": "Data remains on local devices for privacy.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Knowledge Graphs",
+      "question": "Knowledge graphs represent:",
+      "options": ["Entities and relationships", "Images and videos", "Networks and routers", "Files and folders"],
+      "answer": "Entities and relationships",
+      "explanation": "Knowledge graphs organize structured information.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "AI Agents",
+      "question": "An AI agent is designed to:",
+      "options": ["Perceive and act toward goals", "Store files", "Host websites", "Manage payroll"],
+      "answer": "Perceive and act toward goals",
+      "explanation": "Agents make decisions and perform actions autonomously.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Autonomous Systems",
+      "question": "Autonomous systems operate:",
+      "options": ["With minimal human intervention", "Only manually", "Without software", "Without data"],
+      "answer": "With minimal human intervention",
+      "explanation": "Autonomous systems make decisions independently.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Advanced Prompt Engineering",
+      "question": "Advanced prompt engineering improves:",
+      "options": ["Output quality and reliability", "Hardware efficiency", "Database indexing", "Network speed"],
+      "answer": "Output quality and reliability",
+      "explanation": "Structured prompts produce better AI responses.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "AI Product Design",
+      "question": "AI product design focuses on:",
+      "options": ["Building useful AI-powered products", "Database tuning", "Server maintenance", "Network configuration"],
+      "answer": "Building useful AI-powered products",
+      "explanation": "Design balances user needs and AI capabilities.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "AI Compliance",
+      "question": "AI compliance ensures adherence to:",
+      "options": ["Regulations and policies", "Programming languages", "Operating systems", "Hardware standards only"],
+      "answer": "Regulations and policies",
+      "explanation": "Compliance reduces legal and operational risks.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "AI Strategy",
+      "question": "AI strategy aligns AI initiatives with:",
+      "options": ["Business objectives", "Printer settings", "Network cables", "Hardware inventory"],
+      "answer": "Business objectives",
+      "explanation": "Strategic AI adoption creates measurable value.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Enterprise AI",
+      "question": "Enterprise AI refers to:",
+      "options": ["AI deployed at organizational scale", "Personal AI projects", "Gaming software", "Spreadsheet automation only"],
+      "answer": "AI deployed at organizational scale",
+      "explanation": "Enterprise AI supports large-scale business operations and decision-making.",
+      "points": 3
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "AGI Concepts",
+      "question": "AGI stands for:",
+      "options": ["Artificial General Intelligence", "Advanced General Integration", "Automated Global Intelligence", "Applied Generative Intelligence"],
+      "answer": "Artificial General Intelligence",
+      "explanation": "AGI refers to AI capable of performing a wide range of human-level cognitive tasks.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "AI Architecture",
+      "question": "AI architecture defines:",
+      "options": ["The structure of AI systems", "Database schemas", "Network layouts", "Marketing strategies"],
+      "answer": "The structure of AI systems",
+      "explanation": "Architecture determines how AI components interact.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "Enterprise AI Systems",
+      "question": "Enterprise AI systems are designed for:",
+      "options": ["Large-scale organizational use", "Personal use only", "Gaming only", "Educational use only"],
+      "answer": "Large-scale organizational use",
+      "explanation": "Enterprise AI supports business processes and decision-making.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "AI Governance Frameworks",
+      "question": "AI governance frameworks provide:",
+      "options": ["Policies and oversight", "Database backups", "Network monitoring", "Hardware maintenance"],
+      "answer": "Policies and oversight",
+      "explanation": "Governance frameworks ensure responsible AI deployment.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "AI Risk Management",
+      "question": "AI risk management focuses on:",
+      "options": ["Identifying and mitigating AI risks", "Improving graphics", "Increasing storage", "Reducing bandwidth"],
+      "answer": "Identifying and mitigating AI risks",
+      "explanation": "Risk management helps prevent harmful AI outcomes.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "Responsible Generative AI",
+      "question": "Responsible Generative AI emphasizes:",
+      "options": ["Safe and ethical content generation", "Faster processors", "Larger datasets only", "More storage space"],
+      "answer": "Safe and ethical content generation",
+      "explanation": "Responsible AI minimizes harmful outputs and bias.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "AI Automation",
+      "question": "AI automation is used to:",
+      "options": ["Automate decision-making and tasks", "Build hardware", "Create networks", "Manage payroll"],
+      "answer": "Automate decision-making and tasks",
+      "explanation": "AI automation increases efficiency and productivity.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "AI Agents Architecture",
+      "question": "AI agent architecture defines:",
+      "options": ["How agents perceive and act", "Database relationships", "Server configurations", "Network topology"],
+      "answer": "How agents perceive and act",
+      "explanation": "Agent architecture determines behavior and decision-making.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "Multi-Modal AI",
+      "question": "Multi-modal AI can process:",
+      "options": ["Multiple data types", "Text only", "Images only", "Audio only"],
+      "answer": "Multiple data types",
+      "explanation": "Examples include text, images, audio, and video together.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "AI Infrastructure",
+      "question": "AI infrastructure includes:",
+      "options": ["Compute, storage, and networking resources", "Marketing campaigns", "Office furniture", "Financial reports"],
+      "answer": "Compute, storage, and networking resources",
+      "explanation": "Infrastructure supports AI training and deployment.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "Distributed AI",
+      "question": "Distributed AI involves:",
+      "options": ["Running AI across multiple systems", "Using one device only", "Manual processing", "Offline workflows"],
+      "answer": "Running AI across multiple systems",
+      "explanation": "Distributed systems improve scalability and performance.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "AI Optimization",
+      "question": "AI optimization aims to:",
+      "options": ["Improve model performance and efficiency", "Increase complexity only", "Reduce accuracy", "Eliminate data"],
+      "answer": "Improve model performance and efficiency",
+      "explanation": "Optimization reduces costs and improves results.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "AI Research Methods",
+      "question": "AI research commonly involves:",
+      "options": ["Experimentation and evaluation", "Hardware manufacturing", "Database backups", "Accounting"],
+      "answer": "Experimentation and evaluation",
+      "explanation": "Research advances AI capabilities and understanding.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "AI Innovation",
+      "question": "AI innovation focuses on:",
+      "options": ["Developing new AI capabilities", "Reducing automation", "Removing data", "Eliminating models"],
+      "answer": "Developing new AI capabilities",
+      "explanation": "Innovation drives progress in AI technologies.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "AI Transformation",
+      "question": "AI transformation refers to:",
+      "options": ["Using AI to change business operations", "Database migration", "Network redesign", "Hardware upgrades"],
+      "answer": "Using AI to change business operations",
+      "explanation": "Organizations use AI to improve efficiency and competitiveness.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "AI Leadership",
+      "question": "AI leaders are responsible for:",
+      "options": ["Guiding AI strategy and adoption", "Building servers", "Managing printers", "Configuring routers"],
+      "answer": "Guiding AI strategy and adoption",
+      "explanation": "Leadership ensures AI aligns with organizational goals.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "AI Product Strategy",
+      "question": "AI product strategy focuses on:",
+      "options": ["Creating valuable AI-powered products", "Database optimization", "Hardware repairs", "Network security only"],
+      "answer": "Creating valuable AI-powered products",
+      "explanation": "Strategy aligns AI products with market needs.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Future of AI",
+      "question": "The future of AI is expected to include:",
+      "options": ["More advanced and capable systems", "Less automation", "Fewer applications", "No machine learning"],
+      "answer": "More advanced and capable systems",
+      "explanation": "AI continues to evolve across industries.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Human-AI Collaboration",
+      "question": "Human-AI collaboration combines:",
+      "options": ["Human expertise and AI capabilities", "Two AI systems only", "Two humans only", "Hardware and software"],
+      "answer": "Human expertise and AI capabilities",
+      "explanation": "Collaboration often produces better outcomes than either alone.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "AI Economics",
+      "question": "AI economics studies:",
+      "options": ["The economic impact of AI", "Database performance", "Network traffic", "Hardware costs only"],
+      "answer": "The economic impact of AI",
+      "explanation": "AI affects productivity, labor markets, and growth.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "AI Regulation",
+      "question": "AI regulation aims to:",
+      "options": ["Establish legal requirements for AI", "Improve storage", "Reduce computing power", "Increase file sizes"],
+      "answer": "Establish legal requirements for AI",
+      "explanation": "Regulations help ensure safe and ethical AI use.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "AI Ethics Advanced",
+      "question": "Advanced AI ethics addresses:",
+      "options": ["Fairness, accountability, and transparency", "Database indexing", "Hardware upgrades", "Network design"],
+      "answer": "Fairness, accountability, and transparency",
+      "explanation": "Ethical principles guide responsible AI development.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "Enterprise GenAI",
+      "question": "Enterprise Generative AI is used to:",
+      "options": ["Generate content and automate business workflows", "Manage payroll only", "Build hardware", "Configure networks"],
+      "answer": "Generate content and automate business workflows",
+      "explanation": "Organizations use GenAI to improve productivity and innovation.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "AI Excellence",
+      "question": "AI excellence requires:",
+      "options": ["High performance, governance, and innovation", "Minimal testing", "No monitoring", "Manual processes only"],
+      "answer": "High performance, governance, and innovation",
+      "explanation": "Successful AI programs balance performance and responsibility.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Strategic AI Management",
+      "question": "Strategic AI management focuses on:",
+      "options": ["Aligning AI initiatives with business objectives", "Managing printers", "Configuring routers", "Creating spreadsheets"],
+      "answer": "Aligning AI initiatives with business objectives",
+      "explanation": "Strategic management ensures AI delivers measurable value.",
+      "points": 4
+    }
+  ]
+}

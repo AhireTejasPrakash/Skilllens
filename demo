@@ -1,0 +1,2214 @@
+// app.js
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    console.log("SkillLens JS Loaded");
+
+
+
+    // ================= TECH DOMAIN AUTO FILL =================
+
+const techDomains = document.querySelectorAll(".tech-domain");
+const skillsInput = document.getElementById("skills-input");
+
+
+techDomains.forEach(domain => {
+
+    domain.addEventListener("click", function () {
+
+        this.classList.toggle("active");
+
+        const domainSkills = this.getAttribute("data-skills")
+            .split(",")
+            .map(s => s.trim());
+
+        sessionStorage.setItem("selectedDomainSkills", this.getAttribute("data-skills"));
+
+        let currentSkills = skillsInput.value
+            .split(",")
+            .map(s => s.trim())
+            .filter(s => s.length > 0);
+
+        if (this.classList.contains("active")) {
+
+            domainSkills.forEach(skill => {
+                if (!currentSkills.includes(skill)) {
+                    currentSkills.push(skill);
+                }
+            });
+
+        } else {
+
+            currentSkills = currentSkills.filter(skill =>
+                !domainSkills.includes(skill)
+            );
+        }
+
+        skillsInput.value = currentSkills.join(", ");
+
+    });
+
+});
+
+
+  // ================= SOFT SKILL TOGGLE =================
+document.querySelectorAll(".skill-tag:not(.tech-domain)").forEach(tag => {
+    tag.addEventListener("click", function () {
+        this.classList.toggle("active");
+    });
+});
+    // ================= MARKET ANALYSIS =================
+
+    const analyzeBtn = document.getElementById("analyze-btn");
+
+    if (analyzeBtn) {
+
+        analyzeBtn.addEventListener("click", async function () {
+
+            const skillsInput = document.getElementById("skills-input")?.value.trim() || "";
+
+            const technical = skillsInput
+                .split(",")
+                .map(s => s.trim().toLowerCase())
+                .filter(s => s.length > 0);
+
+            const soft = [];
+            document.querySelectorAll(".skill-tag.active").forEach(tag => {
+                if (!tag.classList.contains("tech-domain")) {
+                    soft.push(tag.innerText.toLowerCase());
+                }
+            });
+
+            const allSkills = [...technical, ...soft];
+
+            if (!allSkills.length && skillsInput === "") {
+                alert("Please enter or select skills.");
+                return;
+            }
+
+            try {
+               
+                const activeDomain = document.querySelector(".tech-domain.active");
+if(activeDomain){
+    sessionStorage.setItem("selectedDomainSkills", activeDomain.getAttribute("data-skills"));
+}
+                const response = await fetch("/analyze-market", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ skills: allSkills })
+                });
+
+                const data = await response.json();
+
+                if (!data.results || !data.results.length) {
+                    alert("No results found.");
+                    return;
+                }
+
+                sessionStorage.setItem("marketResults", JSON.stringify(data.results));
+                window.location.href = "/results";
+
+            } catch (error) {
+                console.error("Market Analysis Error:", error);
+                alert("Analysis failed. Please check backend.");
+            }
+        });
+    }
+
+// ================= FLOATING CHAT =================
+
+const floatingBtn = document.getElementById("floating-send-btn");
+
+if (floatingBtn) {
+
+    floatingBtn.addEventListener("click", async function () {
+
+        const input = document.getElementById("floating-chat-input");
+        const message = input.value.trim();
+
+        if (!message) return;
+
+        const container = document.getElementById("chat-body");
+
+        // Show user message immediately
+        container.innerHTML += `
+            <div class="mb-2 text-right">
+                <span class="bg-orange-100 px-3 py-1 rounded-lg text-sm inline-block">
+                    ${message}
+                </span>
+            </div>
+        `;
+
+        try {
+
+            const response = await fetch("/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ message })
+            });
+
+            const data = await response.json();
+
+            container.innerHTML += `
+                <div class="mb-3">
+                    <span class="bg-gray-200 px-3 py-1 rounded-lg text-sm inline-block">
+                        ${data.reply}
+                    </span>
+                </div>
+            `;
+
+        } catch (error) {
+            container.innerHTML += `
+                <div class="text-red-500 text-sm">
+                    Error connecting to assistant.
+                </div>
+            `;
+        }
+
+        container.scrollTop = container.scrollHeight;
+        input.value = "";
+    });
+}
+
+function toggleChat() {
+    const body = document.getElementById("chat-body");
+    if (body) {
+        body.classList.toggle("hidden");
+    }
+}
+
+
+
+// ================= RESUME VS JOB ANALYZER =================
+
+const analyzeJobBtn = document.getElementById("analyze-job-btn");
+
+if (analyzeJobBtn) {
+
+    analyzeJobBtn.addEventListener("click", async function () {
+
+        const resumeFile = document.getElementById("resume-file").files[0];
+        const jobFile = document.getElementById("job-file").files[0];
+
+        if (!resumeFile || !jobFile) {
+            alert("Please upload both Resume and Job Description.");
+            return;
+        }
+
+        const formData = new FormData();
+        formData.append("resume", resumeFile);
+        formData.append("job", jobFile);
+
+        document.getElementById("loading-spinner").classList.remove("hidden");
+
+        try {
+
+            const response = await fetch("/analyze-job", {
+                method: "POST",
+                body: formData
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                alert(data.error);
+                return;
+            }
+
+            // Save result
+            sessionStorage.setItem("jobResults", JSON.stringify(data));
+
+            document.getElementById("loading-spinner").classList.add("hidden");
+
+            // Go to results page
+            window.location.href = "/job-results";
+
+        } catch (error) {
+
+            console.error("Resume Analyzer Error:", error);
+            alert("Analysis failed. Please check backend.");
+
+        }
+
+    });
+
+}
+// ================= JOB RESULTS PAGE =================
+
+// ================= JOB RESULTS PAGE =================
+const jobData = JSON.parse(sessionStorage.getItem("jobResults"));
+
+if (jobData) {
+
+    // ================= SCORES =================
+
+    const matchScore = document.getElementById("match-score");
+    const atsScore = document.getElementById("ats-score");
+    const keywordScore = document.getElementById("keyword-score");
+    const lengthScore = document.getElementById("length-score");
+    const coverageScore = document.getElementById("coverage-score");
+    const wordCount = document.getElementById("word-count");
+
+    if (matchScore) matchScore.innerText = jobData.matchScore + "%";
+
+    if (atsScore && jobData.ats)
+        atsScore.innerText = jobData.ats.atsScore + "%";
+
+    if (keywordScore && jobData.ats)
+        keywordScore.innerText = jobData.ats.keywordScore;
+
+    if (lengthScore && jobData.ats)
+        lengthScore.innerText = jobData.ats.lengthScore;
+
+    if (coverageScore && jobData.ats)
+        coverageScore.innerText = jobData.ats.skillCoverage;
+
+    if (wordCount && jobData.ats)
+        wordCount.innerText = jobData.ats.wordCount;
+
+
+    // ================= MATCHING SKILLS =================
+
+    const matchContainer = document.getElementById("matching-skills");
+    if (matchContainer && jobData.matchingSkills) {
+
+        matchContainer.innerHTML = "";
+
+        jobData.matchingSkills.forEach(skill => {
+            matchContainer.innerHTML += `
+                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">
+                    ${skill}
+                </span>
+            `;
+        });
+    }
+
+
+    // ================= MISSING SKILLS =================
+
+    const missingContainer = document.getElementById("missing-skills");
+    if (missingContainer && jobData.missingSkills) {
+
+        missingContainer.innerHTML = "";
+
+        jobData.missingSkills.forEach(skill => {
+            missingContainer.innerHTML += `
+                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm">
+                    ${skill}
+                </span>
+            `;
+        });
+    }
+
+}
+
+ // ================= CAREER PREDICTIONS =================
+
+const careerContainer = document.getElementById("career-predictions");
+
+if (careerContainer && jobData.careerPredictions) {
+
+    careerContainer.innerHTML = "";
+
+    jobData.careerPredictions.forEach(role => {
+
+        careerContainer.innerHTML += `
+        <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">
+            ${role}
+        </span>
+        `;
+    });
+}
+
+// ================= RESULTS PAGE =================
+
+    const cardsContainer = document.getElementById("career-cards");
+
+    if (cardsContainer) {
+
+        const results = JSON.parse(sessionStorage.getItem("marketResults")) || [];
+        if (!results.length) return;
+
+        const best = results[0];
+
+        // ---------- RESULT CARDS ----------
+results.forEach(role => {
+
+    cardsContainer.innerHTML += `
+ <div class="bg-white p-6 rounded-xl shadow border hover:shadow-lg transition space-y-4">
+
+    <div class="flex items-center justify-between">
+
+        <div>
+            <h3 class="text-lg font-semibold text-blue-700">
+                ${role.role}
+            </h3>
+
+        <p class="text-md mt-2  text-gray-800">
+Salary: ₹${Number(role.salary).toLocaleString('en-IN')}
+</p>
+        </div>
+
+        <div class="relative w-20 h-20">
+            <svg class="w-20 h-20 transform -rotate-90">
+                <circle cx="40" cy="40" r="35"
+                        stroke="#e5e7eb"
+                        stroke-width="8"
+                        fill="transparent"/>
+                <circle cx="40" cy="40" r="35"
+                        stroke="#f97316"
+                        stroke-width="8"
+                        fill="transparent"
+                        stroke-dasharray="${2 * Math.PI * 35}"
+                        stroke-dashoffset="${2 * Math.PI * 35 * (1 - role.matchScore/100)}"
+                        stroke-linecap="round"/>
+            </svg>
+
+            <div class="absolute inset-0 flex items-center justify-center text-sm font-semibold">
+                ${role.matchScore}%
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-md text-gray-600 space-y-1">
+
+        <p>
+        🔥 ${Number(role.jobCount).toLocaleString()} open jobs right now
+        </p>
+
+        <p class="text-green-600 font-medium">
+        📈 Demand growing +${role.growth}%
+        </p>
+
+    </div>
+
+    <div class="text-right pt-2 ">
+            <div class="mt-4 text-md text-blue-600 flex gap-4 justify-end">
+
+    <a href="${role.linkedin}" target="_blank"
+       class="hover:underline">
+       LinkedIn
+    </a>
+
+    <a href="${role.indeed}" target="_blank"
+       class="hover:underline">
+       Indeed
+    </a>
+
+    <a href="${role.naukri}" target="_blank"
+       class="hover:underline">
+       Naukri
+    </a>
+
+</div>
+    </div>
+
+</div>
+    `;
+});
+
+        // ---------- SKILL GAP ----------
+        const acquired = document.getElementById("acquired-skills-container");
+        const missing = document.getElementById("missing-skills-container");
+
+        if (acquired && best.matchedSkills) {
+            best.matchedSkills.forEach(skill => {
+                acquired.innerHTML += `
+                    <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">
+                        ${skill}
+                    </span>
+                `;
+            });
+        }
+
+        if (missing && best.missingSkills) {
+            best.missingSkills.forEach(skill => {
+                missing.innerHTML += `
+                    <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm">
+                        ${skill}
+                    </span>
+                `;
+            });
+        }
+
+        // ---------- STRUCTURED ROADMAP ----------
+        // ================= SAFE STRUCTURED ROADMAP =================
+const roadmapContainer = document.getElementById("roadmap-container");
+
+if (roadmapContainer && best && best.roadmap) {
+
+    roadmapContainer.innerHTML = "";
+
+    best.roadmap.forEach(step => {
+
+        roadmapContainer.innerHTML += `
+        <div class="p-6 border rounded-xl bg-white shadow-md space-y-4">
+
+            <div class="flex justify-between">
+                <span class="text-xs bg-slate-900 text-white px-3 py-1 rounded-full">
+                    ${step.phase}
+                </span>
+
+                <span class="text-xs text-gray-500">
+                    ${step.difficulty}
+                </span>
+            </div>
+
+            <h4 class="font-semibold text-lg text-blue-600">
+                Week ${step.week}: ${step.skill}
+            </h4>
+
+            <div class="text-md">
+                <b>Tasks</b>
+                <ul class="list-disc list-inside mt-1 space-y-1">
+                    ${step.tasks.map(t => `<li>${t}</li>`).join("")}
+                </ul>
+            </div>
+
+            <div class="text-md">
+                <b>Project</b>
+                <p>${step.project}</p>
+            </div>
+
+            <div class="pt-2 border-t">
+
+                <b class="text-md">Resources</b>
+
+                <div class="flex gap-4 mt-2  text-blue-600 text-md">
+
+                    <a href="${step.resources.youtube}" target="_blank">▶ YouTube</a>
+
+                    <a href="${step.resources.course}" target="_blank">🎓 Course</a>
+
+                    <a href="${step.resources.practice}" target="_blank">📊 Practice</a>
+
+                    <a href="${step.resources.github}" target="_blank">💻 GitHub</a>
+
+                    <a href="https://roadmap.sh/" target="_blank">🗺  View Professional Roadmap</a>
+
+                </div>
+
+            </div>
+
+        </div>
+        `;
+    });
+}
+
+        // download report
+const downloadBtn = document.getElementById("download-report-btn");
+
+if (downloadBtn) {
+
+    downloadBtn.addEventListener("click", async function () {
+
+        const results = JSON.parse(sessionStorage.getItem("marketResults"));
+
+        if (!results) {
+            alert("No analysis available.");
+            return;
+        }
+
+        const response = await fetch("/generate-report", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ results })
+        });
+
+        const blob = await response.blob();
+
+        const link = document.createElement("a");
+        link.href = window.URL.createObjectURL(blob);
+        link.download = "SkillLens_Report.pdf";
+        link.click();
+    });
+
+
+
+
+// ================= RESUME RADAR =================
+
+// const radarCanvas = document.getElementById("resumeRadar");
+
+// if (radarCanvas && jobData) {
+
+//     // Combine matching and missing skills, limit to 6
+//     const allSkills = [...(jobData.matchingSkills || []), ...(jobData.missingSkills || [])];
+//     const radarSkills = allSkills.slice(0, 6);
+
+//     // Only render chart if there are skills to display
+//     if (radarSkills.length > 0) {
+        
+//         const radarValues = radarSkills.map(skill => {
+//             return (jobData.matchingSkills || []).includes(skill) ? 100 : 30;
+//         });
+
+//         const ctx = radarCanvas.getContext("2d");
+
+//         new Chart(ctx, {
+//             type: "radar",
+//             data: {
+//                 labels: radarSkills,
+//                 datasets: [{
+//                     label: "Skill Alignment",
+//                     data: radarValues,
+//                     backgroundColor: "rgba(249,115,22,0.2)",
+//                     borderColor: "#f97316",
+//                     borderWidth: 2
+//                 }]
+//             },
+//             options: {
+//                 responsive: true,
+//                 maintainAspectRatio: false,
+//                 scales: {
+//                     r: {
+//                         min: 0,
+//                         max: 100,
+//                         ticks: {
+//                             stepSize: 20
+//                         }
+//                     }
+//                 }
+//             }
+//         });
+//     } else {
+//         // Hide canvas if no skills to display
+//         radarCanvas.style.display = "none";
+//     }
+
+// }
+
+function toggleChat() {
+    const body = document.getElementById("chat-body");
+    if (body) {
+        body.classList.toggle("hidden");
+    }
+}
+
+ }
+ }
+
+
+});
+
+
+// radar.js 
+document.addEventListener("DOMContentLoaded", function () {
+
+let radarChart = null;
+
+function drawRadar(labels, values){
+
+    const radarCanvas = document.getElementById("resumeRadar");
+    if(!radarCanvas) return;
+
+    const ctx = radarCanvas.getContext("2d");
+
+    if(radarChart){
+        radarChart.destroy();
+    }
+
+    radarChart = new Chart(ctx, {
+        type: "radar",
+        data: {
+            labels: labels,
+            datasets: [{
+                label: "Market Skill Alignment",
+                data: values,
+                backgroundColor: "rgba(249,115,22,0.2)",
+                borderColor: "#f97316",
+                borderWidth: 2,
+                pointBackgroundColor: "#f97316"
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio:false,
+            scales: {
+                r: {
+                    min: 0,
+                    max: 100,
+                    ticks: { stepSize:20 }
+                }
+            }
+        }
+    });
+}
+
+/////////////////////////////////////////////////
+// MARKET RESULT DATA
+/////////////////////////////////////////////////
+
+const marketResults = JSON.parse(sessionStorage.getItem("marketResults"));
+
+if(marketResults && marketResults.length){
+
+    const best = marketResults[0];
+
+    const labels = [
+        ...(best.matchedSkills || []),
+        ...(best.missingSkills || [])
+    ].slice(0,6);
+
+    const values = labels.map(skill =>
+        best.matchedSkills.includes(skill) ? 90 : 40
+    );
+
+    drawRadar(labels, values);
+}
+
+});
+
+// radar_resume.js
+
+document.addEventListener("DOMContentLoaded", function () {
+
+const jobData = JSON.parse(sessionStorage.getItem("jobResults"));
+
+if(!jobData) return;
+
+const labels = [
+    ...(jobData.matchingSkills || []),
+    ...(jobData.missingSkills || [])
+].slice(0,6);
+
+const values = labels.map(skill =>
+    jobData.matchingSkills.includes(skill) ? 100 : 30
+);
+
+const radarCanvas = document.getElementById("resumeRadar");
+
+if(!radarCanvas) return;
+
+new Chart(radarCanvas, {
+    type: "radar",
+    data: {
+        labels: labels,
+        datasets: [{
+            label: "Resume Skill Alignment",
+            data: values,
+            backgroundColor: "rgba(249,115,22,0.2)",
+            borderColor: "#f97316",
+            borderWidth: 2
+        }]
+    },
+    options:{
+        responsive:true,
+        maintainAspectRatio:false,
+        scales:{
+            r:{
+                min:0,
+                max:100,
+                ticks:{stepSize:20}
+            }
+        }
+    }
+});
+
+});
+
+// job_analysis.js
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume vs Job Analyzer | SkillLens Enterprise</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+<script src="{{ url_for('static', filename='radar.js') }}"></script>
+
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+.primary-bg { background-color: #0f172a; }
+.primary-text { color: #0f172a; }
+.accent { color: #f97316; }
+.accent-bg { background-color: #f97316; }
+
+.upload-card {
+    transition: all 0.25s ease;
+}
+.upload-card:hover {
+    transform: translateY(-3px);
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <div class="bg-[#0f172a] text-white p-2 rounded-lg">
+                <i data-lucide="briefcase"></i>
+            </div>
+            <span class="text-xl font-semibold primary-text">
+                SkillLens <span class="accent">Enterprise</span>
+            </span>
+        </div>
+
+        <a href="/" class="text-sm font-medium hover:text-[#f97316] transition">
+            Back to Home
+        </a>
+
+    </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<section class="primary-bg text-white py-14">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h1 class="text-3xl md:text-4xl font-bold">
+            Resume vs Job Analyzer
+        </h1>
+
+        <p class="mt-4 text-gray-300 max-w-2xl mx-auto">
+            Compare your resume with a specific job description.
+            Identify matching skills and areas for improvement using NLP analysis.
+        </p>
+
+    </div>
+</section>
+
+
+<div id="loading-spinner"
+class="hidden fixed inset-0 bg-black/40 flex items-center justify-center z-50">
+
+<div class="bg-white p-8 rounded-xl shadow-xl text-center">
+
+<div class="w-12 h-12 border-4 border-orange-500 border-t-transparent rounded-full animate-spin mx-auto"></div>
+
+<p class="mt-4 text-gray-600 text-sm">
+Analyzing Resume...
+</p>
+
+</div>
+</div>
+
+
+
+<!-- ================= UPLOAD SECTION ================= -->
+<section class="py-16">
+    <div class="max-w-4xl mx-auto px-6">
+
+        <div class="bg-white p-10 rounded-xl shadow-lg border border-gray-200 space-y-8">
+
+            <!-- Resume Upload -->
+            <div class="upload-card">
+                <label class="block text-sm font-medium mb-2">
+                    Upload Resume (PDF)
+                </label>
+                <input type="file" id="resume-file"
+                       accept=".pdf"
+                       class="w-full p-3 border rounded-lg">
+            </div>
+
+            <!-- Job Description Upload -->
+            <div class="upload-card">
+                <label class="block text-sm font-medium mb-2">
+                    Upload Job Description (PDF)
+                </label>
+                <input type="file" id="job-file"
+                       accept=".pdf"
+                       class="w-full p-3 border rounded-lg">
+            </div>
+
+            <!-- Analyze Button -->
+            <button id="analyze-job-btn"
+                    class="w-full accent-bg text-white py-4 rounded-lg font-semibold shadow-md hover:opacity-90 transition">
+                Run Resume Match Analysis
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
+
+{/* job_results.html */}
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resume Analysis Results | SkillLens</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='radar_resume.js') }}"></script>
+
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+.primary-bg { background:#0f172a; }
+.accent { color:#f97316; }
+</style>
+
+</head>.
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="bg-white border-b">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+<h2 class="text-xl font-semibold">
+SkillLens <span class="accent">Enterprise</span>
+</h2>
+
+<a href="/job-analyzer"
+class="text-sm hover:text-orange-500">
+New Analysis
+</a>
+
+</div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+
+<section class="primary-bg text-white py-12 text-center">
+
+<h1 class="text-3xl font-bold">
+Resume vs Job Analysis
+</h1>
+
+<p class="text-gray-300 mt-3">
+Understand how well your resume matches this job.
+</p>
+
+</section>
+
+<!-- ================= CONTENT ================= -->
+
+<section class="max-w-7xl mx-auto px-6 py-12 space-y-10">
+
+<!-- ================= SCORES ================= -->
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<!-- Match Score -->
+
+<div class="bg-white p-8 rounded-xl shadow border text-center">
+
+<h3 class="text-lg font-semibold mb-4">
+Resume Match Score
+</h3>
+
+<p id="match-score"
+class="text-4xl font-bold text-orange-500">
+--
+</p>
+
+</div>
+
+<!-- ATS Score -->
+
+<div class="bg-white p-8 rounded-xl shadow border text-center">
+
+<h3 class="text-lg font-semibold mb-4">
+ATS Resume Score
+</h3>
+
+<p id="ats-score"
+class="text-4xl font-bold text-blue-600">
+--
+</p>
+
+<div class="mt-4 text-sm space-y-1">
+
+<p>Keyword Match:
+<span id="keyword-score"></span>%</p>
+
+<p>Resume Length Score:
+<span id="length-score"></span>%</p>
+
+<p>Skill Coverage:
+<span id="coverage-score"></span>%</p>
+
+<p>Resume Word Count:
+<span id="word-count"></span></p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- <div class="bg-white p-6 rounded-xl shadow mt-6">
+
+<h3 class="text-lg font-semibold mb-3">
+Best Career Paths For You
+</h3>
+
+<div id="career-predictions" class="flex flex-wrap gap-2"></div>
+
+</div> -->
+
+<!-- ================= SKILL GAP ================= -->
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<!-- Matching Skills -->
+
+<div class="bg-white p-8 rounded-xl shadow border">
+
+<h3 class="text-lg font-semibold mb-4 text-green-600">
+Matching Skills
+</h3>
+
+<div id="matching-skills"
+class="flex flex-wrap gap-2 max-h-40 overflow-y-auto">
+</div>
+
+</div>
+
+<!-- Missing Skills -->
+
+<div class="bg-white p-8 rounded-xl shadow border">
+
+<h3 class="text-lg font-semibold mb-4 text-red-600">
+Missing Skills
+</h3>
+
+<div id="missing-skills"
+class="flex flex-wrap gap-2 max-h-40 overflow-y-auto">
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= RADAR CHART ================= -->
+
+<div class="bg-white p-8 rounded-xl shadow border">
+
+<h3 class="text-lg font-semibold mb-6">
+Skill Alignment Overview
+</h3>
+
+<div style="height:500px;">
+    <canvas id="resumeRadar"></canvas>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html> 
+
+{/* landing.html */}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillLens Enterprise | AI Career Intelligence</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="{{ url_for('static', filename='radar.js') }}"></script>
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+/* India-tech palette */
+.primary-bg { background-color: #0f172a; }
+.primary-text { color: #0f172a; }
+.accent { color: #f97316; }
+.accent-bg { background-color: #f97316; }
+
+/* Smooth transitions */
+.transition-smooth {
+    transition: all 0.25s ease;
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <div class="bg-[#0f172a] text-white p-2 rounded-lg">
+                <i data-lucide="briefcase"></i>
+            </div>
+            <span class="text-xl font-semibold primary-text">
+                SkillLens <span class="accent">Enterprise</span>
+            </span>
+        </div>
+
+        <div class="hidden md:flex gap-6 text-sm font-medium">
+            <a href="#about" class="hover:text-[#f97316] transition-smooth">About</a>
+            <a href="#engines" class="hover:text-[#f97316] transition-smooth">AI Engines</a>
+            <a href="#vision" class="hover:text-[#f97316] transition-smooth">Vision</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="primary-bg text-white py-20">
+
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+        <!-- Left Content -->
+        <div>
+            <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                AI-Powered Career Intelligence
+                <br>
+                <span class="accent">Built for India's Workforce</span>
+            </h1>
+
+            <p class="mt-6 text-gray-300 text-lg">
+                SkillLens combines market-level job intelligence with AI-driven resume analysis
+                to empower individuals, institutions, and policy ecosystems.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="/market"
+                   class="accent-bg text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:opacity-90 transition-smooth text-center">
+                      Analyze My Skills
+                </a>
+
+                <a href="/job-analyzer"
+                   class="border border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-[#0f172a] transition-smooth text-center">
+                    Resume vs Job Analyzer
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="relative flex justify-center">
+            <div class="absolute inset-0 bg-orange-400 opacity-20 blur-3xl rounded-full"></div>
+
+    <img src="{{ url_for('static', filename='images/motive.png') }}"
+     alt="SkillLens Vision"
+     class="relative w-[1600px] h-[340px] rounded-xl shadow-2xl border border-white/20">
+        </div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold primary-text">
+            Bridging Skill Gaps at National Scale
+        </h2>
+
+        <p class="mt-6 text-gray-600 max-w-3xl mx-auto text-lg">
+            With analysis across 30,000+ real job listings, SkillLens identifies market demand,
+            predicts salary alignment, and generates structured learning pathways to enhance employability.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= AI ENGINES SECTION ================= -->
+<section id="engines" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold text-center primary-text mb-12">
+            Dual AI Intelligence Engines
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <!-- Market Engine Card -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-xl transition-smooth">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-[#0f172a] text-white p-3 rounded-lg">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold primary-text">
+                         Anaysis My Skills
+                    </h3>
+                </div>
+
+                <ul class="text-gray-600 space-y-2">
+                    <li>• Semantic job matching</li>
+                    <li>• ₹ India salary prediction</li>
+                    <li>• Skill gap analysis</li>
+                    <li>• Structured learning roadmap</li>
+                </ul>
+
+                <a href="/market"
+                   class="mt-6 inline-block accent text-sm font-semibold hover:underline">
+                    Launch Market Engine →
+                </a>
+            </div>
+
+            <!-- Resume Engine Card -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-xl transition-smooth">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-[#0f172a] text-white p-3 rounded-lg">
+                        <i data-lucide="file-text"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold primary-text">
+                        Resume vs Job Analyzer
+                    </h3>
+                </div>
+
+                <ul class="text-gray-600 space-y-2">
+                    <li>• AI-powered skill extraction</li>
+                    <li>• Matching skill detection</li>
+                    <li>• Skills to improve identification</li>
+                    <li>• Structured improvement insights</li>
+                </ul>
+
+                <a href="/job-analyzer"
+                   class="mt-6 inline-block accent text-sm font-semibold hover:underline">
+                    Launch Resume Analyzer →
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= VISION SECTION ================= -->
+<section id="vision" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold primary-text">
+            Our Vision
+        </h2>
+
+        <p class="mt-6 text-gray-600 text-lg">
+            To align individual career pathways with India's evolving economic and technological landscape,
+            supporting workforce readiness at both institutional and national levels.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="primary-bg text-gray-400 py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+        © 2026 SkillLens Enterprise • AI Career Intelligence Platform • Built for India
+    </div>
+</footer>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
+
+{/* market.js */}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Intelligence | SkillLens Enterprise</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<!-- 
+<script src="{{ url_for('static', filename='radar.js') }}" defer></script> -->
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+.primary-bg { background-color: #0f172a; }
+.primary-text { color: #0f172a; }
+.accent { color: #f97316; }
+.accent-bg { background-color: #f97316; }
+
+.skill-tag {
+    padding: 8px 16px;
+    border-radius: 9999px;
+    background-color: white !important;
+    cursor: pointer;
+    font-size: 14px;
+    border: 1px solid #e5e7eb;
+    transition: all 0.25s ease;
+    display: inline-block;   /* 🔥 Important */
+}
+
+/* 🔥 Hover Effect */
+.skill-tag:hover {
+    background-color: #b64d03;
+    color: black;
+    border-color: #f97316;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(249, 115, 22, 0.25);
+}
+
+/* Active State */
+.skill-tag.active {
+    background-color: #f97316;
+    color: black;
+    border-color: #f97316;
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.25);
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <div class="bg-[#0f172a] text-white p-2 rounded-lg">
+                <i data-lucide="briefcase"></i>
+            </div>
+            <span class="text-xl font-semibold primary-text">
+                SkillLens <span class="accent">Enterprise</span>
+            </span>
+        </div>
+
+        <a href="/" class="text-sm font-medium hover:text-[#f97316] transition">
+            Back to Home
+        </a>
+
+    </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<section class="primary-bg text-white py-14">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h1 class="text-3xl md:text-4xl font-bold">
+            Market Intelligence Engine
+        </h1>
+
+        <p class="mt-4 text-gray-300 max-w-2xl mx-auto">
+            Analyze your skills against 30,000+ live job roles in India.
+            Discover salary alignment, skill gaps, and structured learning pathways.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= INPUT SECTION ================= -->
+<section class="py-16">
+    <div class="max-w-4xl mx-auto px-6">
+
+        <div class="bg-white p-10 rounded-xl shadow-lg border border-gray-200 space-y-8">
+
+            <!-- Resume Upload -->
+            <!-- <div>
+                <label class="block text-sm font-medium mb-2">
+                    Upload Resume (Optional)
+                </label>
+                <input type="file" id="resumeUpload"
+                       class="w-full p-3 border rounded-lg">
+            </div> -->
+
+            <!-- Domain Selector -->
+            <!-- Technical Skill Categories -->
+            <div>
+            <label class="block text-sm font-medium mb-3">Select Technical Domain</label>
+            <div class="flex flex-wrap gap-3">
+
+            <span class="tech-domain skill-tag"
+            data-skills="Python, Java, SQL, C++, R">
+            Computer Programming
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Data mining, Data visualization, Machine learning, Rust, Hadoop">
+            Data Analysis / Science
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Excel, PowerPoint, SAP, Oracle ERP">
+            Software Proficiency
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="AutoCAD, SolidWorks, UX/UI design, Adobe Photoshop">
+            Design & Engineering
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="SEO, SEM, Social Media Management, Google Analytics">
+            Digital Marketing
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Technical Documentation, API Writing, Report Writing">
+            Technical Writing
+            </span>
+
+            <!-- Trending Skills -->
+            <span class="tech-domain skill-tag"
+            data-skills="Artificial Intelligence, Generative AI, Prompt Engineering, Deep Learning">
+            AI & Generative AI
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Cloud Computing, AWS, Azure, DevOps, Docker, Kubernetes">
+            Cloud & DevOps
+            </span>
+
+            <span class="tech-domain skill-tag"
+            data-skills="Cybersecurity, Ethical Hacking, Network Security">
+            Cybersecurity
+            </span>
+
+            </div>
+            </div>
+
+            <!-- Technical Skills -->
+            <div>
+                <label class="block text-sm font-medium mb-2">
+                    Technical Skills
+                </label>
+                <textarea id="skills-input"
+                          rows="4"
+                          class="w-full p-4 border rounded-lg focus:ring-2 focus:ring-[#f97316]"
+                          placeholder="Example: Python, SQL, React, Machine Learning"></textarea>
+            </div>
+
+            <!-- Soft Skills -->
+            <div>
+                <label class="block text-sm font-medium mb-3">
+                    Soft Skills
+                </label>
+
+                <div class="flex flex-wrap gap-3">
+
+                    <span class="skill-tag">Communication</span>
+                    <span class="skill-tag">Leadership</span>
+                    <span class="skill-tag">Teamwork</span>
+                    <span class="skill-tag">Problem Solving</span>
+                    <span class="skill-tag">Critical Thinking</span>
+                    <span class="skill-tag">Adaptability</span>
+                    <span class="skill-tag">Time Management</span>
+                    <span class="skill-tag">Creativity</span>
+
+                </div>
+            </div>
+
+            <!-- Analyze Button -->
+            <button id="analyze-btn"
+                    class="w-full accent-bg text-white py-4 rounded-lg font-semibold shadow-md hover:opacity-90 transition">
+                Run Market Intelligence Analysis
+            </button>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analysis Results | SkillLens Enterprise</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<script src="{{ url_for('static', filename='radar_market.js') }}" defer></script>
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+.primary-bg { background-color: #0f172a; }
+.primary-text { color: #0f172a; }
+.accent { color: #f97316; }
+.accent-bg { background-color: #f97316; }
+
+.result-card {
+    transition: all 0.25s ease;
+}
+.result-card:hover {
+    transform: translateY(-4px);
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <div class="bg-[#0f172a] text-white p-2 rounded-lg">
+                <i data-lucide="briefcase"></i>
+            </div>
+            <span class="text-xl font-semibold primary-text">
+                SkillLens <span class="accent">Enterprise</span>
+            </span>
+        </div>
+
+        <div class="flex items-center gap-4">
+
+            <button id="download-report-btn"
+                    class="flex items-center gap-2 accent-bg text-white px-4 py-2 rounded-lg font-medium shadow hover:opacity-90 transition">
+                <i data-lucide="download" class="w-4 h-4"></i>
+                Download Report
+            </button>
+
+            <a href="/market"
+               class="text-sm font-medium hover:text-[#f97316] transition">
+               New Analysis
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<section class="primary-bg text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold">
+            Market Intelligence Results
+        </h1>
+        <p class="mt-4 text-gray-300">
+            Role alignment, salary insights, skill gap analysis, and structured roadmap.
+        </p>
+    </div>
+</section>
+
+<!-- ================= MAIN CONTENT ================= -->
+<section class="py-16">
+    <div class="max-w-7xl mx-auto px-6 space-y-12">
+
+        <!-- RESULT CARDS -->
+        <div>
+            <h2 class="text-2xl font-semibold mb-6 primary-text">
+                Top Career Matches
+            </h2>
+
+            <div id="career-cards"
+                 class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            </div>
+        </div>
+
+        
+
+        <!-- RADAR + SKILL GAP -->
+        <div class="grid lg:grid-cols-2 gap-10">
+
+            <div class="bg-white p-8 rounded-xl shadow border border-gray-200">
+                <h3 class="text-xl font-semibold mb-6 primary-text">
+                    Skill Alignment Radar
+                </h3>
+    
+                <div style="height:500px;">
+            <canvas id="resumeRadar"></canvas>
+                    </div>
+
+            </div>
+                    
+
+            <div class="bg-white p-8 rounded-xl shadow border border-gray-200">
+                <h3 class="text-xl font-semibold mb-6 primary-text">
+                    Skill Gap Analysis
+                </h3>
+
+                <h4 class="text-green-600 font-medium mb-2">
+                    Acquired Skills
+                </h4>
+                <div id="acquired-skills-container"
+                     class="flex flex-wrap gap-2 mb-6">
+                </div>
+
+                <h4 class="text-red-600 font-medium mb-2">
+                    Missing Skills
+                </h4>
+                <div id="missing-skills-container"
+                     class="flex flex-wrap gap-2">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ROADMAP -->
+        <div class="bg-white p-8 rounded-xl shadow border border-gray-200">
+            <h3 class="text-xl font-semibold mb-6 primary-text">
+                Structured Learning Roadmap
+            </h3>
+            <div id="roadmap-container" class="space-y-4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FLOATING CHATBOT ================= -->
+
+<div id="floating-chat"
+     class="fixed bottom-6 right-6 w-80 max-w-[90%] bg-white border border-gray-200 rounded-xl shadow-2xl flex flex-col">
+
+    <div class="bg-[#0f172a] text-white px-4 py-3 rounded-t-xl flex justify-between items-center">
+        <span class="text-sm font-semibold">SkillLens Assistant</span>
+        <button onclick="toggleChat()" class="text-xs">–</button>
+    </div>
+
+    <div id="chat-body"
+         class="p-4 h-64 overflow-y-auto text-sm bg-gray-50">
+    </div>
+
+    <div class="flex border-t">
+        <input type="text"
+               id="floating-chat-input"
+               placeholder="Ask about salary, roadmap..."
+               class="flex-1 p-3 text-sm outline-none">
+        <button id="floating-send-btn"
+                class="bg-[#f97316] text-white px-4 text-sm">
+            Send
+        </button>
+    </div>
+
+</div>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
+
+
+{/* app.js  */}
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    console.log("SkillLens JS Loaded");
+
+
+
+    // ================= TECH DOMAIN AUTO FILL =================
+
+const techDomains = document.querySelectorAll(".tech-domain");
+const skillsInput = document.getElementById("skills-input");
+
+
+techDomains.forEach(domain => {
+
+    domain.addEventListener("click", function () {
+
+        this.classList.toggle("active");
+
+        const domainSkills = this.getAttribute("data-skills")
+            .split(",")
+            .map(s => s.trim());
+
+        sessionStorage.setItem("selectedDomainSkills", this.getAttribute("data-skills"));
+
+        let currentSkills = skillsInput.value
+            .split(",")
+            .map(s => s.trim())
+            .filter(s => s.length > 0);
+
+        if (this.classList.contains("active")) {
+
+            domainSkills.forEach(skill => {
+                if (!currentSkills.includes(skill)) {
+                    currentSkills.push(skill);
+                }
+            });
+
+        } else {
+
+            currentSkills = currentSkills.filter(skill =>
+                !domainSkills.includes(skill)
+            );
+        }
+
+        skillsInput.value = currentSkills.join(", ");
+
+    });
+
+});
+
+
+  // ================= SOFT SKILL TOGGLE =================
+document.querySelectorAll(".skill-tag:not(.tech-domain)").forEach(tag => {
+    tag.addEventListener("click", function () {
+        this.classList.toggle("active");
+    });
+});
+    // ================= MARKET ANALYSIS =================
+
+    const analyzeBtn = document.getElementById("analyze-btn");
+
+    if (analyzeBtn) {
+
+        analyzeBtn.addEventListener("click", async function () {
+
+            const skillsInput = document.getElementById("skills-input")?.value.trim() || "";
+
+            const technical = skillsInput
+                .split(",")
+                .map(s => s.trim().toLowerCase())
+                .filter(s => s.length > 0);
+
+            const soft = [];
+            document.querySelectorAll(".skill-tag.active").forEach(tag => {
+                if (!tag.classList.contains("tech-domain")) {
+                    soft.push(tag.innerText.toLowerCase());
+                }
+            });
+
+            const allSkills = [...technical, ...soft];
+
+            if (!allSkills.length && skillsInput === "") {
+                alert("Please enter or select skills.");
+                return;
+            }
+
+            try {
+               
+                const activeDomain = document.querySelector(".tech-domain.active");
+if(activeDomain){
+    sessionStorage.setItem("selectedDomainSkills", activeDomain.getAttribute("data-skills"));
+}
+                const response = await fetch("/analyze-market", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ skills: allSkills })
+                });
+
+                const data = await response.json();
+
+                if (!data.results || !data.results.length) {
+                    alert("No results found.");
+                    return;
+                }
+
+                sessionStorage.setItem("marketResults", JSON.stringify(data.results));
+                window.location.href = "/results";
+
+            } catch (error) {
+                console.error("Market Analysis Error:", error);
+                alert("Analysis failed. Please check backend.");
+            }
+        });
+    }
+
+// ================= FLOATING CHAT =================
+
+const floatingBtn = document.getElementById("floating-send-btn");
+
+if (floatingBtn) {
+
+    floatingBtn.addEventListener("click", async function () {
+
+        const input = document.getElementById("floating-chat-input");
+        const message = input.value.trim();
+
+        if (!message) return;
+
+        const container = document.getElementById("chat-body");
+
+        // Show user message immediately
+        container.innerHTML += `
+            <div class="mb-2 text-right">
+                <span class="bg-orange-100 px-3 py-1 rounded-lg text-sm inline-block">
+                    ${message}
+                </span>
+            </div>
+        `;
+
+        try {
+
+            const response = await fetch("/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ message })
+            });
+
+            const data = await response.json();
+
+            container.innerHTML += `
+                <div class="mb-3">
+                    <span class="bg-gray-200 px-3 py-1 rounded-lg text-sm inline-block">
+                        ${data.reply}
+                    </span>
+                </div>
+            `;
+
+        } catch (error) {
+            container.innerHTML += `
+                <div class="text-red-500 text-sm">
+                    Error connecting to assistant.
+                </div>
+            `;
+        }
+
+        container.scrollTop = container.scrollHeight;
+        input.value = "";
+    });
+}
+
+function toggleChat() {
+    const body = document.getElementById("chat-body");
+    if (body) {
+        body.classList.toggle("hidden");
+    }
+}
+
+
+
+// ================= RESUME VS JOB ANALYZER =================
+
+const analyzeJobBtn = document.getElementById("analyze-job-btn");
+
+if (analyzeJobBtn) {
+
+    analyzeJobBtn.addEventListener("click", async function () {
+
+        const resumeFile = document.getElementById("resume-file").files[0];
+        const jobFile = document.getElementById("job-file").files[0];
+
+        if (!resumeFile || !jobFile) {
+            alert("Please upload both Resume and Job Description.");
+            return;
+        }
+
+        const formData = new FormData();
+        formData.append("resume", resumeFile);
+        formData.append("job", jobFile);
+
+        document.getElementById("loading-spinner").classList.remove("hidden");
+
+        try {
+
+            const response = await fetch("/analyze-job", {
+                method: "POST",
+                body: formData
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                alert(data.error);
+                return;
+            }
+
+            // Save result
+            sessionStorage.setItem("jobResults", JSON.stringify(data));
+
+            document.getElementById("loading-spinner").classList.add("hidden");
+
+            // Go to results page
+            window.location.href = "/job-results";
+
+        } catch (error) {
+
+            console.error("Resume Analyzer Error:", error);
+            alert("Analysis failed. Please check backend.");
+
+        }
+
+    });
+
+}
+// ================= JOB RESULTS PAGE =================
+
+// ================= JOB RESULTS PAGE =================
+const jobData = JSON.parse(sessionStorage.getItem("jobResults"));
+
+if (jobData) {
+
+    // ================= SCORES =================
+
+    const matchScore = document.getElementById("match-score");
+    const atsScore = document.getElementById("ats-score");
+    const keywordScore = document.getElementById("keyword-score");
+    const lengthScore = document.getElementById("length-score");
+    const coverageScore = document.getElementById("coverage-score");
+    const wordCount = document.getElementById("word-count");
+
+    if (matchScore) matchScore.innerText = jobData.matchScore + "%";
+
+    if (atsScore && jobData.ats)
+        atsScore.innerText = jobData.ats.atsScore + "%";
+
+    if (keywordScore && jobData.ats)
+        keywordScore.innerText = jobData.ats.keywordScore;
+
+    if (lengthScore && jobData.ats)
+        lengthScore.innerText = jobData.ats.lengthScore;
+
+    if (coverageScore && jobData.ats)
+        coverageScore.innerText = jobData.ats.skillCoverage;
+
+    if (wordCount && jobData.ats)
+        wordCount.innerText = jobData.ats.wordCount;
+
+
+    // ================= MATCHING SKILLS =================
+
+    const matchContainer = document.getElementById("matching-skills");
+    if (matchContainer && jobData.matchingSkills) {
+
+        matchContainer.innerHTML = "";
+
+        jobData.matchingSkills.forEach(skill => {
+            matchContainer.innerHTML += `
+                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">
+                    ${skill}
+                </span>
+            `;
+        });
+    }
+
+
+    // ================= MISSING SKILLS =================
+
+    const missingContainer = document.getElementById("missing-skills");
+    if (missingContainer && jobData.missingSkills) {
+
+        missingContainer.innerHTML = "";
+
+        jobData.missingSkills.forEach(skill => {
+            missingContainer.innerHTML += `
+                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm">
+                    ${skill}
+                </span>
+            `;
+        });
+    }
+
+}
+
+ // ================= CAREER PREDICTIONS =================
+
+const careerContainer = document.getElementById("career-predictions");
+
+if (careerContainer && jobData.careerPredictions) {
+
+    careerContainer.innerHTML = "";
+
+    jobData.careerPredictions.forEach(role => {
+
+        careerContainer.innerHTML += `
+        <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">
+            ${role}
+        </span>
+        `;
+    });
+}
+
+// ================= RESULTS PAGE =================
+
+    const cardsContainer = document.getElementById("career-cards");
+
+    if (cardsContainer) {
+
+        const results = JSON.parse(sessionStorage.getItem("marketResults")) || [];
+        if (!results.length) return;
+
+        const best = results[0];
+
+        // ---------- RESULT CARDS ----------
+results.forEach(role => {
+
+    cardsContainer.innerHTML += `
+ <div class="bg-white p-6 rounded-xl shadow border hover:shadow-lg transition space-y-4">
+
+    <div class="flex items-center justify-between">
+
+        <div>
+            <h3 class="text-lg font-semibold text-blue-700">
+                ${role.role}
+            </h3>
+
+        <p class="text-md mt-2  text-gray-800">
+Salary: ₹${Number(role.salary).toLocaleString('en-IN')}
+</p>
+        </div>
+
+        <div class="relative w-20 h-20">
+            <svg class="w-20 h-20 transform -rotate-90">
+                <circle cx="40" cy="40" r="35"
+                        stroke="#e5e7eb"
+                        stroke-width="8"
+                        fill="transparent"/>
+                <circle cx="40" cy="40" r="35"
+                        stroke="#f97316"
+                        stroke-width="8"
+                        fill="transparent"
+                        stroke-dasharray="${2 * Math.PI * 35}"
+                        stroke-dashoffset="${2 * Math.PI * 35 * (1 - role.matchScore/100)}"
+                        stroke-linecap="round"/>
+            </svg>
+
+            <div class="absolute inset-0 flex items-center justify-center text-sm font-semibold">
+                ${role.matchScore}%
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-md text-gray-600 space-y-1">
+
+        <p>
+        🔥 ${Number(role.jobCount).toLocaleString()} open jobs right now
+        </p>
+
+        <p class="text-green-600 font-medium">
+        📈 Demand growing +${role.growth}%
+        </p>
+
+    </div>
+
+    <div class="text-right pt-2 ">
+            <div class="mt-4 text-md text-blue-600 flex gap-4 justify-end">
+
+    <a href="${role.linkedin}" target="_blank"
+       class="hover:underline">
+       LinkedIn
+    </a>
+
+    <a href="${role.indeed}" target="_blank"
+       class="hover:underline">
+       Indeed
+    </a>
+
+    <a href="${role.naukri}" target="_blank"
+       class="hover:underline">
+       Naukri
+    </a>
+
+</div>
+    </div>
+
+</div>
+    `;
+});
+
+        // ---------- SKILL GAP ----------
+        const acquired = document.getElementById("acquired-skills-container");
+        const missing = document.getElementById("missing-skills-container");
+
+        if (acquired && best.matchedSkills) {
+            best.matchedSkills.forEach(skill => {
+                acquired.innerHTML += `
+                    <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">
+                        ${skill}
+                    </span>
+                `;
+            });
+        }
+
+        if (missing && best.missingSkills) {
+            best.missingSkills.forEach(skill => {
+                missing.innerHTML += `
+                    <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm">
+                        ${skill}
+                    </span>
+                `;
+            });
+        }
+
+        // ---------- STRUCTURED ROADMAP ----------
+        // ================= SAFE STRUCTURED ROADMAP =================
+const roadmapContainer = document.getElementById("roadmap-container");
+
+if (roadmapContainer && best && best.roadmap) {
+
+    roadmapContainer.innerHTML = "";
+
+    best.roadmap.forEach(step => {
+
+        roadmapContainer.innerHTML += `
+        <div class="p-6 border rounded-xl bg-white shadow-md space-y-4">
+
+            <div class="flex justify-between">
+                <span class="text-xs bg-slate-900 text-white px-3 py-1 rounded-full">
+                    ${step.phase}
+                </span>
+
+                <span class="text-xs text-gray-500">
+                    ${step.difficulty}
+                </span>
+            </div>
+
+            <h4 class="font-semibold text-lg text-blue-600">
+                Week ${step.week}: ${step.skill}
+            </h4>
+
+            <div class="text-md">
+                <b>Tasks</b>
+                <ul class="list-disc list-inside mt-1 space-y-1">
+                    ${step.tasks.map(t => `<li>${t}</li>`).join("")}
+                </ul>
+            </div>
+
+            <div class="text-md">
+                <b>Project</b>
+                <p>${step.project}</p>
+            </div>
+
+            <div class="pt-2 border-t">
+
+                <b class="text-md">Resources</b>
+
+                <div class="flex gap-4 mt-2  text-blue-600 text-md">
+
+                    <a href="${step.resources.youtube}" target="_blank">▶ YouTube</a>
+
+                    <a href="${step.resources.course}" target="_blank">🎓 Course</a>
+
+                    <a href="${step.resources.practice}" target="_blank">📊 Practice</a>
+
+                    <a href="${step.resources.github}" target="_blank">💻 GitHub</a>
+
+                    <a href="https://roadmap.sh/" target="_blank">🗺  View Professional Roadmap</a>
+
+                </div>
+
+            </div>
+
+        </div>
+        `;
+    });
+}
+
+        // download report
+const downloadBtn = document.getElementById("download-report-btn");
+
+if (downloadBtn) {
+
+    downloadBtn.addEventListener("click", async function () {
+
+        const results = JSON.parse(sessionStorage.getItem("marketResults"));
+
+        if (!results) {
+            alert("No analysis available.");
+            return;
+        }
+
+        const response = await fetch("/generate-report", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ results })
+        });
+
+        const blob = await response.blob();
+
+        const link = document.createElement("a");
+        link.href = window.URL.createObjectURL(blob);
+        link.download = "SkillLens_Report.pdf";
+        link.click();
+    });
+
+
+
+
+// ================= RESUME RADAR =================
+
+// const radarCanvas = document.getElementById("resumeRadar");
+
+// if (radarCanvas && jobData) {
+
+//     // Combine matching and missing skills, limit to 6
+//     const allSkills = [...(jobData.matchingSkills || []), ...(jobData.missingSkills || [])];
+//     const radarSkills = allSkills.slice(0, 6);
+
+//     // Only render chart if there are skills to display
+//     if (radarSkills.length > 0) {
+        
+//         const radarValues = radarSkills.map(skill => {
+//             return (jobData.matchingSkills || []).includes(skill) ? 100 : 30;
+//         });
+
+//         const ctx = radarCanvas.getContext("2d");
+
+//         new Chart(ctx, {
+//             type: "radar",
+//             data: {
+//                 labels: radarSkills,
+//                 datasets: [{
+//                     label: "Skill Alignment",
+//                     data: radarValues,
+//                     backgroundColor: "rgba(249,115,22,0.2)",
+//                     borderColor: "#f97316",
+//                     borderWidth: 2
+//                 }]
+//             },
+//             options: {
+//                 responsive: true,
+//                 maintainAspectRatio: false,
+//                 scales: {
+//                     r: {
+//                         min: 0,
+//                         max: 100,
+//                         ticks: {
+//                             stepSize: 20
+//                         }
+//                     }
+//                 }
+//             }
+//         });
+//     } else {
+//         // Hide canvas if no skills to display
+//         radarCanvas.style.display = "none";
+//     }
+
+// }
+
+function toggleChat() {
+    const body = document.getElementById("chat-body");
+    if (body) {
+        body.classList.toggle("hidden");
+    }
+}
+
+ }
+ }
+
+
+});
+

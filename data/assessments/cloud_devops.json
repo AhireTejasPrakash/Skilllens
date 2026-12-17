@@ -1,0 +1,1393 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "topic": "Cloud Computing Basics",
+      "question": "Cloud computing provides:",
+      "options": [
+        "On-demand computing resources over the internet",
+        "Only local storage",
+        "Hardware manufacturing services",
+        "Offline networking"
+      ],
+      "answer": "On-demand computing resources over the internet",
+      "explanation": "Cloud computing delivers computing services through the internet.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "topic": "Cloud Service Models",
+      "question": "Which is a cloud service model?",
+      "options": [
+        "IaaS",
+        "CPU",
+        "RAM",
+        "LAN"
+      ],
+      "answer": "IaaS",
+      "explanation": "IaaS, PaaS, and SaaS are cloud service models.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "topic": "IaaS",
+      "question": "IaaS stands for:",
+      "options": [
+        "Infrastructure as a Service",
+        "Internet as a Service",
+        "Integration as a Service",
+        "Interface as a Service"
+      ],
+      "answer": "Infrastructure as a Service",
+      "explanation": "IaaS provides virtualized infrastructure resources.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "topic": "PaaS",
+      "question": "PaaS stands for:",
+      "options": [
+        "Platform as a Service",
+        "Program as a Service",
+        "Project as a Service",
+        "Process as a Service"
+      ],
+      "answer": "Platform as a Service",
+      "explanation": "PaaS provides a platform for application development.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "topic": "SaaS",
+      "question": "SaaS stands for:",
+      "options": [
+        "Software as a Service",
+        "Storage as a Service",
+        "Security as a Service",
+        "System as a Service"
+      ],
+      "answer": "Software as a Service",
+      "explanation": "SaaS delivers software applications via the internet.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "topic": "Public Cloud",
+      "question": "A public cloud is owned by:",
+      "options": [
+        "A cloud provider",
+        "A single company",
+        "A university",
+        "A government agency only"
+      ],
+      "answer": "A cloud provider",
+      "explanation": "Public clouds are operated by third-party providers.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "topic": "Private Cloud",
+      "question": "A private cloud is primarily used by:",
+      "options": [
+        "One organization",
+        "Everyone on the internet",
+        "Multiple competitors",
+        "Only developers"
+      ],
+      "answer": "One organization",
+      "explanation": "Private clouds are dedicated to a single organization.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "topic": "Hybrid Cloud",
+      "question": "Hybrid cloud combines:",
+      "options": [
+        "Public and private clouds",
+        "Only public clouds",
+        "Only private clouds",
+        "Local networks only"
+      ],
+      "answer": "Public and private clouds",
+      "explanation": "Hybrid cloud integrates multiple cloud environments.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "topic": "Virtualization",
+      "question": "Virtualization allows:",
+      "options": [
+        "Multiple virtual machines on one physical machine",
+        "Only one operating system",
+        "No resource sharing",
+        "Offline computing only"
+      ],
+      "answer": "Multiple virtual machines on one physical machine",
+      "explanation": "Virtualization improves resource utilization.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "topic": "Containers Basics",
+      "question": "Containers package:",
+      "options": [
+        "Applications and dependencies",
+        "Only operating systems",
+        "Only databases",
+        "Only source code"
+      ],
+      "answer": "Applications and dependencies",
+      "explanation": "Containers ensure consistent execution across environments.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "topic": "Docker Basics",
+      "question": "Docker is primarily used for:",
+      "options": [
+        "Containerization",
+        "Database management",
+        "Network routing",
+        "Spreadsheet processing"
+      ],
+      "answer": "Containerization",
+      "explanation": "Docker helps create and run containers.",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "topic": "Kubernetes Basics",
+      "question": "Kubernetes is used for:",
+      "options": [
+        "Container orchestration",
+        "Database indexing",
+        "Email management",
+        "Image editing"
+      ],
+      "answer": "Container orchestration",
+      "explanation": "Kubernetes automates deployment and scaling of containers.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "topic": "Cloud Storage",
+      "question": "Cloud storage allows users to:",
+      "options": [
+        "Store data online",
+        "Increase CPU speed",
+        "Create processors",
+        "Manage hardware"
+      ],
+      "answer": "Store data online",
+      "explanation": "Cloud storage provides scalable remote storage.",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "topic": "Cloud Networking",
+      "question": "Cloud networking connects:",
+      "options": [
+        "Cloud resources and services",
+        "Only printers",
+        "Only databases",
+        "Only mobile phones"
+      ],
+      "answer": "Cloud resources and services",
+      "explanation": "Networking enables communication between cloud components.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "topic": "Load Balancing",
+      "question": "Load balancing distributes:",
+      "options": [
+        "Traffic across multiple servers",
+        "Database records",
+        "Storage devices",
+        "Source code"
+      ],
+      "answer": "Traffic across multiple servers",
+      "explanation": "Load balancing improves availability and performance.",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "difficulty": "Easy",
+      "topic": "High Availability",
+      "question": "High availability aims to:",
+      "options": [
+        "Minimize downtime",
+        "Increase file sizes",
+        "Reduce security",
+        "Limit scalability"
+      ],
+      "answer": "Minimize downtime",
+      "explanation": "HA systems remain operational during failures.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "difficulty": "Easy",
+      "topic": "Scalability",
+      "question": "Scalability refers to:",
+      "options": [
+        "Handling increased workload",
+        "Reducing users",
+        "Deleting resources",
+        "Limiting performance"
+      ],
+      "answer": "Handling increased workload",
+      "explanation": "Scalable systems grow with demand.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "difficulty": "Easy",
+      "topic": "Monitoring Basics",
+      "question": "Monitoring helps track:",
+      "options": [
+        "System health and performance",
+        "Marketing campaigns",
+        "Payroll information",
+        "Office furniture"
+      ],
+      "answer": "System health and performance",
+      "explanation": "Monitoring detects issues before they become critical.",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "difficulty": "Easy",
+      "topic": "Logging Basics",
+      "question": "Logs are used to record:",
+      "options": [
+        "System events",
+        "User passwords",
+        "Hardware purchases",
+        "Network cables"
+      ],
+      "answer": "System events",
+      "explanation": "Logs help troubleshoot and audit systems.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "difficulty": "Easy",
+      "topic": "DevOps Fundamentals",
+      "question": "DevOps combines:",
+      "options": [
+        "Development and Operations",
+        "Design and Operations",
+        "Development and Optimization",
+        "Data and Operations"
+      ],
+      "answer": "Development and Operations",
+      "explanation": "DevOps improves collaboration and delivery speed.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "difficulty": "Easy",
+      "topic": "CI Basics",
+      "question": "CI stands for:",
+      "options": [
+        "Continuous Integration",
+        "Cloud Integration",
+        "Code Inspection",
+        "Continuous Installation"
+      ],
+      "answer": "Continuous Integration",
+      "explanation": "CI automates code integration and testing.",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "difficulty": "Easy",
+      "topic": "CD Basics",
+      "question": "CD commonly stands for:",
+      "options": [
+        "Continuous Delivery",
+        "Cloud Deployment",
+        "Code Distribution",
+        "Container Deployment"
+      ],
+      "answer": "Continuous Delivery",
+      "explanation": "CD automates software release processes.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "difficulty": "Easy",
+      "topic": "Git in DevOps",
+      "question": "Git is mainly used for:",
+      "options": [
+        "Version control",
+        "Container orchestration",
+        "Database administration",
+        "Network security"
+      ],
+      "answer": "Version control",
+      "explanation": "Git tracks changes in source code.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "difficulty": "Easy",
+      "topic": "Infrastructure Basics",
+      "question": "Infrastructure includes:",
+      "options": [
+        "Servers, storage, and networking",
+        "Only software",
+        "Only databases",
+        "Only websites"
+      ],
+      "answer": "Servers, storage, and networking",
+      "explanation": "Infrastructure forms the foundation of IT systems.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "difficulty": "Easy",
+      "topic": "Automation Basics",
+      "question": "Automation helps by:",
+      "options": [
+        "Reducing manual tasks",
+        "Increasing repetitive work",
+        "Eliminating monitoring",
+        "Reducing reliability"
+      ],
+      "answer": "Reducing manual tasks",
+      "explanation": "Automation improves efficiency and consistency.",
+      "points": 1
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 26,
+      "difficulty": "Intermediate",
+      "topic": "AWS Fundamentals",
+      "question": "AWS stands for:",
+      "options": [
+        "Amazon Web Services",
+        "Advanced Web Systems",
+        "Application Web Services",
+        "Automated Web Solutions"
+      ],
+      "answer": "Amazon Web Services",
+      "explanation": "AWS is a leading cloud computing platform.",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "difficulty": "Intermediate",
+      "topic": "Azure Fundamentals",
+      "question": "Microsoft Azure is a:",
+      "options": [
+        "Cloud computing platform",
+        "Database only",
+        "Programming language",
+        "Operating system"
+      ],
+      "answer": "Cloud computing platform",
+      "explanation": "Azure provides cloud services for computing, storage, and networking.",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "difficulty": "Intermediate",
+      "topic": "Google Cloud Fundamentals",
+      "question": "GCP stands for:",
+      "options": [
+        "Google Cloud Platform",
+        "Global Cloud Processing",
+        "Google Computing Program",
+        "General Cloud Platform"
+      ],
+      "answer": "Google Cloud Platform",
+      "explanation": "GCP is Google's cloud computing platform.",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "difficulty": "Intermediate",
+      "topic": "Docker Images",
+      "question": "A Docker image is:",
+      "options": [
+        "A blueprint for creating containers",
+        "A running container",
+        "A database",
+        "A network configuration"
+      ],
+      "answer": "A blueprint for creating containers",
+      "explanation": "Images contain application code and dependencies.",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "difficulty": "Intermediate",
+      "topic": "Docker Containers",
+      "question": "A Docker container is:",
+      "options": [
+        "A running instance of an image",
+        "A physical server",
+        "A database table",
+        "A cloud provider"
+      ],
+      "answer": "A running instance of an image",
+      "explanation": "Containers execute applications in isolated environments.",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "difficulty": "Intermediate",
+      "topic": "Docker Compose",
+      "question": "Docker Compose is used to:",
+      "options": [
+        "Manage multi-container applications",
+        "Manage databases",
+        "Monitor servers",
+        "Configure routers"
+      ],
+      "answer": "Manage multi-container applications",
+      "explanation": "Docker Compose defines services using YAML files.",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "difficulty": "Intermediate",
+      "topic": "Kubernetes Pods",
+      "question": "A Pod in Kubernetes is:",
+      "options": [
+        "The smallest deployable unit",
+        "A physical server",
+        "A database",
+        "A cloud region"
+      ],
+      "answer": "The smallest deployable unit",
+      "explanation": "Pods contain one or more containers.",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "difficulty": "Intermediate",
+      "topic": "Kubernetes Services",
+      "question": "Kubernetes Services provide:",
+      "options": [
+        "Network access to Pods",
+        "Storage management",
+        "Code compilation",
+        "Database backups"
+      ],
+      "answer": "Network access to Pods",
+      "explanation": "Services expose applications running in Pods.",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "difficulty": "Intermediate",
+      "topic": "Kubernetes Deployments",
+      "question": "A Deployment in Kubernetes manages:",
+      "options": [
+        "Pod lifecycle and updates",
+        "Database schemas",
+        "Network switches",
+        "Cloud billing"
+      ],
+      "answer": "Pod lifecycle and updates",
+      "explanation": "Deployments automate scaling and rolling updates.",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "difficulty": "Intermediate",
+      "topic": "Infrastructure as Code",
+      "question": "Infrastructure as Code (IaC) means:",
+      "options": [
+        "Managing infrastructure using code",
+        "Writing code inside hardware",
+        "Creating databases automatically",
+        "Managing networks manually"
+      ],
+      "answer": "Managing infrastructure using code",
+      "explanation": "IaC automates infrastructure provisioning.",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "difficulty": "Intermediate",
+      "topic": "Terraform Basics",
+      "question": "Terraform is primarily used for:",
+      "options": [
+        "Infrastructure provisioning",
+        "Database management",
+        "Source control",
+        "Container runtime"
+      ],
+      "answer": "Infrastructure provisioning",
+      "explanation": "Terraform is a popular Infrastructure as Code tool.",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "difficulty": "Intermediate",
+      "topic": "Ansible Basics",
+      "question": "Ansible is mainly used for:",
+      "options": [
+        "Configuration management and automation",
+        "Database indexing",
+        "Cloud billing",
+        "Network routing"
+      ],
+      "answer": "Configuration management and automation",
+      "explanation": "Ansible automates IT tasks using playbooks.",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "difficulty": "Intermediate",
+      "topic": "Jenkins",
+      "question": "Jenkins is commonly used for:",
+      "options": [
+        "CI/CD automation",
+        "Database storage",
+        "Cloud hosting",
+        "DNS management"
+      ],
+      "answer": "CI/CD automation",
+      "explanation": "Jenkins automates builds, tests, and deployments.",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "difficulty": "Intermediate",
+      "topic": "GitHub Actions",
+      "question": "GitHub Actions helps automate:",
+      "options": [
+        "Software workflows",
+        "Network traffic",
+        "Hardware repairs",
+        "Database tuning"
+      ],
+      "answer": "Software workflows",
+      "explanation": "GitHub Actions enables CI/CD directly within GitHub.",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "difficulty": "Intermediate",
+      "topic": "CI/CD Pipelines",
+      "question": "CI/CD pipelines automate:",
+      "options": [
+        "Build, test, and deployment processes",
+        "Database backups only",
+        "Hardware manufacturing",
+        "Network installation"
+      ],
+      "answer": "Build, test, and deployment processes",
+      "explanation": "Pipelines improve software delivery speed and reliability.",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "difficulty": "Intermediate",
+      "topic": "Monitoring Tools",
+      "question": "Monitoring tools help track:",
+      "options": [
+        "System performance and health",
+        "Marketing campaigns",
+        "Office attendance",
+        "Printer inventory"
+      ],
+      "answer": "System performance and health",
+      "explanation": "Monitoring tools detect issues and performance bottlenecks.",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "difficulty": "Intermediate",
+      "topic": "Prometheus",
+      "question": "Prometheus is primarily used for:",
+      "options": [
+        "Monitoring and metrics collection",
+        "Container creation",
+        "Database migration",
+        "Code editing"
+      ],
+      "answer": "Monitoring and metrics collection",
+      "explanation": "Prometheus collects and stores time-series metrics.",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "difficulty": "Intermediate",
+      "topic": "Grafana",
+      "question": "Grafana is commonly used for:",
+      "options": [
+        "Data visualization and dashboards",
+        "Cloud storage",
+        "Code deployment",
+        "Operating system management"
+      ],
+      "answer": "Data visualization and dashboards",
+      "explanation": "Grafana visualizes metrics from monitoring systems.",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "difficulty": "Intermediate",
+      "topic": "Logging Systems",
+      "question": "Centralized logging helps:",
+      "options": [
+        "Analyze logs from multiple systems",
+        "Increase CPU speed",
+        "Reduce storage",
+        "Build networks"
+      ],
+      "answer": "Analyze logs from multiple systems",
+      "explanation": "Centralized logs simplify troubleshooting.",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "difficulty": "Intermediate",
+      "topic": "ELK Stack",
+      "question": "The ELK Stack consists of:",
+      "options": [
+        "Elasticsearch, Logstash, and Kibana",
+        "Elastic, Linux, and Kubernetes",
+        "Elasticsearch, Linux, and Kafka",
+        "Express, Laravel, and Kubernetes"
+      ],
+      "answer": "Elasticsearch, Logstash, and Kibana",
+      "explanation": "ELK is widely used for log management and analysis.",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "difficulty": "Intermediate",
+      "topic": "Secrets Management",
+      "question": "Secrets management protects:",
+      "options": [
+        "Passwords, keys, and credentials",
+        "Source code only",
+        "Containers only",
+        "Operating systems only"
+      ],
+      "answer": "Passwords, keys, and credentials",
+      "explanation": "Secrets should be stored securely and not hardcoded.",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "difficulty": "Intermediate",
+      "topic": "Cloud Security Basics",
+      "question": "Cloud security focuses on:",
+      "options": [
+        "Protecting cloud resources and data",
+        "Improving graphics",
+        "Reducing storage costs only",
+        "Building hardware"
+      ],
+      "answer": "Protecting cloud resources and data",
+      "explanation": "Security is critical for cloud environments.",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "difficulty": "Intermediate",
+      "topic": "Backup Strategies",
+      "question": "Backups are primarily used for:",
+      "options": [
+        "Data recovery",
+        "Load balancing",
+        "Network routing",
+        "Code compilation"
+      ],
+      "answer": "Data recovery",
+      "explanation": "Backups help restore data after failures.",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "difficulty": "Intermediate",
+      "topic": "Disaster Recovery",
+      "question": "Disaster recovery focuses on:",
+      "options": [
+        "Restoring systems after major failures",
+        "Developing software",
+        "Creating databases",
+        "Installing hardware"
+      ],
+      "answer": "Restoring systems after major failures",
+      "explanation": "Disaster recovery minimizes downtime and data loss.",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "difficulty": "Intermediate",
+      "topic": "Site Reliability Engineering",
+      "question": "SRE stands for:",
+      "options": [
+        "Site Reliability Engineering",
+        "System Resource Engineering",
+        "Software Reliability Evaluation",
+        "Secure Runtime Environment"
+      ],
+      "answer": "Site Reliability Engineering",
+      "explanation": "SRE applies engineering practices to improve system reliability.",
+      "points": 2
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "id": 51,
+      "difficulty": "Advanced",
+      "topic": "Advanced Kubernetes",
+      "question": "Kubernetes primarily automates:",
+      "options": ["Container deployment and management", "Database indexing", "Hardware assembly", "Code compilation"],
+      "answer": "Container deployment and management",
+      "explanation": "Kubernetes manages containerized workloads at scale.",
+      "points": 3
+    },
+    {
+      "id": 52,
+      "difficulty": "Advanced",
+      "topic": "Helm",
+      "question": "Helm is often called the:",
+      "options": ["Package manager for Kubernetes", "Docker registry", "Cloud provider", "Monitoring tool"],
+      "answer": "Package manager for Kubernetes",
+      "explanation": "Helm simplifies Kubernetes application deployment.",
+      "points": 3
+    },
+    {
+      "id": 53,
+      "difficulty": "Advanced",
+      "topic": "Service Mesh",
+      "question": "A service mesh manages:",
+      "options": ["Communication between microservices", "Database backups", "Cloud billing", "Operating systems"],
+      "answer": "Communication between microservices",
+      "explanation": "Service meshes provide traffic control, security, and observability.",
+      "points": 3
+    },
+    {
+      "id": 54,
+      "difficulty": "Advanced",
+      "topic": "Terraform Advanced",
+      "question": "Terraform state files are used to:",
+      "options": ["Track infrastructure resources", "Store application logs", "Manage containers", "Monitor CPU usage"],
+      "answer": "Track infrastructure resources",
+      "explanation": "Terraform uses state files to map resources to configurations.",
+      "points": 3
+    },
+    {
+      "id": 55,
+      "difficulty": "Advanced",
+      "topic": "Multi-Cloud Architecture",
+      "question": "Multi-cloud architecture uses:",
+      "options": ["Multiple cloud providers", "One cloud provider", "Only on-premise servers", "Only private clouds"],
+      "answer": "Multiple cloud providers",
+      "explanation": "Multi-cloud reduces vendor dependency and improves resilience.",
+      "points": 3
+    },
+    {
+      "id": 56,
+      "difficulty": "Advanced",
+      "topic": "Cloud Cost Optimization",
+      "question": "Cloud cost optimization focuses on:",
+      "options": ["Reducing unnecessary cloud spending", "Increasing storage usage", "Adding more servers", "Removing monitoring"],
+      "answer": "Reducing unnecessary cloud spending",
+      "explanation": "Organizations optimize resources to control cloud costs.",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "difficulty": "Advanced",
+      "topic": "Auto Scaling",
+      "question": "Auto scaling automatically:",
+      "options": ["Adjusts resources based on demand", "Deletes backups", "Updates databases", "Creates source code"],
+      "answer": "Adjusts resources based on demand",
+      "explanation": "Auto scaling improves performance and efficiency.",
+      "points": 3
+    },
+    {
+      "id": 58,
+      "difficulty": "Advanced",
+      "topic": "Container Orchestration",
+      "question": "Container orchestration manages:",
+      "options": ["Container deployment and scaling", "Database schemas", "Source control", "Operating systems"],
+      "answer": "Container deployment and scaling",
+      "explanation": "Orchestration automates container lifecycle management.",
+      "points": 3
+    },
+    {
+      "id": 59,
+      "difficulty": "Advanced",
+      "topic": "Cloud Networking Advanced",
+      "question": "A Virtual Private Cloud (VPC) provides:",
+      "options": ["Isolated cloud networking", "Container storage", "Code repositories", "Monitoring dashboards"],
+      "answer": "Isolated cloud networking",
+      "explanation": "VPCs provide secure network boundaries in cloud environments.",
+      "points": 3
+    },
+    {
+      "id": 60,
+      "difficulty": "Advanced",
+      "topic": "Microservices",
+      "question": "Microservices architecture breaks applications into:",
+      "options": ["Small independent services", "Large monolithic systems", "Databases", "Virtual machines"],
+      "answer": "Small independent services",
+      "explanation": "Microservices improve scalability and maintainability.",
+      "points": 3
+    },
+    {
+      "id": 61,
+      "difficulty": "Advanced",
+      "topic": "API Gateway",
+      "question": "An API Gateway acts as:",
+      "options": ["A single entry point for APIs", "A database server", "A container runtime", "A cloud region"],
+      "answer": "A single entry point for APIs",
+      "explanation": "API gateways manage routing, authentication, and rate limiting.",
+      "points": 3
+    },
+    {
+      "id": 62,
+      "difficulty": "Advanced",
+      "topic": "Observability",
+      "question": "Observability helps understand:",
+      "options": ["Internal system behavior", "Hardware manufacturing", "Office productivity", "Marketing performance"],
+      "answer": "Internal system behavior",
+      "explanation": "Observability combines logs, metrics, and traces.",
+      "points": 3
+    },
+    {
+      "id": 63,
+      "difficulty": "Advanced",
+      "topic": "Distributed Tracing",
+      "question": "Distributed tracing tracks:",
+      "options": ["Requests across multiple services", "Database backups", "Cloud costs", "Source code changes"],
+      "answer": "Requests across multiple services",
+      "explanation": "Tracing helps diagnose performance bottlenecks.",
+      "points": 3
+    },
+    {
+      "id": 64,
+      "difficulty": "Advanced",
+      "topic": "DevSecOps",
+      "question": "DevSecOps integrates:",
+      "options": ["Security into DevOps workflows", "Marketing into development", "Databases into networking", "Hardware into software"],
+      "answer": "Security into DevOps workflows",
+      "explanation": "Security becomes a shared responsibility throughout development.",
+      "points": 3
+    },
+    {
+      "id": 65,
+      "difficulty": "Advanced",
+      "topic": "Security Automation",
+      "question": "Security automation helps:",
+      "options": ["Automatically detect and respond to threats", "Create databases", "Build servers", "Manage payroll"],
+      "answer": "Automatically detect and respond to threats",
+      "explanation": "Automation improves security efficiency and response times.",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "difficulty": "Advanced",
+      "topic": "Policy as Code",
+      "question": "Policy as Code means:",
+      "options": ["Defining policies through code", "Writing application code", "Building APIs", "Creating databases"],
+      "answer": "Defining policies through code",
+      "explanation": "Policies can be automated and enforced consistently.",
+      "points": 3
+    },
+    {
+      "id": 67,
+      "difficulty": "Advanced",
+      "topic": "Infrastructure Monitoring",
+      "question": "Infrastructure monitoring tracks:",
+      "options": ["Servers, networks, and resources", "Marketing campaigns", "Employee attendance", "Business revenue"],
+      "answer": "Servers, networks, and resources",
+      "explanation": "Monitoring ensures infrastructure health and performance.",
+      "points": 3
+    },
+    {
+      "id": 68,
+      "difficulty": "Advanced",
+      "topic": "Performance Engineering",
+      "question": "Performance engineering focuses on:",
+      "options": ["Optimizing system performance", "Creating databases", "Designing logos", "Managing payroll"],
+      "answer": "Optimizing system performance",
+      "explanation": "Performance engineering improves responsiveness and efficiency.",
+      "points": 3
+    },
+    {
+      "id": 69,
+      "difficulty": "Advanced",
+      "topic": "Reliability Engineering",
+      "question": "Reliability engineering aims to:",
+      "options": ["Reduce failures and downtime", "Increase costs", "Remove monitoring", "Decrease availability"],
+      "answer": "Reduce failures and downtime",
+      "explanation": "Reliable systems remain operational under various conditions.",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "difficulty": "Advanced",
+      "topic": "Chaos Engineering",
+      "question": "Chaos engineering involves:",
+      "options": ["Testing system resilience through controlled failures", "Removing backups", "Deleting logs", "Increasing downtime"],
+      "answer": "Testing system resilience through controlled failures",
+      "explanation": "Chaos engineering helps identify weaknesses before real failures occur.",
+      "points": 3
+    },
+    {
+      "id": 71,
+      "difficulty": "Advanced",
+      "topic": "Platform Engineering",
+      "question": "Platform engineering focuses on:",
+      "options": ["Building internal developer platforms", "Creating databases", "Managing office networks", "Writing documentation"],
+      "answer": "Building internal developer platforms",
+      "explanation": "Platform teams improve developer productivity.",
+      "points": 3
+    },
+    {
+      "id": 72,
+      "difficulty": "Advanced",
+      "topic": "Cloud Governance",
+      "question": "Cloud governance establishes:",
+      "options": ["Policies and controls for cloud usage", "Database schemas", "Programming standards only", "Network cables"],
+      "answer": "Policies and controls for cloud usage",
+      "explanation": "Governance ensures compliance and operational consistency.",
+      "points": 3
+    },
+    {
+      "id": 73,
+      "difficulty": "Advanced",
+      "topic": "Enterprise DevOps",
+      "question": "Enterprise DevOps focuses on:",
+      "options": ["Scaling DevOps across organizations", "Personal projects", "Gaming systems", "Desktop applications only"],
+      "answer": "Scaling DevOps across organizations",
+      "explanation": "Enterprise DevOps supports large teams and complex systems.",
+      "points": 3
+    },
+    {
+      "id": 74,
+      "difficulty": "Advanced",
+      "topic": "Cloud Architecture",
+      "question": "Cloud architecture defines:",
+      "options": ["The structure of cloud solutions", "Database queries", "Programming syntax", "Hardware manufacturing"],
+      "answer": "The structure of cloud solutions",
+      "explanation": "Architecture determines how cloud services interact.",
+      "points": 3
+    },
+    {
+      "id": 75,
+      "difficulty": "Advanced",
+      "topic": "Cloud Strategy",
+      "question": "Cloud strategy aligns cloud adoption with:",
+      "options": ["Business objectives", "Office layouts", "Printer settings", "Database backups"],
+      "answer": "Business objectives",
+      "explanation": "A cloud strategy ensures technology investments support business goals.",
+      "points": 3
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "id": 76,
+      "difficulty": "Expert",
+      "topic": "Cloud Native Architecture",
+      "question": "Cloud-native applications are designed to:",
+      "options": [
+        "Fully utilize cloud environments",
+        "Run only on local machines",
+        "Avoid containers",
+        "Use physical servers only"
+      ],
+      "answer": "Fully utilize cloud environments",
+      "explanation": "Cloud-native systems use microservices, containers, and automation.",
+      "points": 4
+    },
+    {
+      "id": 77,
+      "difficulty": "Expert",
+      "topic": "Distributed Systems",
+      "question": "A distributed system consists of:",
+      "options": [
+        "Multiple interconnected computers",
+        "One physical server",
+        "One database",
+        "One application only"
+      ],
+      "answer": "Multiple interconnected computers",
+      "explanation": "Distributed systems work together to provide a unified service.",
+      "points": 4
+    },
+    {
+      "id": 78,
+      "difficulty": "Expert",
+      "topic": "Enterprise Cloud",
+      "question": "Enterprise cloud solutions focus on:",
+      "options": [
+        "Large-scale business requirements",
+        "Personal projects only",
+        "Gaming systems",
+        "Desktop applications"
+      ],
+      "answer": "Large-scale business requirements",
+      "explanation": "Enterprise cloud platforms support scalability, governance, and security.",
+      "points": 4
+    },
+    {
+      "id": 79,
+      "difficulty": "Expert",
+      "topic": "Multi-Region Deployments",
+      "question": "Multi-region deployments improve:",
+      "options": [
+        "Availability and disaster recovery",
+        "Printer performance",
+        "Source code quality",
+        "File compression"
+      ],
+      "answer": "Availability and disaster recovery",
+      "explanation": "Applications remain available even if one region fails.",
+      "points": 4
+    },
+    {
+      "id": 80,
+      "difficulty": "Expert",
+      "topic": "Cloud Governance Frameworks",
+      "question": "Cloud governance frameworks provide:",
+      "options": [
+        "Policies, controls, and compliance standards",
+        "Database indexing",
+        "Programming syntax",
+        "Hardware maintenance"
+      ],
+      "answer": "Policies, controls, and compliance standards",
+      "explanation": "Governance ensures proper cloud usage and compliance.",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "difficulty": "Expert",
+      "topic": "FinOps",
+      "question": "FinOps focuses on:",
+      "options": [
+        "Cloud financial management",
+        "Network security",
+        "Container orchestration",
+        "Database tuning"
+      ],
+      "answer": "Cloud financial management",
+      "explanation": "FinOps helps optimize cloud spending and accountability.",
+      "points": 4
+    },
+    {
+      "id": 82,
+      "difficulty": "Expert",
+      "topic": "Advanced DevSecOps",
+      "question": "Advanced DevSecOps emphasizes:",
+      "options": [
+        "Security throughout the software lifecycle",
+        "Manual deployments",
+        "Ignoring compliance",
+        "Disabling monitoring"
+      ],
+      "answer": "Security throughout the software lifecycle",
+      "explanation": "Security is integrated into development and operations.",
+      "points": 4
+    },
+    {
+      "id": 83,
+      "difficulty": "Expert",
+      "topic": "Zero Trust Cloud",
+      "question": "Zero Trust follows the principle:",
+      "options": [
+        "Never trust, always verify",
+        "Trust all internal users",
+        "Disable authentication",
+        "Allow unrestricted access"
+      ],
+      "answer": "Never trust, always verify",
+      "explanation": "Every request must be authenticated and authorized.",
+      "points": 4
+    },
+    {
+      "id": 84,
+      "difficulty": "Expert",
+      "topic": "Enterprise Kubernetes",
+      "question": "Enterprise Kubernetes provides:",
+      "options": [
+        "Large-scale container orchestration",
+        "Database replication",
+        "Cloud billing",
+        "Network routing only"
+      ],
+      "answer": "Large-scale container orchestration",
+      "explanation": "Enterprise deployments require advanced Kubernetes management.",
+      "points": 4
+    },
+    {
+      "id": 85,
+      "difficulty": "Expert",
+      "topic": "Hybrid Cloud Strategy",
+      "question": "Hybrid cloud strategy combines:",
+      "options": [
+        "On-premises and cloud environments",
+        "Only public clouds",
+        "Only private clouds",
+        "Only physical servers"
+      ],
+      "answer": "On-premises and cloud environments",
+      "explanation": "Hybrid cloud offers flexibility and control.",
+      "points": 4
+    },
+    {
+      "id": 86,
+      "difficulty": "Expert",
+      "topic": "Cloud Transformation",
+      "question": "Cloud transformation involves:",
+      "options": [
+        "Migrating and modernizing business systems",
+        "Replacing all employees",
+        "Deleting legacy applications",
+        "Removing automation"
+      ],
+      "answer": "Migrating and modernizing business systems",
+      "explanation": "Organizations transform operations using cloud technologies.",
+      "points": 4
+    },
+    {
+      "id": 87,
+      "difficulty": "Expert",
+      "topic": "SRE Leadership",
+      "question": "SRE leaders focus on:",
+      "options": [
+        "Reliability, scalability, and operations",
+        "Marketing campaigns",
+        "Accounting systems",
+        "Graphic design"
+      ],
+      "answer": "Reliability, scalability, and operations",
+      "explanation": "SRE leadership ensures service reliability goals are met.",
+      "points": 4
+    },
+    {
+      "id": 88,
+      "difficulty": "Expert",
+      "topic": "Platform Architecture",
+      "question": "Platform architecture defines:",
+      "options": [
+        "How platform services are structured",
+        "Database backups",
+        "Network cables",
+        "Printer configurations"
+      ],
+      "answer": "How platform services are structured",
+      "explanation": "Architecture supports scalability and maintainability.",
+      "points": 4
+    },
+    {
+      "id": 89,
+      "difficulty": "Expert",
+      "topic": "Cloud Innovation",
+      "question": "Cloud innovation focuses on:",
+      "options": [
+        "New cloud technologies and solutions",
+        "Manual processes",
+        "Reducing automation",
+        "Legacy systems only"
+      ],
+      "answer": "New cloud technologies and solutions",
+      "explanation": "Innovation drives business agility and efficiency.",
+      "points": 4
+    },
+    {
+      "id": 90,
+      "difficulty": "Expert",
+      "topic": "AIOps",
+      "question": "AIOps stands for:",
+      "options": [
+        "Artificial Intelligence for IT Operations",
+        "Automated Infrastructure Operations",
+        "AI Optimized Platforms",
+        "Advanced IT Optimization"
+      ],
+      "answer": "Artificial Intelligence for IT Operations",
+      "explanation": "AIOps uses AI to improve operational efficiency.",
+      "points": 4
+    },
+    {
+      "id": 91,
+      "difficulty": "Expert",
+      "topic": "Enterprise Automation",
+      "question": "Enterprise automation aims to:",
+      "options": [
+        "Automate business and IT processes",
+        "Increase manual work",
+        "Reduce productivity",
+        "Disable monitoring"
+      ],
+      "answer": "Automate business and IT processes",
+      "explanation": "Automation improves efficiency and consistency.",
+      "points": 4
+    },
+    {
+      "id": 92,
+      "difficulty": "Expert",
+      "topic": "Cloud Risk Management",
+      "question": "Cloud risk management focuses on:",
+      "options": [
+        "Identifying and mitigating cloud risks",
+        "Managing payroll",
+        "Designing logos",
+        "Creating databases"
+      ],
+      "answer": "Identifying and mitigating cloud risks",
+      "explanation": "Risk management protects cloud assets and operations.",
+      "points": 4
+    },
+    {
+      "id": 93,
+      "difficulty": "Expert",
+      "topic": "Future of Cloud",
+      "question": "The future of cloud computing is expected to include:",
+      "options": [
+        "Greater automation and AI integration",
+        "Less scalability",
+        "Reduced cloud adoption",
+        "No containerization"
+      ],
+      "answer": "Greater automation and AI integration",
+      "explanation": "Cloud services continue evolving with intelligent automation.",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "difficulty": "Expert",
+      "topic": "Cloud Economics",
+      "question": "Cloud economics evaluates:",
+      "options": [
+        "Costs and business value of cloud adoption",
+        "Programming languages",
+        "Database schemas",
+        "Hardware assembly"
+      ],
+      "answer": "Costs and business value of cloud adoption",
+      "explanation": "Organizations assess ROI and cloud spending efficiency.",
+      "points": 4
+    },
+    {
+      "id": 95,
+      "difficulty": "Expert",
+      "topic": "Enterprise Infrastructure",
+      "question": "Enterprise infrastructure includes:",
+      "options": [
+        "Servers, storage, networking, and platforms",
+        "Only applications",
+        "Only databases",
+        "Only websites"
+      ],
+      "answer": "Servers, storage, networking, and platforms",
+      "explanation": "Infrastructure supports enterprise operations and services.",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "difficulty": "Expert",
+      "topic": "Strategic DevOps",
+      "question": "Strategic DevOps focuses on:",
+      "options": [
+        "Aligning DevOps with business goals",
+        "Managing office supplies",
+        "Creating presentations",
+        "Database indexing"
+      ],
+      "answer": "Aligning DevOps with business goals",
+      "explanation": "DevOps strategy improves delivery and business outcomes.",
+      "points": 4
+    },
+    {
+      "id": 97,
+      "difficulty": "Expert",
+      "topic": "Cloud Excellence",
+      "question": "Cloud excellence requires:",
+      "options": [
+        "Optimization, governance, and innovation",
+        "No monitoring",
+        "Manual scaling",
+        "Single-region deployment"
+      ],
+      "answer": "Optimization, governance, and innovation",
+      "explanation": "Cloud excellence balances performance, cost, and security.",
+      "points": 4
+    },
+    {
+      "id": 98,
+      "difficulty": "Expert",
+      "topic": "Cloud Operating Model",
+      "question": "A cloud operating model defines:",
+      "options": [
+        "How cloud services are managed and governed",
+        "Database schemas",
+        "Programming syntax",
+        "Hardware components"
+      ],
+      "answer": "How cloud services are managed and governed",
+      "explanation": "Operating models establish responsibilities and processes.",
+      "points": 4
+    },
+    {
+      "id": 99,
+      "difficulty": "Expert",
+      "topic": "Enterprise Reliability",
+      "question": "Enterprise reliability focuses on:",
+      "options": [
+        "Ensuring consistent service availability",
+        "Reducing monitoring",
+        "Increasing downtime",
+        "Limiting scalability"
+      ],
+      "answer": "Ensuring consistent service availability",
+      "explanation": "Reliable systems maintain performance under varying conditions.",
+      "points": 4
+    },
+    {
+      "id": 100,
+      "difficulty": "Expert",
+      "topic": "Strategic Cloud Management",
+      "question": "Strategic cloud management aims to:",
+      "options": [
+        "Maximize business value from cloud investments",
+        "Reduce automation",
+        "Eliminate monitoring",
+        "Increase manual processes"
+      ],
+      "answer": "Maximize business value from cloud investments",
+      "explanation": "Cloud strategy should support long-term organizational goals.",
+      "points": 4
+    }
+  ]
+}
